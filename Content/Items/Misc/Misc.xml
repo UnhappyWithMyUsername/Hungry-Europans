@@ -1501,7 +1501,7 @@
     </Item>
         
   <!-- Burger Flipper 3000 TODO: Enable for DLC update, adjust the statvalues for spatula arm -->
-  <!-- <Item name="PROSTHETICSPATULA" identifier="he-prostheticspatula" scale="0.55" category="Equipment" tags="smallitem,prosthetic" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+  <Item name="PROSTHETICSPATULA" identifier="he-prostheticspatula" scale="0.55" category="Equipment" tags="smallitem,prosthetic" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" secondary="medcab"/>
     <Price baseprice="100">
       <Price storeidentifier="merchantbutcher" minavailable="2" />
@@ -1521,7 +1521,7 @@
       <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" />
       <damagemodifier afflictiontypes="burn,bleeding,poison" armorsector="0.0,360.0" damagemultiplier="0.0" />
     </Wearable>
-  </Item> -->
+  </Item>
         
         
     <!-- HINT ITEMS -->
