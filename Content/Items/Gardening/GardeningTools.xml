@@ -108,26 +108,35 @@
           <Price storeidentifier="merchantmine" sold="false" multiplier="0.75" />
           <Price storeidentifier="merchantclown" minavailable="0" maxavailable="2" />
         </Price>
-        <PreferredContainer primary="crewcab" />
-        <PreferredContainer primary="wreckstoragecab,abandonedstoragecab,wreckcrewcab,abandonedcrewcab,outpostcrewcabinet" amount="1" spawnprobability="0.2" />
+        <PreferredContainer primary="farmingsupplies" amount="1" spawnprobability="1.0"/>
+        <PreferredContainer primary="crewcab"/>
+        <PreferredContainer primary="wreckstoragecab,abandonedstoragecab,piratestoragecab,wreckcrewcab,abandonedcrewcab,piratecrewcab,plantcontainer" amount="1" spawnprobability="0.1" />
+        <PreferredContainer secondary="outpoststoragecab"/>
         <Fabricate suitablefabricators="fabricator" requiredtime="45">
           <RequiredSkill identifier="electrical" level="20" />
           <RequiredItem identifier="plastic" amount="2" />
           <RequiredItem identifier="uranium" />
-          <RequiredItem tag="fertilizeringredient" amount="2" description="fabricationdescription.fertilizeringredient" />
+          <RequiredItem tag="fertilizeringredient" amount="3" description="fabricationdescription.fertilizeringredient" />
         </Fabricate>
         <Fabricate suitablefabricators="fabricator" requiredtime="20" displayname="recycleitem">
           <RequiredSkill identifier="electrical" level="15" />
           <RequiredItem identifier="fertilizer" mincondition="0" maxcondition="0.1" />
           <RequiredItem identifier="uranium" />
-          <RequiredItem tag="fertilizeringredient" amount="2" description="fabricationdescription.fertilizeringredient" />
+          <RequiredItem tag="fertilizeringredient" amount="3" description="fabricationdescription.fertilizeringredient" />
         </Fabricate>
         <Deconstruct time="30">
           <Item identifier="uranium" mincondition="0.9" />
           <Item identifier="plastic" />
         </Deconstruct>
         <Body width="85" height="122" density="25" />
-        <Holdable canbepicked="true" canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" holdangle="95" handle1="-20,55" msg="ItemMsgPickUpSelect">
+        <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="35,0" holdpos="0,-120" handle1="-20,55" msg="ItemMsgPickUpSelect">
+          <RepairTool fertilizeramount="10.0" range="150" barrelpos="12,30" targetstructures="false" hititems="false">
+            <ParticleEmitter particle="gib" velocitymin="25.0" velocitymax="50.0" scalemin="0.2" scalemax="1.0" particlespersecond="15" lifetimemultiplier="0.15" />
+          </RepairTool>
+          <StatusEffect type="OnUse" target="This" Condition="-10.0" />
+          <StatusEffect type="OnBroken" target="This">
+            <Remove />
+          </StatusEffect>
         </Holdable>
       </Item>
       
