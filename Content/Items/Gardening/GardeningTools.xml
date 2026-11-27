@@ -193,7 +193,9 @@
         </ItemContainer>
       </Item>
 
-      <Item name="Hydroponic Planter" identifier="he-hydroponicplanter" tags="hydroponic,hydroponicplanter,donttakeitems,dontsellitems" category="Machine" subcategory="Gardening" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="A device providing perfect conditions for europas underwater plants to grow. Yields a plant every 15 minutes. Needs power." isshootable="true" scale="0.3" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false">
+
+      <!-- TODO: What will be the fate of the hydroponic planter now that vanilla has its own "hydroponic planter" ? Ours allows growing underwater plants without submerging them and it takes more than just water and power. I think we will keep it but rename it  -->
+      <Item name="Aquaculture Tank" identifier="he-hydroponicplanter" tags="hydroponic,hydroponicplanter,donttakeitems,dontsellitems" category="Machine" subcategory="Gardening" linkable="true" allowedlinks="medcabinet,locker,kitchen" description="A device providing perfect conditions for europas underwater plants to grow. Yields a plant every 15 minutes. Needs power." isshootable="true" scale="0.3" damagedbyexplosions="true" explosiondamagemultiplier="0.2" canflipx="false">
         <Body width="414" height="250" density="20"/>
         <sprite texture="Content/Map/Outposts/Art/MedicalItemResearch.png" sourcerect="0,6,414,297" depth="0.799" premultiplyalpha="false" origin="0.5,0.5" />
         <!-- <Decorativesprite name="foreground" texture="Content/Map/Outposts/Art/MedicalItemResearch.png" sourcerect="0,6,414,297" depth="0.797" premultiplyalpha="false" origin="0.5,0.5" color="255,255,255,100"/>

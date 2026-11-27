@@ -643,8 +643,8 @@ Will put you to sleep</entitydescription.he-beerreaperstribute><!--Patch 13-->
 <entitydescription.he-toolbeltlunch>A Tool Belt with a Lunch Box attached to it to always carry your food with you. Slows you down.</entitydescription.he-toolbeltlunch><!--Patch 10-->
 <entityname.he-lunchbox>Lunch Box</entityname.he-lunchbox><!--Patch 10-->
 <entitydescription.he-lunchbox>It's a box with a handle to carry your food around. Can be attached to a toolbelt at a fabricator.</entitydescription.he-lunchbox><!--Patch 10-->
-<entityname.he-hydroponicplanter>Hydroponic Planter</entityname.he-hydroponicplanter><!--Patch 10-->
-<entitydescription.he-hydroponicplanter>A device providing perfect conditions for europas underwater plants to grow. Yields a plant every 15 minutes. Needs power.</entitydescription.he-hydroponicplanter><!--Patch 10-->
+<entityname.he-hydroponicplanter>Aquaculture Tank</entityname.he-hydroponicplanter><!--Patch 10-->
+<entitydescription.he-hydroponicplanter>An enclosed cultivation device providing perfect conditions for europas underwater plants to grow. Yields a plant every 15 minutes. Automatically adjusts salt water and fertilizer when powered.</entitydescription.he-hydroponicplanter><!--Patch 10-->
 <entityname.he-cafeteriacart>Cafeteria Cart</entityname.he-cafeteriacart><!--Patch 10-->
 <entitydescription.he-cafeteriacart>Used to transport a lot of food and drinks around and or store it in a more accessible area for the crew. Holds up to 30 different foods or drinks. Can be placed.</entitydescription.he-cafeteriacart><!--Patch 10-->
 <entityname.he-teakettle>Tea Kettle</entityname.he-teakettle><!--Patch 13-->
