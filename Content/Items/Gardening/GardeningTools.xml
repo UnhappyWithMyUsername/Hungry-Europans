@@ -196,6 +196,10 @@
     </ConnectionPanel>
   </Item>  
   
+  <!-- TODO: add hydroponic planter from DLC later -->
+  
+  
+  
   <Item name="" identifier="fertilizer" tags="fertilizer,fertilizercontainer,mediumitem" maxstacksize="1" maxstacksizecharacterinventory="1" category="Equipment,Misc" subcategory="Gardening" scale="0.5" health="800">
     <Sprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="910,128,87,125" depth="0.55" origin="0.5,0.5" />
     <Price baseprice="140" minleveldifficulty="1">
