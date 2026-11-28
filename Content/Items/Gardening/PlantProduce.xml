@@ -1212,15 +1212,16 @@
     <!-- Grows in water (requires >99 water), no special fertilization or light requirements -->
     <Growable
       MinimumPlanterSize="2"
-      SalinityEffect="0.1"
       growthspeed="0.0011" pickingtime="3"
       maximumvines="2" healthpervine="90"
       TooDryThreshold="0.99" OverwaterThreshold="1.0"
       DrynessDamage="0.10" OverwaterDamage="0.0"
       WaterUsedPerVine="0.9"
-      UnderfertilizedThreshold="0.35" OverfertilizedThreshold="0.9"
+      UnderfertilizedThreshold="0.25" OverfertilizedThreshold="0.9"
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
-      SeedSpawnChance="0" ProductSpawnChance="0.002" flowerquantity="0" LeafProbability="0" vinescale="0.65" VineTileSize="1" vinetint="255,255,255,255">
+      salinityeffect="0.15"
+      SeedSpawnChance="0" ProductSpawnChance="0.002"
+      flowerquantity="0" LeafProbability="0" vinescale="0.65" VineTileSize="1" vinetint="255,255,255,255">
       <ProducedItem identifier="seaweed" probabilityatmincondition="1.0" probabilityatmaxcondition="1.0" FertilizerConsumedPerFruiting="2" />
       <VineSprites vineatlas="Content/Items/Materials/Minerals.png">
         <VineSprite type="Stem" sourcerect="258,0,93,115" />
