@@ -500,7 +500,9 @@
     </Item>
 
     <!-- EMPTY CANS -->
-    <Item hideinmenus="true" DontCleanUp="true" name="Empty Can" identifier="trashcan_emptycanspawner" description="An empty aluminium can. Can be deconstructed into aluminium or thrown around." category="Hidden" Tags="smallitem" scale="0.5" impactsoundtag="impact_aluminiumcan" maxstacksize="8">
+    
+    <!-- TODO: disabled because throwing the cans spawned by this causes a crash somehow -->
+<!--     <Item hideinmenus="true" DontCleanUp="true" name="Empty Can" identifier="trashcan_emptycanspawner" description="An empty aluminium can. Can be deconstructed into aluminium or thrown around." category="Hidden" Tags="smallitem" scale="0.5" impactsoundtag="impact_aluminiumcan" maxstacksize="8">
       <PreferredContainer primary="outposttrashcan" amount="1" spawnprobability="0.75" />
       <Deconstruct time="1" chooserandom="true">
         <Item identifier="aluminium" amount="1"/>
@@ -610,7 +612,9 @@
         </StatusEffect>
       </ItemComponent>
     </Item>
-
+ -->
+ 
+ 
     <Item DontCleanUp="true" name="Empty Can" identifier="he-emptycantonic" description="An empty aluminium can. Can be deconstructed into aluminium or thrown around." category="Misc" Tags="smallitem,emptycan" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_aluminiumcan" maxstacksize="8">
       <PreferredContainer secondary="wreckcrewcab,wreckstoragecab,wreckstorage,wreckengcab" minamount="1" maxamount="1" spawnprobability="0.01" />
       <PreferredContainer secondary="abandonedcrewcab,abandonedengcab,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.01" />
@@ -624,7 +628,7 @@
       <Sprite texture="%ModDir:2954998725%/Content/Items/Food/DrinksAndIngredients.png" sourcerect="432,488,22,23" depth="0.502" origin="0.5,0.5" />
       <Body radius="8" height="15" density="13" friction="1.0" restitution="0.15" angulardamping="1.0" />
       <Throwable canbepicked="true" characterusable="true" canBeCombined="false" slots="Any,RightHand,LeftHand" throwforce="3.5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
+        <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
           <Use />
         </StatusEffect>
       </Throwable>
@@ -654,7 +658,7 @@
       <Sprite texture="%ModDir:2954998725%/Content/Items/Food/DrinksAndIngredients.png" sourcerect="455,484,19,27" depth="0.502" origin="0.5,0.5" />
       <Body radius="8" height="19" density="13" friction="1.0" restitution="0.15" angulardamping="1.0" />
       <Throwable canbepicked="true" characterusable="true" canBeCombined="false" slots="Any,RightHand,LeftHand" throwforce="3.5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
+        <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
           <Use />
         </StatusEffect>
       </Throwable>
@@ -684,7 +688,7 @@
       <Sprite texture="%ModDir:2954998725%/Content/Items/Food/DrinksAndIngredients.png" sourcerect="494,480,17,31" depth="0.502" origin="0.5,0.5" />
       <Body radius="8" height="23" density="13" friction="1.0" restitution="0.15" angulardamping="1.0" />
       <Throwable canbepicked="true" characterusable="true" canBeCombined="false" slots="Any,RightHand,LeftHand" throwforce="3.5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
+        <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
           <Use />
         </StatusEffect>
       </Throwable>
@@ -714,7 +718,7 @@
       <Sprite texture="%ModDir:2954998725%/Content/Items/Food/DrinksAndIngredients.png" sourcerect="475,486,18,25" depth="0.502" origin="0.5,0.5" />
       <Body radius="8" height="17" density="13" friction="1.0" restitution="0.15" angulardamping="1.0" />
       <Throwable canbepicked="true" characterusable="true" canBeCombined="false" slots="Any,RightHand,LeftHand" throwforce="3.5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
+        <StatusEffect type="OnSecondaryUse" target="This" delay="0.01">
           <Use />
         </StatusEffect>
       </Throwable>
