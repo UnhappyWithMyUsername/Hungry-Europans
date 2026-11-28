@@ -18,6 +18,7 @@ HOTFIX, sorry for the inconvenience
 [hr]28/11/2026[/hr]
 
 Gardening system update and preparation for DLC
+This is quick and a functional update to fix issues and doesn't have the finer adjustments implemented yet
 
 [b]Additions:[/b]
 [List]
@@ -37,6 +38,7 @@ Gardening system update and preparation for DLC
 
 [b]Fixes:[/b] 
 [List]
+[*] Fixed throwing empty cans crashing the game (the cans already spawned near trash cans in outposts)
 [*] Fix moloch sushi stacking
 [*] Jotato description now clearly says it cannot be grown
 [*] Fixed Fertilizer not working
