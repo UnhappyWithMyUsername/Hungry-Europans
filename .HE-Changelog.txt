@@ -3,28 +3,6 @@
 //////////////////////
 //////////////////////
 
-Search "TODO:" in the mod for things that need updating
-
-SHORT TERM TODO / NEXT UPDATE:
--
-
-Include underused ingredients
-- Plants and mutated plants
-- Creature Loot as ingredients (swim bladder, etc)
-- Exotic nonsense like husk stingers
-- Have multiple recipes for each meat type (at least 2). Ingredients must have multiple uses
-
-Important TODO:
-- TEST NEW FEATURES, avoid bugs
-- Plant RE-rework when DLC comes out
-- Ensure Neurotrauma compatibility
-
-
-
-//////////////////////
-//////////////////////
-//////////////////////
-
 [hr]06/08/2026
 
 HOTFIX, sorry for the inconvenience
@@ -37,20 +15,23 @@ HOTFIX, sorry for the inconvenience
 ---------------------------------------------------------------------------
 
 
-[hr]XX/XX/2026[/hr]
+[hr]28/11/2026[/hr]
 
-Update for DLC
+Gardening system update and preparation for DLC
 
 [b]Additions:[/b]
 [List]
-[*] Nothing :(
+[*] Added prosthetic Patty-Flipper-3000
 [/List]
 
 [b]Changes:[/b] 
 [List]
+[*] Adjusted plants to match the new gardening system introduced in the latest update. Plants might be subject to change in the future
+[*] Override all new vanilla food to delete itself, since we have our own food system. Better integration will be worked on when DLC releases
+[*] Renamed Hydroponic Planter, since the DLC adds an "hydroponic" planter of its own. Unsure if or how hydroponics will remain after DLC
+[*] Minor Hydroponic planter optimization, hopefully no bugs
 [*] Made kitchen repairs easier: faster repairs and slower deterioration, to reduce the amount of time repairing the kitchen ON TOP of repairing the rest of the sub
 [*] Slightly increase mood threshold before cravings appear
-[*] Minor Hydroponic planter optimization, hopefully no bugs
 [*] Minor Freshness optimization
 [/List]
 
@@ -58,8 +39,9 @@ Update for DLC
 [List]
 [*] Fix moloch sushi stacking
 [*] Jotato description now clearly says it cannot be grown
-[*] 
-[*] 
+[*] Fixed Fertilizer not working
+[*] Fixed Watering can watering too much
+[*] Fixed outdated planters
 [/List]
 
 
@@ -75,7 +57,9 @@ Update for DLC
 //////////////////////
 
 TODO: FOR DLC
+- Update plants to use the new gardening systems
 - Override every single DLC food item to remove them entirely and replace them with our own food? DLC food is just an inferior version of what we have and there's also some overlap with existing foods, like Moloch Milk
+- Override workstations to add HE recipes and remove vanilla ones
 
 
 
