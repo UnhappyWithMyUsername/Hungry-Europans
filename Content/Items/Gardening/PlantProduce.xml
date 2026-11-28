@@ -1222,7 +1222,7 @@
       salinityeffect="0.15"
       SeedSpawnChance="0" ProductSpawnChance="0.002"
       flowerquantity="0" LeafProbability="0" vinescale="0.65" VineTileSize="1" vinetint="255,255,255,255">
-      <ProducedItem identifier="seaweed" probabilityatmincondition="1.0" probabilityatmaxcondition="1.0" FertilizerConsumedPerFruiting="2" />
+      <ProducedItem identifier="he-seaweed" probabilityatmincondition="1.0" probabilityatmaxcondition="1.0" FertilizerConsumedPerFruiting="2" />
       <VineSprites vineatlas="Content/Items/Materials/Minerals.png">
         <VineSprite type="Stem" sourcerect="258,0,93,115" />
         <VineSprite type="CrossJunction" sourcerect="258,0,93,115" />
