@@ -18,7 +18,7 @@ HOTFIX, sorry for the inconvenience
 [hr]28/11/2026[/hr]
 
 Gardening system update and preparation for DLC
-This is quick and a functional update to fix issues and doesn't have the finer adjustments implemented yet
+This is quick and a functional update to fix issues and doesn't have the finer adjustments implemented yet, some issues may remain
 
 [b]Additions:[/b]
 [List]
