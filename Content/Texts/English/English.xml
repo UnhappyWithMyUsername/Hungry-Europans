@@ -1696,7 +1696,7 @@ Will put you to sleep</entitydescription.he-beerreaperstribute><!--Patch 13-->
 <afflictiondescription.he-washedwithsoap>Your skin is spotless and bears a pleasant smell. A clean sailor is a happy sailor.</afflictiondescription.he-washedwithsoap>
 
 <entityname.he-prostheticspatula>Patty-Flipper-3000</entityname.he-prostheticspatula>
-<entitydescription.he-prostheticspatula>A prosthetic spatula with an unrestricted 360° range of motion that significantly improves the user's ability to flip burgers. It is not recommended to perform maintenance tasks with the spatula arm.</entitydescription.he-prostheticspatula>
+<entitydescription.he-prostheticspatula>A prosthetic spatula with an unrestricted 360° range of motion that significantly improves the user's ability to flip burgers. It is not recommended to perform maintenance tasks or fight with the spatula arm equipped.</entitydescription.he-prostheticspatula>
 
 <entityname.he-thalameat>Thalameat</entityname.he-thalameat>
 <entitydescription.he-thalameat>A pulsatile piece of still alive Thalamus liver. Could it be... cooked?</entitydescription.he-thalameat>

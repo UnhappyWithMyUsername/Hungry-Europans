@@ -1504,10 +1504,11 @@
       <Holdable canbepicked="true" slots="RightHand+LeftHand" holdpos="40,-50" handle1="0,-28" handle2="0,-28" holdangle="10" aimpos="65,-10" attachable="false" aimable="false" />
     </Item>
         
-  <!-- Burger Flipper 3000 TODO: Enable for DLC update, adjust the statvalues for spatula arm -->
-  <Item name="PROSTHETICSPATULA" identifier="he-prostheticspatula" scale="0.55" category="Equipment" tags="smallitem,prosthetic" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+  <!-- Burger Flipper 3000 -->
+  <!-- Gives extra cooking skill, but worse aim and melee damage. Supposedly increases cooking fabricator speed but doesn't seem to work -->
+  <Item identifier="he-prostheticspatula" scale="0.55" category="Equipment" tags="smallitem,prosthetic" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" secondary="medcab"/>
-    <Price baseprice="100">
+    <Price baseprice="230">
       <Price storeidentifier="merchantbutcher" minavailable="2" />
       <Price storeidentifier="merchantcity" minavailable="4" />
     </Price>
@@ -1519,11 +1520,22 @@
       <sprite name="Hook Wearable Forearm" texture="%ModDir:2954998725%/Content/Items/Misc/Misc.png" sourcerect="281,80,38,99" limb="RightForearm" hidelimb="true" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.75" hideotherwearables="true" hidewearablesoftype="Item" origin="0.5,0.3" />
       <StatValue stattype="AimWobble" value="0.5" />
       <StatValue stattype="RepairSpeed" value="-0.2" />
-      <StatValue stattype="MeleeAttackMultiplier" value="0.2" />
-      <StatValue stattype="FabricationSpeed" tags="kitchenfabricator" value="10.2" />           
+      <StatValue stattype="MeleeAttackMultiplier" value="-0.2" />
+      <StatValue stattype="FabricationSpeed" tags="kitchenfabricator" value="1.2" />           
       <SkillModifier skillidentifier="Cooking" skillvalue="10" />
       <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" />
-      <damagemodifier afflictiontypes="burn,bleeding,poison" armorsector="0.0,360.0" damagemultiplier="0.0" />
+      <damagemodifier afflictiontypes="burn,bleeding" armorsector="0.0,360.0" damagemultiplier="0.0" />
+    </Wearable>
+    <Wearable limbtype="LeftForearm" prostheticsLimbTypes="LeftForearm,LeftHand" slots="Any,LeftHandProsthetic" msg="ItemMsgPickUpSelect">
+      <sprite name="Hook Wearable Hand" texture="Content/Items/Tools/tools.png" sourcerect="0,0,1,1" limb="LeftHand" hidelimb="true" hideotherwearables="true" />
+      <sprite name="Hook Wearable Forearm" texture="%ModDir:2954998725%/Content/Items/Misc/Misc.png" sourcerect="281,80,38,99" limb="LeftForearm" hidelimb="true" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.75" hideotherwearables="true" hidewearablesoftype="Item" origin="0.5,0.3" />
+      <StatValue stattype="AimWobble" value="0.5" />
+      <StatValue stattype="RepairSpeed" value="-0.2" />
+      <StatValue stattype="MeleeAttackMultiplier" value="-0.2" />
+      <StatValue stattype="FabricationSpeed" tags="kitchenfabricator" value="1.2" />
+      <SkillModifier skillidentifier="Cooking" skillvalue="10" />
+      <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" />
+      <damagemodifier afflictiontypes="burn,bleeding" armorsector="0.0,360.0" damagemultiplier="0.0" />
     </Wearable>
   </Item>
         
