@@ -1209,6 +1209,39 @@
         <Remove />
       </StatusEffect>
     </Holdable>
+    <!-- Grows in water (requires >99 water), no special fertilization or light requirements -->
+    <Growable
+      MinimumPlanterSize="2"
+      growthspeed="0.0011" pickingtime="3"
+      maximumvines="2" healthpervine="90"
+      TooDryThreshold="0.99" OverwaterThreshold="1.0"
+      DrynessDamage="0.10" OverwaterDamage="0.0"
+      WaterUsedPerVine="0.9"
+      UnderfertilizedThreshold="0.25" OverfertilizedThreshold="0.9"
+      UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
+      salinityeffect="0.15"
+      SeedSpawnChance="0" ProductSpawnChance="0.002"
+      flowerquantity="0" LeafProbability="0" vinescale="0.65" VineTileSize="1" vinetint="255,255,255,255">
+      <ProducedItem identifier="he-seaweed" probabilityatmincondition="1.0" probabilityatmaxcondition="1.0" FertilizerConsumedPerFruiting="2" />
+      <VineSprites vineatlas="Content/Items/Materials/Minerals.png">
+        <VineSprite type="Stem" sourcerect="258,0,93,115" />
+        <VineSprite type="CrossJunction" sourcerect="258,0,93,115" />
+        <VineSprite type="HorizontalLine" sourcerect="258,0,93,115" />
+        <VineSprite type="VerticalLine" sourcerect="258,0,93,115" />
+        <VineSprite type="TurnTopRight" sourcerect="258,0,93,115" />
+        <VineSprite type="TurnTopLeft" sourcerect="258,0,93,115" />
+        <VineSprite type="TurnBottomLeft" sourcerect="258,0,93,115" />
+        <VineSprite type="TurnBottomRight" sourcerect="258,0,93,115" />
+        <VineSprite type="TSectionTop" sourcerect="258,0,93,115" />
+        <VineSprite type="TSectionLeft" sourcerect="258,0,93,115" />
+        <VineSprite type="TSectionBottom" sourcerect="258,0,93,115" />
+        <VineSprite type="TSectionRight" sourcerect="258,0,93,115" />
+        <VineSprite type="StumpTop" sourcerect="356,30,92,86" />
+        <VineSprite type="StumpLeft" sourcerect="356,30,92,86" />
+        <VineSprite type="StumpBottom" sourcerect="451,25,91,95" />
+        <VineSprite type="StumpRight" sourcerect="451,25,91,95" />
+      </VineSprites>
+    </Growable>
   </Item>
   
   <Item name="Egg-Plant" identifier="he-eggplant" category="Material" subcategory="Plants" Tags="mediumitem,plant,egg,largeegg" maxstacksize="1" maxstacksizecharacterinventory="1" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.8" impactsoundtag="impact_soft" damagedbyexplosions="true" damagedbyprojectiles="true" health="10" impacttolerance="4.0" pickdistance="60" interactdistance="60">

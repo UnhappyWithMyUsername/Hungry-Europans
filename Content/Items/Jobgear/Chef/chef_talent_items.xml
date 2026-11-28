@@ -1,6 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Override>
   <Items>
+  
+    <!-- TODO: the gardening update killed our sprinkler, I reduced the wateramount so it doesn't flood plants. Need to figure out if we actually want to use the new gardening system-->
     <Item name="Gardening Sprinkler" identifier="he-sprinkler" tags="talentitem,sprinkler" linkable="true" category="Misc" subcategory="Container" description="" canflipx="false" pickdistance="150" waterproof="false" isshootable="true" scale="0.5">
       <Sprite texture="%ModDir:2954998725%/Content/Items/Fabricators/Fabricators.png" sourcerect="0,1486,156,106" origin="0.5,0.5" />
       <Sprite texture="%ModDir:2954998725%/Content/Items/Fabricators/Fabricators.png" depth="0.591" sourcerect="0,1486,156,106" origin="0.5,0.5" />
@@ -27,7 +29,7 @@
       
       <!-- When active, water plants and reduce condition of keg. Reset charge to max after 10 seconds -->
       <!-- PLANTS HAVE AROUND 400 HEALTH. 20 CONDITION FOR 10 SECONDS IS ABOUT HALF OF THEIR TOTAL HEALTH -->
-      <RepairTool extinguishamount="50.0" range="300" spread="180" unskilledspread="180" barrelpos="0,0" repairthroughholes="true" characterusable="false" requireaimtouse="false" usablein="air" hititems="true" repairmultiple="true" wateramount="100" barrelrotation="270" >
+      <RepairTool extinguishamount="50.0" range="300" spread="180" unskilledspread="180" barrelpos="0,0" repairthroughholes="true" characterusable="false" requireaimtouse="false" usablein="air" hititems="true" repairmultiple="true" wateramount="10" barrelrotation="270" >
         <RequiredItem items="he-kegwater" type="Contained" />
         <StatusEffect type="OnNotContained" target="This" setvalue="true" requireaimtouse="false" />
         <StatusEffect type="OnContained" target="This" setvalue="true" requireaimtouse="true" />
