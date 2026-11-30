@@ -601,7 +601,7 @@ ProductSpawnChance
       GrowthWeights="1,0,0,0" >
       <ProducedItem identifier="saltgrenade" probabilityatmincondition="0.50" probabilityatmaxcondition="0.50" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="creepingorange" probabilityatmincondition="0.25" probabilityatmaxcondition="0.25" FertilizerConsumedPerFruiting="2" />
-      <ProducedItem identifier="saltvine" probabilityatmincondition="0.25" probabilityatmaxcondition="0.25" FertilizerConsumedPerFruiting="2" />
+      <ProducedItem identifier="saltbulb" probabilityatmincondition="0.25" probabilityatmaxcondition="0.25" FertilizerConsumedPerFruiting="2" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="0,0,256,256" />
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="256,0,256,256" />
