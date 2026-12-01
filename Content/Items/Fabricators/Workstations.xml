@@ -81,28 +81,48 @@
         Food consumption is Population/3, so one fish feeds three people. Two maximum skill dwellers can produce 6 fish/workshift, meaning sustaining 18 population
         Low skill dwellers (which is more likely) can sustain 9 population (if there are two)
         More efficient would be to have just one fisher who sustains 6 population to 12 population on their own, depending on skill -->
-        <ResourceGenerator diminishingreturnid="fisherworkstation" diminishingreturn="0.5">
-          <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="coldcaverns">
-            <ItemResourceItem item="ferrulusflesh" />
-            <ItemResourceItem item="illusoroidmantle" />
-          </ProducedResource>
-          <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="europanridge">
-            <ItemResourceItem item="ferrulusflesh" />
-            <ItemResourceItem item="illusoroidmantle" />
-            <ItemResourceItem item="tatterfishfillet" />
-          </ProducedResource>
-          <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="theaphoticplateau">
-            <ItemResourceItem item="illusoroidmantle" />
-            <ItemResourceItem item="tatterfishfillet" />
-            <ItemResourceItem item="charybtentacle" />
-          </ProducedResource>
-          <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="thegreatsea">
-            <ItemResourceItem item="charybtentacle" />
-            <ItemResourceItem item="ashacleviscera"/>
-          </ProducedResource>
-          <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="hydrothermalwastes">
-            <ItemResourceItem item="ashacleviscera"/>
+          
+        <ResourceGenerator diminishingreturnid="fisherworkstation" diminishingreturn="0.5">        
+          <!-- All biomes -->
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="1" AmountAtMaxSkill="2" biomes="coldcaverns,europanridge,theaphoticplateau,thegreatsea,hydrothermalwastes">
+            <ItemResourceItem item="he-crawlermeatchunk"/>
+            <ItemResourceItem item="he-mudraptormeatchunk"/>
+            <ItemResourceItem item="he-spinelingmeatchunk"/>
           </ProducedResource>          
+          <!-- Extra meat per biome, random based on skill -->
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
+            <ItemResourceItem item="he-crawlermeatchunk"/>
+            <ItemResourceItem item="he-mudraptormeatchunk"/>
+          </ProducedResource>
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="europanridge">
+            <ItemResourceItem item="he-crawlermeatchunk"/>
+            <ItemResourceItem item="he-mudraptormeatchunk"/>
+            <ItemResourceItem item="he-spinelingmeatchunk"/>
+            <ItemResourceItem item="he-hammerheadmeatchunk"/>
+          </ProducedResource>
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="theaphoticplateau">
+            <ItemResourceItem item="he-crawlermeatchunk"/>
+            <ItemResourceItem item="he-mudraptormeatchunk"/>
+            <ItemResourceItem item="he-spinelingmeatchunk"/>
+            <ItemResourceItem item="he-hammerheadmeatchunk"/>
+            <ItemResourceItem item="he-mantismeatchunk"/>
+            <ItemResourceItem item="he-milk"/>
+          </ProducedResource>
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="thegreatsea">
+            <ItemResourceItem item="he-mudraptormeatchunk"/>
+            <ItemResourceItem item="he-spinelingmeatchunk"/>
+            <ItemResourceItem item="he-threshermeatchunk"/>
+            <ItemResourceItem item="he-hammerheadmeatchunk"/>
+            <ItemResourceItem item="he-mantismeatchunk"/>
+            <ItemResourceItem item="he-molochmeatchunk"/>
+          </ProducedResource>
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="hydrothermalwastes">
+            <ItemResourceItem item="he-threshermeatchunk"/>
+            <ItemResourceItem item="he-hammerheadmeatchunk"/>
+            <ItemResourceItem item="he-mantismeatchunk"/>
+            <ItemResourceItem item="he-molochmeatchunk"/>
+            <ItemResourceItem item="he-milk"/>
+          </ProducedResource>
           
           <!-- <ProducedResource identifier="rawfish" AmountAtMinSkill="1" AmountAtMaxSkill="1" biomes="">
             <ItemResourceItem item="he-crawlermeatchunk"/>
@@ -117,6 +137,28 @@
             <ItemResourceItem item="he-milk"/>
           </ProducedResource> -->
           
+                  <!-- <ResourceGenerator diminishingreturnid="fisherworkstation" diminishingreturn="0.5">
+          <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="coldcaverns">
+            <ItemResourceItem item="ferrulusflesh" />
+            <ItemResourceItem item="illusoroidmantle" />
+          </ProducedResource> -->
+          <!-- <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="europanridge">
+            <ItemResourceItem item="ferrulusflesh" />
+            <ItemResourceItem item="illusoroidmantle" />
+            <ItemResourceItem item="tatterfishfillet" />
+          </ProducedResource> -->
+          <!-- <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="theaphoticplateau">
+            <ItemResourceItem item="illusoroidmantle" />
+            <ItemResourceItem item="tatterfishfillet" />
+            <ItemResourceItem item="charybtentacle" />
+          </ProducedResource> -->
+          <!-- <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="thegreatsea">
+            <ItemResourceItem item="charybtentacle" />
+            <ItemResourceItem item="ashacleviscera"/>
+          </ProducedResource> -->
+          <!-- <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="hydrothermalwastes">
+            <ItemResourceItem item="ashacleviscera"/>
+          </ProducedResource> -->
           
         </ResourceGenerator>
       </WorkstationComponent>
