@@ -49,7 +49,10 @@
         <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
         <SlotIcon slotindex="0" texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="896,0,128,128" origin="0.5,0.5" />
         <SlotIcon slotindex="1" texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="910,128,87,125" origin="0.5,0.5" />
-        <Containable items="wateringcan" />
+        <Containable items="wateringcan" >
+          <!-- refill watering can -->
+          <StatusEffect type="Always" targettype="Contained" targets="wateringcan" Condition="2.0" />    
+        </Containable>
         <SubContainer capacity="1" maxstacksize="1">
           <Containable items="fertilizer"  itempos="174,-62" />
         </SubContainer>
