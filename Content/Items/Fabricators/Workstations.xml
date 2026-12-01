@@ -23,7 +23,7 @@
         </ProducedResource>
       </ResourceGenerator>
     </WorkstationComponent>
-    <ItemContainer capacity="6" slotsperrow="3" canbeselected="true" msg="ItemMsgInteractSelect" SpawnWithId="ranchingguide,smallmudraptoregg,peanutegg,orangeboyegg,compactedmeatchunk,compactedmeatchunk,compactedmeatchunk,compactedmeatchunk,compactedmeatchunk,compactedmeatchunk" SpawnWithIdOnce="true">
+    <ItemContainer capacity="6" slotsperrow="3" canbeselected="true" msg="ItemMsgInteractSelect" SpawnWithId="ranchingguide,compactedmeatchunk" SpawnWithIdOnce="true">
       <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
       <Containable items="smallitem,mediumitem" />
     </ItemContainer>

@@ -73,9 +73,9 @@
   <!-- This one is the food for ranching, need to change the fabrication recipe -->
   <Item name="" identifier="compactedmeatchunk" Tags="smallitem,ranchingfood,monsterfood,petfood1,petfood2,petfood3" maxstacksize="8" health="50" damagedbyexplosions="true" category="Misc" scale="0.425" impactsoundtag="impact_metal_light" cargocontaineridentifier="metalcrate">
     <Price baseprice="50" sold="false" canbespecial="false" />
-    <Fabricate suitablefabricators="fabricator" amount="8" requiredtime="5" requiresrecipe="true" displayname="monstermeat">
-      <RequiredItem identifier="monstermeat" />
-      <RequiredItem identifier="halophytegrain" />
+    <Fabricate suitablefabricators="cuttingboard" amount="1" requiredtime="5" requiresrecipe="true" displayname="monstermeat">
+      <RequiredItem tag="meatchunk" />
+      <RequiredItem tag="seed" amount="5" />
     </Fabricate>
     <Sprite texture="%ModDir%/Content/Items/RanchingItems.png" depth="0.7" sourcerect="10,4,96,123" origin="0.5,0.5" />
     <Body width="90" height="114" density="1" />
