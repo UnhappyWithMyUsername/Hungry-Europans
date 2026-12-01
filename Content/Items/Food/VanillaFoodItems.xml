@@ -13,6 +13,7 @@
     <Resource identifier="basicfood" ratio="0.4"/>
     <Resource identifier="luxuryfood" ratio="0.1"/>
 
+  We might need to add an "ingredients" hidden resource? would be useless unless we add events relating to that resource
 
   List of tags used:
   monsterfood           is eaten by monsters in the ranching foodthrough, can be used to bait fish as well   
