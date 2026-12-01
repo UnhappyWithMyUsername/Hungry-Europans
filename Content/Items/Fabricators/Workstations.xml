@@ -193,6 +193,9 @@
       SkillIncreasePerWorldStep="100.0">
       <ResourceGenerator MaximumRecipesPerTick="1">
         <!-- Raw creature item -> cooked creature item -->
+        <!-- TODO: add every single fucking meal and recipe holy shit -->
+        <!-- TODO: add every single fucking meal and recipe holy shit -->
+        <!-- TODO: add every single fucking meal and recipe holy shit -->
         <ConvertItem resource="basicfood" OutputResource="luxuryfood">
           <ConsumedItem item="mantisroe" Amount="1" />
           <ProducedItem item="mantisroe_cooked" Amount="5" />
