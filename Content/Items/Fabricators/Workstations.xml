@@ -364,6 +364,137 @@
   </Item>
 
 
+  <!-- putting the foodthrough here for the time being; there's no need to override as this should only manage byproducts and what creatures can reproduce; the food can be harvested by butchering manually -->
+  <!-- <Item name="" identifier="foodtrough" category="Misc" Tags="planter,mediumitem,dontsellitems,creaturepen,donttakeitems,monsterfoodcontainer" scale="0.5" spritedepth="0.5" isshootable="true" GrabWhenSelected="true" canflipx="false">
+    <sprite texture="%ModDir%/Content/Items/RanchingItems.png" sourcerect="89,149,214,144" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+    <Body width="224" height="128" density="25" />
+    <PreferredContainer primary="crewcab"/>
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <ItemContainer capacity="3" maxstacksize="4" canbeselected="true" hideitems="true">
+      <GuiFrame relativesize="0.25,0.2" anchor="Center" style="ItemUI" />
+      <Containable items="monsterfood" />
+    </ItemContainer>
+    <Deconstruct time="30">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Holdable pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetach" MaxAttachedPerHull="1" MaxAttachedPerSub="0" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" holdpos="0,-80" handle1="-20,20" handle2="20,20" attachable="true" aimable="true"
+              AttachesToFloor="true" DisallowAttachingOverTags="container,planter" AllowInGameSpriteDepthEditing="true" />
+    <CreatureResourceGeneratorComponent 
+      KillPercentageWhenStarvingPerWorldStep="0.1" 
+      AngerPercentageWhenStarvingPerWorldStep="0.25" 
+      FeedDelay="120"
+      ChanceToRandomlyAttackFencePerSecond="0.025"
+      ResourceUIIdentifier="food">
+      <ResourceGenerator />
+
+      <CreatureGenerator speciesname="Mudraptor_hatchling" GrowsIntoSpeciesName="mudraptor" GrowsAfterWorldSteps="3" requiredresource="creaturefood" requiredamount="1">
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="Crawler_hatchling" GrowsIntoSpeciesName="crawler" GrowsAfterWorldSteps="2" requiredresource="creaturefood" requiredamount="1">
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="Mudraptor_pet" requiredresource="creaturefood" requiredamount="1">
+        <ProducedResource identifier="creatureproducts" amount="0.5">
+          <ItemResourceItem item="smallmudraptoregg" />
+        </ProducedResource>
+
+        <ProducedResource identifier="basicfood" amount="2">
+          <ItemResourceItem item="mudraptorexhausttubes" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="mudraptor" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.25" MinWorldStepsToReproduce="6" MinCreaturesToReproduce="2">
+        <ProducedResource identifier="creatureproducts" amount="1">
+          <ItemResourceItem item="smallmudraptoregg" />
+        </ProducedResource>
+
+        <ProducedResource identifier="basicfood" amount="4">
+          <ItemResourceItem item="mudraptorexhausttubes" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="pentalith" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.2" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="1">
+        <ProducedResource identifier="goods_mining" amount="3">
+          <ItemResourceItem item="triphylite" />
+          <ItemResourceItem item="titanium" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="crawler" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.4" MinWorldStepsToReproduce="3" MinCreaturesToReproduce="2">
+        <ProducedResource identifier="creatureproducts" amount="2">
+          <ItemResourceItem item="alienblood" />
+        </ProducedResource>
+
+        <ProducedResource identifier="basicfood" amount="2">
+          <ItemResourceItem item="crawlertorso" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="peanut" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.3" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="2">
+        <ProducedResource identifier="creatureproducts" amount="1">
+          <ItemResourceItem item="mucusball" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="psilotoad" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.4" MinWorldStepsToReproduce="4" MinCreaturesToReproduce="1">
+        <ProducedResource identifier="creatureproducts" amount="1">
+          <ItemResourceItem item="hallucinogenicbufotoxin" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="balloon" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.3" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="2">
+        <ProducedResource identifier="goods_mining" amount="2">
+          <ItemResourceItem item="dementonite" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="orangeboy" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.3" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="2">
+        <ProducedResource identifier="creatureproducts" amount="1">
+          <ItemResourceItem item="chitin" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+
+      <CreatureGenerator speciesname="Huskcontainer" requiredresource="creaturefood" requiredamount="1">
+        <ProducedResource identifier="goods_research" amount="1">
+          <ItemResourceItem item="huskeggsbasic" />
+        </ProducedResource>
+
+        <ProducedResource identifier="waste" amount="0.1">
+          <ItemResourceItem item="poop" />
+        </ProducedResource>
+      </CreatureGenerator>
+    </CreatureResourceGeneratorComponent>
+  </Item> -->
+
 
 </Items>
 </Override>
