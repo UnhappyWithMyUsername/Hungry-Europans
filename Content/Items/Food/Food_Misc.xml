@@ -1031,8 +1031,6 @@
       </Holdable>
       <AiTarget sightrange="1000" static="true" />
     </Item>
-  </Items>
-  
 
     <!-- pierogi (raw)  -->
     <Item name="Raw pierogi" identifier="he-pierogiraw" category="Misc" subcategory="Food" maxstacksize="4" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" description="" Tags="smallitem,fooditem,basicfooditem,allowinfryer,petfood1,petfood2,petfood3" useinhealthinterface="false" scale="0.5" impactsoundtag="impact_softitem" isshootable="True" requireaimtouse="True">
@@ -1116,6 +1114,6 @@
       </Holdable>
       <AiTarget sightrange="1000" static="true" />
     </Item>
-  
-  
+    
+  </Items>   
 </Override>
