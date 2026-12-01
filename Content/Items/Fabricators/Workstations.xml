@@ -231,6 +231,10 @@
             <ItemResourceItem item="elastinplant" /><!-- elastin source, only used for plastiseal / antibiotic glue -->
             <ItemResourceItem item="slimebacteria" /><!-- antibiotics source -->
           </ProducedResource>
+          <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
+            <ItemResourceItem item="he-seaweed" />
+            <ItemResourceItem item="he-jotato" />
+          </ProducedResource>
           
           <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="europanridge">
             <ItemResourceItem item="fiberplant" />
@@ -240,6 +244,10 @@
           <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="1" AmountAtMaxSkill="2" biomes="europanridge">
             <ItemResourceItem item="elastinplant" />
             <ItemResourceItem item="slimebacteria" />
+          </ProducedResource>
+          <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
+            <ItemResourceItem item="he-seaweed" />
+            <ItemResourceItem item="he-jotato" />
           </ProducedResource>
           
           <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="3" AmountAtMaxSkill="8" biomes="theaphoticplateau">
@@ -251,6 +259,10 @@
             <ItemResourceItem item="elastinplant" />
             <ItemResourceItem item="slimebacteria" />
           </ProducedResource>
+          <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
+            <ItemResourceItem item="he-seaweed" />
+            <ItemResourceItem item="he-jotato" />
+          </ProducedResource>
           
           <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="4" AmountAtMaxSkill="6" biomes="thegreatsea">
             <ItemResourceItem item="fiberplant" />
@@ -260,6 +272,10 @@
           <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="1" AmountAtMaxSkill="4" biomes="thegreatsea">
             <ItemResourceItem item="elastinplant" />
             <ItemResourceItem item="slimebacteria" />
+          </ProducedResource>
+          <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
+            <ItemResourceItem item="he-seaweed" />
+            <ItemResourceItem item="he-jotato" />
           </ProducedResource>
           
           <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="4" AmountAtMaxSkill="6" biomes="hydrothermalwastes">
@@ -271,6 +287,11 @@
             <ItemResourceItem item="elastinplant" />
             <ItemResourceItem item="slimebacteria" />
           </ProducedResource>
+          <ProducedResource identifier="goods_essentials_raw" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
+            <ItemResourceItem item="he-seaweed" />
+            <ItemResourceItem item="he-jotato" />
+          </ProducedResource>
+          
         </ResourceGenerator>
       </WorkstationComponent>
       <ItemContainer capacity="6" slotsperrow="3" canbeselected="true" msg="ItemMsgInteractSelect" SpawnWithId="plasmacutter" SpawnWithIdOnce="true">
