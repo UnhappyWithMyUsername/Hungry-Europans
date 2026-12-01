@@ -6,7 +6,7 @@
 <Override>
 <Items>
   <Item identifier="ranchersworkstation" descriptionidentifier="ranchersworkstation" spritecolor="255,255,255,255" category="Misc" Tags="workstation,monsterfoodcontainer" scale="0.5" isshootable="true" GrabWhenSelected="true">
-    <Sprite texture="%ModDir%/Content/Items/RanchingItems.png" sourcerect="315,3,419,337" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
+    <Sprite texture="%ModDir:DLC%/Content/Items/RanchingItems.png" sourcerect="315,3,419,337" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <WorkstationComponent JobTitle="dwellerjob.rancher" 
                           ResourceUIIdentifier="food"
                           MenuOrder="3" 
@@ -178,7 +178,7 @@
     <sprite texture="Content/Items/Workstations/workstations.png" sourcerect="0,672,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <Fabricator canbeselected="true" powerconsumption="0.0" msg="ItemMsgInteractSelect" createbuttontext="chefsworkstation.cook" ShowSortByDropdown="false" ShowAvailableOnlyTickBox="true" ShowCategoryButtons="false">
       <GuiFrame relativesize="0.4,0.5" style="ItemUI" anchor="Center" />
-      <sound file="%ModDir%/Content/Items/MACHINERY_chefStationLoop.ogg" type="OnActive" range="800.0" loop="true"/>
+      <sound file="%ModDir:DLC%/Content/Items/MACHINERY_chefStationLoop.ogg" type="OnActive" range="800.0" loop="true"/>
     </Fabricator>
     <ItemContainer capacity="5" canbeselected="true" hideitems="true" slotsperrow="5" uilabel="" allowuioverlap="true"/>
     <ItemContainer capacity="1" canbeselected="true" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true"/>
@@ -472,7 +472,7 @@
 
   <!-- putting the foodthrough here for the time being; there's no need to override as this should only manage byproducts and what creatures can reproduce; the food can be harvested by butchering manually -->
   <!-- <Item name="" identifier="foodtrough" category="Misc" Tags="planter,mediumitem,dontsellitems,creaturepen,donttakeitems,monsterfoodcontainer" scale="0.5" spritedepth="0.5" isshootable="true" GrabWhenSelected="true" canflipx="false">
-    <sprite texture="%ModDir%/Content/Items/RanchingItems.png" sourcerect="89,149,214,144" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
+    <sprite texture="%ModDir:DLC%/Content/Items/RanchingItems.png" sourcerect="89,149,214,144" depth="0.97" premultiplyalpha="false" origin="0.5,0.5" />
     <Body width="224" height="128" density="25" />
     <PreferredContainer primary="crewcab"/>
     <PreferredContainer secondary="outpoststoragecab"/>
