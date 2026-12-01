@@ -102,7 +102,22 @@
           </ProducedResource>
           <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="hydrothermalwastes">
             <ItemResourceItem item="ashacleviscera"/>
-          </ProducedResource>
+          </ProducedResource>          
+          
+          <!-- <ProducedResource identifier="rawfish" AmountAtMinSkill="1" AmountAtMaxSkill="1" biomes="">
+            <ItemResourceItem item="he-crawlermeatchunk"/>
+            <ItemResourceItem item="he-hammerheadmeatchunk"/>
+            <ItemResourceItem item="he-hammerheadspawnmeatchunk"/>
+            <ItemResourceItem item="he-mantismeatchunk"/>
+            <ItemResourceItem item="he-molochmeatchunk"/>
+            <ItemResourceItem item="he-mudraptormeatchunk"/>
+            <ItemResourceItem item="he-crawlermeatchunk"/>
+            <ItemResourceItem item="he-spinelingmeatchunk"/>
+            <ItemResourceItem item="he-threshermeatchunk"/>
+            <ItemResourceItem item="he-milk"/>
+          </ProducedResource> -->
+          
+          
         </ResourceGenerator>
       </WorkstationComponent>
       <ItemContainer capacity="6" slotsperrow="3" canbeselected="true" msg="ItemMsgInteractSelect" SpawnWithId="harpoongun,divingknife" SpawnWithIdOnce="true">
