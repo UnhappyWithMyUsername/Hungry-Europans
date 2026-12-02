@@ -6,8 +6,8 @@
 
   <FileGroup>
     <Conditional dependencies="dlc" />
-    <Item file="%ModDir%/Content/Items/Food/Vanillafooditems.xml" />
-    <Item file="%ModDir%/Content/Items/Fabricators/Workstations.xml" />
+    <!-- <Item file="%ModDir%/Content/Items/Food/Vanillafooditems.xml" />
+    <Item file="%ModDir%/Content/Items/Fabricators/Workstations.xml" /> -->
     <Afflictions file="%ModDir%/Content/Afflictions/DLCAfflictions.xml" />
   </FileGroup>
 
