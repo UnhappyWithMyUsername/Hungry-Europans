@@ -260,7 +260,7 @@
   </Item>
     
     <!-- "Endworm Parasite" -->
-    <Item name="" identifier="endwormparasites" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
+  <Item name="" identifier="endwormparasites" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
     <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
     <Body radius="12" height="20" density="10.5" />
     <Holdable canBeCombined="true" removeOnCombined="true" characterusable="false" slots="Any,RightHand,LeftHand" aimpos="32,15" holdangle="0" aimangle="70" aimable="false" msg="ItemMsgPickUpSelect">
@@ -271,17 +271,7 @@
   </Item>
     
     <!-- "Crawler Torso" -->
-    <Item name="" identifier="crawlertorso" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
-    <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
-    <Body radius="12" height="20" density="10.5" />
-    <Holdable canBeCombined="true" removeOnCombined="true" characterusable="false" slots="Any,RightHand,LeftHand" aimpos="32,15" holdangle="0" aimangle="70" aimable="false" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="Always" target="This">
-        <RemoveItem />
-      </StatusEffect>
-    </Holdable>
-    
-    <!-- "Tiger Thresher Breast Fillet" -->
-    <Item name="" identifier="tigerthresherbreastfillet" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
+  <Item name="" identifier="crawlertorso" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
     <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
     <Body radius="12" height="20" density="10.5" />
     <Holdable canBeCombined="true" removeOnCombined="true" characterusable="false" slots="Any,RightHand,LeftHand" aimpos="32,15" holdangle="0" aimangle="70" aimable="false" msg="ItemMsgPickUpSelect">
@@ -291,8 +281,19 @@
     </Holdable>
   </Item>
     
-    <!-- "Hammerhead Spawn Meat" -->
-    <Item name="" identifier="hammerheadspawnmeat" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
+  <!-- "Tiger Thresher Breast Fillet" -->
+  <Item name="" identifier="tigerthresherbreastfillet" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
+    <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
+    <Body radius="12" height="20" density="10.5" />
+    <Holdable canBeCombined="true" removeOnCombined="true" characterusable="false" slots="Any,RightHand,LeftHand" aimpos="32,15" holdangle="0" aimangle="70" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="Always" target="This">
+        <RemoveItem />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+    
+  <!-- "Hammerhead Spawn Meat" -->
+  <Item name="" identifier="hammerheadspawnmeat" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
     <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
     <Body radius="12" height="20" density="10.5" />
     <Holdable canBeCombined="true" removeOnCombined="true" characterusable="false" slots="Any,RightHand,LeftHand" aimpos="32,15" holdangle="0" aimangle="70" aimable="false" msg="ItemMsgPickUpSelect">
@@ -393,7 +394,6 @@
     </Holdable>
   </Item>
     
-  </Item>
   <!-- "Cooked Green Grasp" -->
   <Item name="" identifier="greengrasp_cooked" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
     <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
@@ -470,6 +470,7 @@
       </StatusEffect>
     </Holdable>
   </Item>
+  
   <!-- "Cooked Ashacle Viscera" -->
   <Item name="" identifier="ashacleviscera_cooked" tags="smallitem" category="Misc" subcategory="food" hideinmenus="true">
     <Sprite texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,128,64,64" origin="0.5,0.5" />
