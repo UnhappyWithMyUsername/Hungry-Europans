@@ -62,8 +62,8 @@ TODO: FOR DLC
 - Update plants to use the new gardening systems
 - Override every single DLC food item to remove them entirely and replace them with our own food? DLC food is just an inferior version of what we have and there's also some overlap with existing foods, like Moloch Milk
 - Override workstations to add HE recipes and remove vanilla ones
-
-
+- Allow catalog placement and adjustable depth for kitchen fabricators in outpost catalog
+- Add a kitchen module
 
 LIST OF FOODS IDEAS:
 
