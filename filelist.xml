@@ -8,6 +8,7 @@
     <Conditional dependencies="dlc" />
     <Item file="%ModDir%/Content/Items/Food/Vanillafooditems.xml" />
     <Item file="%ModDir%/Content/Items/Fabricators/Workstations.xml" />
+    <Afflictions file="%ModDir%/Content/Afflictions/DLCAfflictions.xml" />
   </FileGroup>
 
   <Afflictions file="%ModDir%/Content/Afflictions/FoodBuffs.xml" />
@@ -99,6 +100,4 @@
   <Submarine file="%ModDir%/Content/Submarines/Hungry Winterhalter Shuttle.sub" />
   <Submarine file="%ModDir%/Content/Submarines/Hungry Winterhalter.sub" />
   <Submarine file="%ModDir%/#Testkitchen.sub" />
-  <Item file="%ModDir%/Content/Items/Food/Vanillafooditems.xml" />
-  <Item file="%ModDir%/Content/Items/Fabricators/Workstations.xml" />
 </contentpackage>

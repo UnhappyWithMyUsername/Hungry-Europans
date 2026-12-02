@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Override>
+<Afflictions>
+
+  <!-- Override to make affliction invisible, reduce hunger and give stuffed -->
+  <Nourished
+    name="Nourished"
+    identifier="nourished"
+    type="nourishment"
+    isbuff="true"
+    limbspecific="false"
+    indicatorlimb="Torso"
+    maxstrength="100"
+    affectmachines="false"
+    showiconthreshold="1000"
+    showicontoothersthreshold="1000"
+    showinhealthscannerthreshold="1000">
+    <Description
+      textidentifier="afflictiondescription.nourished.self"
+      target="Self"
+      minstrength="0"
+      maxstrength="100" />
+    <Effect minstrength="0" maxstrength="100" strengthchange="-1">
+      <StatusEffect target="Character" >
+        <ReduceAffliction identifier="hunger" strength="1" />
+      </StatusEffect>
+      <StatusEffect target="Character" >
+        <Conditional hunger="lte 0" />
+        <Affliction identifier="he-stuffed" strength="1" />
+      </StatusEffect>
+    </Effect>
+    <icon texture="%ModDir:DLC%/Content/UI/DLCIconAtlas.png" sourcerect="384,0,128,128" color="10,193,114,255" origin="0,0"/>
+  </Nourished>
+  
+</Afflictions>
+</Override>
