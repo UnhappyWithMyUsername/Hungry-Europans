@@ -914,6 +914,7 @@
       <TagAction criteria="itemtag:rightplanter" tag="rightplanter" />
       <TagAction criteria="itemtag:leftplanter" tag="leftplanter" />
       <TagAction criteria="itemtag:tutorialplantedseed" tag="tutorialplantedseed" />
+      <TagAction criteria="itemtag:tutorialdecayedseed" tag="tutorialdecayedseed" />
       <TagAction criteria="itemtag:hydroponicplanter" tag="tutorialhydroponics" />
       <TagAction criteria="itemtag:tutorialemptykeghydro" tag="tutorialemptykeghydro" />
       <TagAction criteria="itemtag:tutorialseawaterkeghydro" tag="tutorialseawaterkeghydro" />
@@ -942,17 +943,18 @@
       <!-- start tutorial and close door -->
       <Label name="acceptbotanytutorial" />
       <StatusEffectAction targettag="botanydoor">
-        <StatusEffect target="This" noninteractable="true" spritecolor="150,150,150,255" setvalue="true" />
+        <StatusEffect target="This" noninteractable="true" isopen="false" spritecolor="150,150,150,255" setvalue="true" />
       </StatusEffectAction>
       <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c2" />
+      <StatusEffectAction targettag="tutorialdecayedseed">
+        <Conditional decayed="true" targetitemcomponent="Growable" />
+      </StatusEffectAction>
       <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c3" />
       <SpawnAction ItemIdentifier="creepingorangevineseed" TargetTag="tutorialseed" TargetInventory="player" Amount="1" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.uprootplant" />
-      <StatusEffectAction targettag="leftplanter">
-        <StatusEffect target="This" noninteractable="false" setvalue="true" />
-      </StatusEffectAction>
       <StatusEffectAction targettag="rightplanter">
         <StatusEffect target="This" noninteractable="false" setvalue="true" />
+        <StatusEffect target="This" CurrentWater="50" Fertilizer="5" setvalue="true" />
       </StatusEffectAction>
       <Label name="checkforseedplanted" />
       <TutorialHighlightAction state="true" targettag="rightplanter" />
@@ -966,6 +968,7 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.uprootplant" />
       <TutorialHighlightAction state="false" targettag="rightplanter" />
       <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c4" />
+      <!-- <SpawnAction ItemIdentifier="plantergoggles" TargetTag="tutorialgoggles" TargetInventory="player" Amount="1" /> -->
       <EventObjectiveAction type="add" id="tutorial_HE.objective.fertilizeplant" />
       <TutorialHighlightAction state="true" targettag="rightplanter" />
       <StatusEffectAction targettag="tutorialfertilizerwaterer">
@@ -973,7 +976,7 @@
       </StatusEffectAction>
       <Label name="checkforfertilized" />
       <CheckConditionalAction targettag="rightplanter">
-        <Conditional fertilizer="gt 0" targetitemcomponent="Planter" />
+        <Conditional normalizedfertilizerlevel="gt 0.4" targetitemcomponent="Planter" />
         <Success>
           <!-- continue -->
         </Success>
@@ -985,10 +988,14 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.fertilizeplant" />
       <TutorialHighlightAction state="false" targettag="rightplanter" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.waterplant" />
+      <StatusEffectAction targettag="leftplanter">
+        <StatusEffect target="This" noninteractable="false" setvalue="true" />
+        <StatusEffect target="This" CurrentWater="10" Fertilizer="50" setvalue="true" />
+      </StatusEffectAction>
       <TutorialHighlightAction state="true" targettag="leftplanter" />
       <Label name="checkforwatered" />
-      <CheckConditionalAction targettag="tutorialplantedseed">
-        <Conditional Health="gt 999998" targetitemcomponent="Growable" />
+      <CheckConditionalAction targettag="leftplanter">
+        <Conditional normalizedwaterlevel="gt 0.65" targetitemcomponent="Planter" />
         <Success>
           <!-- continue -->
         </Success>

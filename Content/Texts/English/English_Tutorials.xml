@@ -29,7 +29,7 @@
 <tutorial_HE.objective.drinkbottle>Drink (Hold [Aim])</tutorial_HE.objective.drinkbottle>
 <tutorial_HE.objective.uprootplant>Uproot the dead plant and plant the seed</tutorial_HE.objective.uprootplant>
 <tutorial_HE.objective.fertilizeplant>Use fertilizer on the new plant</tutorial_HE.objective.fertilizeplant>
-<tutorial_HE.objective.waterplant>Water the other plant</tutorial_HE.objective.waterplant>
+<tutorial_HE.objective.waterplant>Water the plant on the left</tutorial_HE.objective.waterplant>
 <tutorial_HE.objective.hybridizeplant>Use the research station to create a hybrid plant</tutorial_HE.objective.hybridizeplant>
 <tutorial_HE.objective.removekeg>Remove the empty keg</tutorial_HE.objective.removekeg>
 <tutorial_HE.objective.putkeginhydroponics>Put the sea water keg inside the Hydroponic planter</tutorial_HE.objective.putkeginhydroponics>
@@ -61,14 +61,14 @@
 <EventText.tutorial_botany.o1>I want to learn.</EventText.tutorial_botany.o1>
 <EventText.tutorial_botany.o2>Not interested.</EventText.tutorial_botany.o2>
 <EventText.tutorial_botany.o3>Tempskip</EventText.tutorial_botany.o3>
-<EventText.tutorial_botany.c2>It's quite simple really, you put a seed in a pot, water it a little and watch it grow. All you have to do is not set your submarine on fire.</EventText.tutorial_botany.c2>
+<EventText.tutorial_botany.c2>It's quite simple really, you put a seed in a pot, water and fertilize the right amount and watch it grow. Easy enough right?</EventText.tutorial_botany.c2>
 <EventText.tutorial_botany.c3>What the... it looks like one of my plants just died. Replace it for me would you? Grab this seed, uproot the weeds and plant the seed.</EventText.tutorial_botany.c3>
-<EventText.tutorial_botany.c4>It will take a while for the plant to reach maturity. We can speed that up with a bit of fertilizer. And give it some water would you?</EventText.tutorial_botany.c4>
-<EventText.tutorial_botany.c5>Very good. It looks like our other plant just yielded a fruit. You know they're ripe when they fall on the floor, that's just how nature works.</EventText.tutorial_botany.c5>
+<EventText.tutorial_botany.c4>It will take a while for the plant to reach maturity. Make sure it gets enough fertilizer, but not too much. And give the plant on the left some water would you?</EventText.tutorial_botany.c4>
+<EventText.tutorial_botany.c5>Very good. It looks like our other plant just yielded a fruit. You know they're ripe when they fall on the floor, that's how nature works.</EventText.tutorial_botany.c5>
 <EventText.tutorial_botany.c6>Now come over here. I need to show you a fun project I've been working on: creating new species of fruit. I call them hybrids.</EventText.tutorial_botany.c6>
-<EventText.tutorial_botany.c7>I've put two fruits inside that research station. Personnaly, I have no idea what to expect, so I'll let you press the button.</EventText.tutorial_botany.c7>
+<EventText.tutorial_botany.c7>I've put two fruits inside that research station. Personally, I have no idea what to expect, so I'll let you press the button.</EventText.tutorial_botany.c7>
 <EventText.tutorial_botany.c8>Never seen this one before! I'll have to grow it later. But enough talked about the house plants...</EventText.tutorial_botany.c8>
-<EventText.tutorial_botany.c9>Now I want to introduce you to hydroponics. These devices recreate the growth environment of Europan native plants. All it takes is a bit of water, fertilizer and electricity.</EventText.tutorial_botany.c9>
+<EventText.tutorial_botany.c9>Now I want to introduce you to aquaculture. These devices safely recreate the growth environment of Europan native plants. All it takes is a bit of water, fertilizer and electricity.</EventText.tutorial_botany.c9>
 <EventText.tutorial_botany.c10>Looks like this one is out of sea water. Remove that empty keg and grab the one by the door.</EventText.tutorial_botany.c10>
 <EventText.tutorial_botany.c11>And now we wait. It takes a while for plants to grow, so don't be in a rush. </EventText.tutorial_botany.c11>
 <EventText.tutorial_botany.c12>Well it looks like you do have a green thumb after all! I've got nothing left to teach you. Before you leave, can you turn the sprinkler on?</EventText.tutorial_botany.c12>
