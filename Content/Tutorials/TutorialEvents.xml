@@ -61,9 +61,9 @@
       <WaitAction time="1" />
       <NPCFollowAction npctag="masterchef" targettag="player" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TriggerAction target1tag="masterchef" target2tag="player" radius="150" waitforinteraction="false" />
-      <ConversationAction ContinueConversation="true" ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c1" targettag="player" />
-      <ConversationAction ContinueConversation="true" ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c2" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c3" />
+      <ConversationAction ContinueConversation="true" ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c1" targettag="player" />
+      <ConversationAction ContinueConversation="true" ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c2" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c3" />
       <NPCFollowAction npctag="masterchef" targettag="kitchen" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <!--<EventObjectiveAction type="add" id="Follow the Master Chef" />-->
       <TriggerAction target1tag="masterchef" target2tag="kitchen" radius="0" waitforinteraction="false" />
@@ -72,17 +72,17 @@
       <TriggerAction target1tag="player" target2tag="kitchen" radius="0" waitforinteraction="false" />
       <TriggerAction target1tag="masterchef" target2tag="player" radius="300" waitforinteraction="true" />
       <!--<EventObjectiveAction type="completeandremove" identifier="Follow the Master Chef" />-->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c4" targettag="player">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c4" targettag="player">
         <Option text="EventText.tutorial_chef.o1">
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o1.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o1.c1" targettag="player" />
           <GoTo name="continuecheftutorial" />
         </Option>
         <Option text="EventText.tutorial_chef.o2">
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o2.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o2.c1" targettag="player" />
           <GoTo name="skip_kitchenexplanations" />
         </Option>
         <Option text="EventText.tutorial_chef.o3">
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o3.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o3.c1" targettag="player" />
           <!-- load in secondary tutorials -->
           <TriggerEventAction identifier="tutorial_leave" />
           <TriggerEventAction identifier="tutorial_botany" />
@@ -95,13 +95,13 @@
       <Label name="pausecheftutorial" />
       <NPCWaitAction npctag="masterchef" wait="true" />
       <TriggerAction target1tag="masterchef" target2tag="player" radius="300" waitforinteraction="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.resume" targettag="player">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.resume" targettag="player">
         <Option text="EventText.tutorial_chef.o1">
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o1.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o1.c1" targettag="player" />
           <GoTo name="continuecheftutorial" />
         </Option>
         <Option text="EventText.tutorial_chef.o2">
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o2.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.o2.c1" targettag="player" />
           <GoTo name="skip_kitchenexplanations" />
         </Option>
         <Option text="EventText.tutorial_chef.o3.2">
@@ -112,54 +112,54 @@
       <!-- explain refrigerator -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialfridge" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialfridge" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c5" targettag="player" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c6" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c5" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c6" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialfridge" />
       <!-- explain kitchen counter -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialkitchencounter" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialkitchencounter" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c7" targettag="player" />
-      <ConversationAction ContinueConversation="true" ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c8" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c7" targettag="player" />
+      <ConversationAction ContinueConversation="true" ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c8" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialkitchencounter" />
       <!-- explain kitchen pantry -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialkitchenpantry" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialkitchenpantry" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c9" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c9" targettag="player" />
       <TriggerAction target1tag="masterchef" target2tag="player" radius="150" waitforinteraction="false" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c10" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c10" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialkitchenpantry" />
       <!-- explain blender -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialblender" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialblender" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c11" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c11" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialblender" />
       <!-- explain grill -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialgrill" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialgrill" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c12" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c12" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialgrill" />
       <!-- explain fryer -->
       <NPCFollowAction npctag="masterchef" targettag="player" follow="true" AbandonOnReset="false" ForceWalk="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c13" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c13" targettag="player" />
       <!-- explain oven -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialoven" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialoven" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c14" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c14" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialoven" />
       <!-- explain stove -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialstove" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialstove" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c15" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c15" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialstove" />
       <!-- explain sink -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialsink" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialsink" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c16" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c16" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialsink" />
       <!-- explain cutting board -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialcuttingboard" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TutorialHighlightAction state="true" targettag="tutorialcuttingboard" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c17" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c17" targettag="player" />
       <TutorialHighlightAction state="false" targettag="tutorialcuttingboard" />
       <!-- start of cooking tutorial -->
       <Label name="skip_kitchenexplanations" />
@@ -174,7 +174,7 @@
       <!-- spawn a customer and have them walk to the chef -->
       <SpawnAction npcsetidentifier="he-tutorialnpcs" npcidentifier="tutorial_commoner" targettag="hungryeuropan" spawnlocation="Outpost" spawnpointtag="npcdoor" offset="0" />
       <NPCFollowAction npctag="hungryeuropan" targettag="masterchef" follow="true" AbandonOnReset="false" ForceWalk="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c18" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c18" targettag="player" />
       <TriggerAction target1tag="hungryeuropan" target2tag="masterchef" radius="150" waitforinteraction="false" />
       <NPCFollowAction npctag="masterchef" targettag="hungryeuropan" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <!-- have the customer and the chef talk to each other (customer orders spaghetti and minceballs) -->
@@ -195,7 +195,7 @@
       <TriggerAction target1tag="hungryeuropan" target2tag="targetchair" radius="170" waitforinteraction="false" />
       <NPCOperateItemAction NPCTag="hungryeuropan" TargetTag="targetchair" ItemComponentName="Controller" Operate="true" />
       <!-- instruct player to obtain dirty pot -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c19" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c19" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialpot" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.collectpot" />
       <TriggerAction target1tag="player" target2tag="tutorialpot" radius="35" waitforinteraction="false" />
@@ -215,7 +215,7 @@
       <ClearTagAction tag="tutorialpot" />
       <!-- instruct player to clean pot at sink -->
       <TutorialHighlightAction state="true" targettag="tutorialsink" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c20" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c20" targettag="player" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.cleanpot" />
       <WaitForItemFabricatedAction CharacterTag="player" ItemIdentifier="he-pot" Amount="1" ApplyTagToItem="tutorialpot" />
       <Label name="checkforcleanpot" />
@@ -231,7 +231,7 @@
       <InventoryHighlightAction targettag="player" itemidentifier="he-pot" />
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.cleanpot" />
       <!-- instruct player to fillpot at the sink -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c21" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c21" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialpot" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.fillpot" />
       <WaitForItemFabricatedAction CharacterTag="player" ItemIdentifier="he-potwithwater" Amount="1" ApplyTagToItem="tutorialpot" />
@@ -250,7 +250,7 @@
       <TutorialHighlightAction state="false" targettag="tutorialpot" />
       <!-- instruct the player to place the filled pot onto the stove -->
       <TutorialHighlightAction state="true" targettag="tutorialstove" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c22" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c22" targettag="player" />
       <InventoryHighlightAction targettag="player" itemidentifier="he-potwithwater" />
       <Label name="checkforpotonstove" />
       <CheckItemAction targettag="tutorialstove" itemidentifiers="he-potwithwater" amount="1" recursive="true">
@@ -264,7 +264,7 @@
       </CheckItemAction>
       <TutorialHighlightAction state="false" targettag="tutorialstove" />
       <!-- instruct the player to grab flour, salt, yeast and water from the kitchen counter -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c23" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c23" targettag="player" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.collectflour" />
       <TutorialHighlightAction state="true" targettag="tutorialkitchencounter" />
       <TutorialHighlightAction state="true" targettag="tutorialflour" />
@@ -319,7 +319,7 @@
       <TutorialHighlightAction state="false" targettag="tutorialwater" />
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.collectflour" />
       <!-- instruct the player to make dough at the cutting board -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c24" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c24" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialcuttingboard" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.makedough" />
       <WaitForItemFabricatedAction CharacterTag="player" ItemIdentifier="he-dough" Amount="1" ApplyTagToItem="tutorialdough" />
@@ -336,7 +336,7 @@
       <InventoryHighlightAction targettag="player" itemidentifier="he-dough" />
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.makedough" />
       <!-- instruct the player to make raw pasta at the cutting board -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c25" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c25" targettag="player" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.makepasta" />
       <WaitForItemFabricatedAction CharacterTag="player" ItemIdentifier="he-rawpasta" Amount="1" ApplyTagToItem="tutorialpasta" />
       <Label name="checkforpasta" />
@@ -352,7 +352,7 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.makepasta" />
       <TutorialHighlightAction state="false" targettag="tutorialcuttingboard" />
       <!-- give a cleaver to the player and ask them to follow the chef for meat harvesting -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c26" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c26" targettag="player" />
       <StatusEffectAction targettag="player">
         <StatusEffect target="This">
           <SpawnItem identifier="he-cleaver" spawnposition="ThisInventory" equip="true" />
@@ -369,7 +369,7 @@
       </StatusEffectAction>
       <NPCFollowAction npctag="masterchef" targettag="player" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <!-- instruct the player to kill the crawler and harvest its meat (player is set to godmode during this to prevent injuries from fighting the crawler) -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c27" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c27" targettag="player" />
       <NPCFollowAction npctag="masterchef" targettag="player" follow="false" AbandonOnReset="false" ForceWalk="true" />
       <NPCFollowAction npctag="masterchef" targettag="chefcrawlerposition" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.butchercrawler" />
@@ -390,13 +390,13 @@
       <TutorialHighlightAction state="false" targettag="tutorialcrawler" />
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.butchercrawler" />
       <!-- instruct the player to follow the chef back to the kitchen -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c28" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c28" targettag="player" />
       <NPCFollowAction npctag="masterchef" targettag="tutorialcoffeemachine" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <TriggerAction target1tag="player" target2tag="kitchen" radius="0" waitforinteraction="false" />
       <WaitAction time="1" />
       <!-- instruct the player to make raw crawler meat from the harvested meat chunk -->
       <NPCFollowAction npctag="masterchef" targettag="player" follow="true" AbandonOnReset="false" ForceWalk="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c29" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c29" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialcuttingboard" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.makecrawlermeat" />
       <InventoryHighlightAction targettag="player" itemidentifier="he-crawlermeatchunk" />
@@ -414,7 +414,7 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.makecrawlermeat" />
       <TutorialHighlightAction state="false" targettag="tutorialcuttingboard" />
       <!-- instruct the player to grab ketchup and an empty plate from the kitchen counter, then cook the finished meal at the stove using the collected ingredients -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c30" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c30" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialstove" />
       <TutorialHighlightAction state="true" targettag="tutorialkitchencounter" />
       <TutorialHighlightAction state="true" targettag="tutorialrawcrawlermeat" />
@@ -490,13 +490,13 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.makespaghetti" />
       <TutorialHighlightAction state="false" targettag="tutorialstove" />
       <!-- instruct the player to bring the meal to the customer-->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c31" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c31" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialmeal" />
       <TutorialHighlightAction state="true" targettag="hungryeuropan" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.givespaghetti" />
       <Label name="checkformeal" />
       <TriggerAction target1tag="player" target2tag="hungryeuropan" radius="1000" waitforinteraction="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef.c32" targettag="player">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef.c32" targettag="player">
         <Option text="EventText.tutorial_chef..o1">
           <CheckItemAction targettag="player" itemidentifiers="he-spaghettimeatballs" amount="1" recursive="true">
             <Success>
@@ -505,7 +505,7 @@
               <TutorialHighlightAction state="false" targettag="hungryeuropan" />
               <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.givespaghetti" />
               <RemoveItemAction targettag="tutorialmeal" amount="1" />
-              <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef..o1.c1" targettag="player" />
+              <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef..o1.c1" targettag="player" />
               <SpawnAction ItemIdentifier="he-spaghettimeatballs" TargetTag="removethis" TargetInventory="hungryeuropan" />
               <SpawnAction ItemIdentifier="he-fork" TargetTag="removethis" TargetInventory="hungryeuropan" />
               <WaitAction time="1" />
@@ -533,7 +533,7 @@
             </Success>
             <Failure>
               <!-- customer has not yet received the meal so we loop back to check for it again -->
-              <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef..o1.c2" targettag="player">
+              <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef..o1.c2" targettag="player">
                 <Option text="EventText.tutorial_chef..o1.o1" endconversation="true" />
               </ConversationAction>
               <GoTo name="checkformeal" />
@@ -542,7 +542,7 @@
         </Option>
         <Option text="EventText.tutorial_chef..o2">
           <!-- customer has not yet received the meal so we loop back to check for it again -->
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef..o2.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="hungryeuropan" dialogtype="regular" text="EventText.tutorial_chef..o2.c1" targettag="player" />
           <GoTo name="checkformeal" />
         </Option>
       </ConversationAction>
@@ -568,7 +568,7 @@
         </StatusEffect>
       </StatusEffectAction>
       <NPCFollowAction npctag="deliveryguy" targettag="masterchef" follow="true" AbandonOnReset="false" ForceWalk="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c33" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c33" targettag="player" />
       <TriggerAction target1tag="deliveryguy" target2tag="masterchef" radius="150" waitforinteraction="false" />
       <NPCFollowAction npctag="masterchef" targettag="deliveryguy" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <!-- have the delivery guy and chef talk to each other -->
@@ -613,7 +613,7 @@
       <NPCFollowAction npctag="masterchef" targettag="player" follow="true" AbandonOnReset="true" ForceWalk="true" />
       <WaitAction time="2" />
       <!-- some long dialog to keep the player busy with reading while the event is dealing with the despawning of the delivery guy -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="true" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c34" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="true" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c34" targettag="player" />
       <TriggerAction target1tag="deliveryguy" target2tag="exitdoor" radius="170" waitforinteraction="false" />
       <NPCOperateItemAction NPCTag="deliveryguy" TargetTag="exitdoor" ItemComponentName="Controller" Operate="true" />
       <TriggerAction target1tag="deliveryguy" target2tag="exitdoor" radius="60" waitforinteraction="false" />
@@ -636,8 +636,8 @@
       <ClearTagAction tag="exitdoor" />
       <WaitAction time="4" />
       <!-- instruct player to go and collect the fryer and red wire from the storage room -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c35" targettag="player" />
-      <ConversationAction ContinueConversation="true" ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c36" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c35" targettag="player" />
+      <ConversationAction ContinueConversation="true" ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c36" targettag="player" />
       <!-- FOR SOME REASON THE CHEF STARTS FOLLOWING THE PLAYER AGAIN AFTER THIS, EVEN THOUGH THERE IS NO FOLLOW ACTION TO DO SO | workaround seems to be to keep this NPCFollowAction in the CheckItemAction loop too -->
       <NPCFollowAction npctag="masterchef" targettag="tutorialkitchencounter" follow="true" AbandonOnReset="false" ForceWalk="true" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.getfryerandwire" />
@@ -676,7 +676,7 @@
       <TutorialHighlightAction state="true" targettag="tutorialkitchencounter" />
       <TutorialHighlightAction state="false" targettag="tutorialwire" />
       <!-- instruct the player to put the fryer installation into the kitchen counter -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c37" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c37" targettag="player" />
       <Label name="checkforfryerinstalled" />
       <CheckItemAction targettag="tutorialkitchencounter" itemidentifiers="he-fryer_installation" amount="1" recursive="false">
         <Success>
@@ -693,7 +693,7 @@
       <!-- instruct the player to wire the fryer to the kitchen counter -->
       <TagAction criteria="itemtag:fryer_installed" tag="tutorialfryer" />
       <NPCFollowAction npctag="masterchef" targettag="player" follow="true" AbandonOnReset="false" ForceWalk="true" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c38" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c38" targettag="player" />
       <StatusEffectAction targettag="player">
         <StatusEffect target="This">
           <SpawnItem identifier="screwdriver" spawnposition="ThisInventory" equip="true" />
@@ -718,7 +718,7 @@
       <TutorialHighlightAction state="false" targettag="tutorialfryer" />
       <TutorialHighlightAction state="false" targettag="tutorialwire" />
       <!-- instruct the player to grab cooking oil from the kitchen counter and 3 hammerhead spawns from the fridge -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c39" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c39" targettag="player" />
       <TutorialHighlightAction state="true" targettag="tutorialkitchencounter" />
       <TutorialHighlightAction state="true" targettag="tutorialfridge" />
       <TutorialHighlightAction state="true" targettag="tutorialoil" />
@@ -750,7 +750,7 @@
       <TutorialHighlightAction state="false" targettag="tutorialfridge" />
       <TutorialHighlightAction state="false" targettag="tutorialoil" />
       <TutorialHighlightAction state="true" targettag="tutorialfryer" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c40" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c40" targettag="player" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.turnonfryer" />
       <Label name="checkforoilandhammerheadsinfryer" />
       <CheckItemAction targettag="tutorialfryer" itemidentifiers="he-hammerheadspawnmeatchunk" amount="3" recursive="true">
@@ -795,7 +795,7 @@
       <TagAction criteria="itemidentifier:he-cookedhammerheadspawnfried" tag="tutorialhammerheadspawnfried" continueifnotargetsfound="true" />
       <TutorialHighlightAction state="true" targettag="tutorialfryer" />
       <TutorialHighlightAction state="true" targettag="tutorialhammerheadspawnfried" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c41" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c41" targettag="player" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.collecthammies" />
       <Label name="checkforfriedhammerheadspawns" />
       <CheckItemAction targettag="player" itemidentifiers="he-cookedhammerheadspawnfried" amount="3" recursive="true">
@@ -809,7 +809,7 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.collecthammies" />
       <TutorialHighlightAction state="false" targettag="tutorialfryer" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c42" targettag="player">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c42" targettag="player">
         <Option text="EventText.tutorial_chef..o3" endconversation="true" />
       </ConversationAction>
       <StatusEffectAction targettag="tutorialhammerheadspawnfried">
@@ -826,9 +826,9 @@
       <!-- chef automatically "eats" the fried hammerhead spawns for 10 seconds -->
       <WaitAction time="10" />
       <!-- \\\\\ DRINKING & EATING TUTORIAL START ///// -->
-      <ConversationAction ContinueConversation="true" ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c43" targettag="player" />
+      <ConversationAction ContinueConversation="true" ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c43" targettag="player" />
       <AfflictionAction targettag="player" affliction="thirst" strength="40" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c44" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c44" targettag="player" />
       <SpawnAction ItemIdentifier="he-emptybottle" TargetInventory="player" Amount="2" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.fillbottleswater" />
       <TutorialHighlightAction state="true" targettag="tutorialsink" />
@@ -845,10 +845,10 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.fillbottleswater" />
       <TutorialHighlightAction state="false" targettag="tutorialsink" />
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c45" targettag="player">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c45" targettag="player">
         <Option text="EventText.tutorial_chef..o4">
           <RemoveItemAction targettag="tutorialwaterbottle" amount="1" />
-          <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef..o4.c1" targettag="player" />
+          <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef..o4.c1" targettag="player" />
         </Option>
       </ConversationAction>
       <EventObjectiveAction type="add" id="tutorial_HE.objective.openbottle" />
@@ -888,7 +888,7 @@
       <!-- dishwasher tutorial (unpack a dishwasher tablet, insert dirty dishes, turn on dishwasher, collect clean dishes) -->
       <!-- Add-On exclusive - cleaning tutorial (clean food waste with mop, wash clothes, take a shower) -->
       <!-- <Label name="tempskip" /> -->
-      <ConversationAction ForceSay="true" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c46" targettag="player" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" EndEventIfInterrupted="false" IgnoreInterruptDistance="true" ContinueAutomatically="false" WaitForInteraction="false" SpeakerTag="masterchef" eventsprite="masterchef" dialogtype="regular" text="EventText.tutorial_chef.c46" targettag="player" />
       <NPCFollowAction npctag="masterchef" targettag="player" follow="false" AbandonOnReset="false" ForceWalk="true" />
       <TagAction criteria="bot" tag="bot" />
       <CountTargetsAction targettag="bot" minamount="4">
@@ -932,7 +932,7 @@
       <NPCOperateItemAction NPCTag="botanyguy" TargetTag="botanychair" ItemComponentName="Controller" Operate="true" />
       <Label name="loopbotanytutorial" />
       <TriggerAction target1tag="player" target2tag="botanyguy" radius="150" waitforinteraction="true" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c1">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c1">
         <Option text="EventText.tutorial_botany.o1">
           <GoTo name="acceptbotanytutorial" EndConversation="false" />
         </Option>
@@ -945,11 +945,11 @@
       <StatusEffectAction targettag="botanydoor">
         <StatusEffect target="This" noninteractable="true" isopen="false" spritecolor="150,150,150,255" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c2" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c2" />
       <StatusEffectAction targettag="tutorialdecayedseed">
         <Conditional decayed="true" targetitemcomponent="Growable" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c3" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c3" />
       <SpawnAction ItemIdentifier="creepingorangevineseed" TargetTag="tutorialseed" TargetInventory="player" Amount="1" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.uprootplant" />
       <StatusEffectAction targettag="rightplanter">
@@ -967,7 +967,7 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.uprootplant" />
       <TutorialHighlightAction state="false" targettag="rightplanter" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c4" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c4" />
       <!-- <SpawnAction ItemIdentifier="plantergoggles" TargetTag="tutorialgoggles" TargetInventory="player" Amount="1" /> -->
       <EventObjectiveAction type="add" id="tutorial_HE.objective.fertilizeplant" />
       <TutorialHighlightAction state="true" targettag="rightplanter" />
@@ -1008,9 +1008,9 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.waterplant" />
       <TutorialHighlightAction state="false" targettag="leftplanter" />
       <SpawnAction ItemIdentifier="bubbleberries" TargetTag="tutorialberries" spawnpointtag="leftplanter" Amount="1" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c5" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c5" />
       <TutorialHighlightAction state="true" targettag="tutorialberries" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c6" endconversation="true" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c6" endconversation="true" />
       <StatusEffectAction targettag="tutorialresearchstation">
         <StatusEffect target="This" noninteractable="false" setvalue="true" />
       </StatusEffectAction>
@@ -1020,7 +1020,7 @@
       <StatusEffectAction targettag="hybridfruitingredient">
         <StatusEffect target="This" noninteractable="true" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c7" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c7" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.hybridizeplant" />
       <TutorialHighlightAction state="true" targettag="hybridfruitingredient" />
       <Label name="checkforhybridplant" />
@@ -1031,15 +1031,15 @@
         </Failure>
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.hybridizeplant" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c8" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c9" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c8" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c9" />
       <StatusEffectAction targettag="tutorialhydroponics">
         <StatusEffect target="This" noninteractable="false" IsOn="true" targetitemcomponent="LightComponent" setvalue="true" />
       </StatusEffectAction>
       <StatusEffectAction targettag="tutorialemptykeghydro">
         <StatusEffect target="This" noninteractable="false" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c10" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c10" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.removekeg" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.putkeginhydroponics" />
       <TutorialHighlightAction state="true" targettag="tutorialhydroponics" />
@@ -1068,8 +1068,8 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.putkeginhydroponics" />
       <TutorialHighlightAction state="false" targettag="tutorialhydroponics" />
       <TutorialHighlightAction state="false" targettag="tutorialseawaterkeghydro" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c11" />
-      <ConversationAction Forcesay="true" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" endconversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c12" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c11" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="botanyguy" Waitforinteraction="false" IgnoreInterruptDistance="true" endconversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_botany.c12" />
       <StatusEffectAction targettag="tutorialsprinkler">
         <StatusEffect target="This" noninteractable="false" setvalue="true" />
       </StatusEffectAction>
@@ -1116,7 +1116,7 @@
       <NPCOperateItemAction NPCTag="breweryguy" TargetTag="brewerychair" ItemComponentName="Controller" Operate="true" />
       <Label name="loopbrewerytutorial" />
       <TriggerAction target1tag="player" target2tag="breweryguy" radius="150" waitforinteraction="true" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c1">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c1">
         <Option text="EventText.tutorial_botany.o1">
           <GoTo name="acceptbrewerytutorial" EndConversation="false" />
         </Option>
@@ -1129,8 +1129,8 @@
       <StatusEffectAction targettag="brewerydoor">
         <StatusEffect target="This" noninteractable="true" spritecolor="150,150,150,255" isopen="false" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c2" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c3" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c2" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c3" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.fillkegpool" />
       <TutorialHighlightAction state="true" targettag="tutorialemptykegbrewery" />
       <StatusEffectAction targettag="tutorialemptykegbrewery">
@@ -1146,7 +1146,7 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.fillkegpool" />
       <TutorialHighlightAction state="false" targettag="tutorialemptykegbrewery" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c4" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c4" />
       <TutorialHighlightAction state="true" targettag="tutorialbrewingkettle" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.keginbrewing" />
       <StatusEffectAction targettag="tutorialbrewingkettle">
@@ -1162,7 +1162,7 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.keginbrewing" />
       <TutorialHighlightAction state="false" targettag="tutorialbrewingkettle" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c5" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c5" />
       <TutorialHighlightAction state="true" targettag="tutorialbrewingkettle" />
       <TutorialHighlightAction state="true" targettag="tutorialstorage" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.brewbeer" />
@@ -1182,7 +1182,7 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.brewbeer" />
       <TutorialHighlightAction state="false" targettag="tutorialbrewingkettle" />
       <TutorialHighlightAction state="false" targettag="tutorialstorage" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c6" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c6" />
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.loadrefill" />
       <TutorialHighlightAction state="true" targettag="tutorialrefillstationbrewery" />
       <StatusEffectAction targettag="tutorialrefillstationbrewery">
@@ -1197,8 +1197,8 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.loadrefill" />
       <TutorialHighlightAction state="false" targettag="tutorialrefillstationbrewery" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_brewery.c7" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" endconversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_brewery.c8" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_brewery.c7" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" endconversation="True" eventsprite="researcher" dialogtype="regular" text="EventText.tutorial_brewery.c8" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.grabglass" />
       <TutorialHighlightAction state="true" targettag="tutorialstorage" />
       <SpawnAction ItemIdentifier="he-glassfragments" TargetTag="tutorialglassfragments" TargetInventory="tutorialstorage" Amount="3" />
@@ -1235,7 +1235,7 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.printbottles" />
       <TutorialHighlightAction state="false" targettag="tutorialbottleprinter" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c9" endconversation="true" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c9" endconversation="true" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.pourbottles" />
       <TutorialHighlightAction state="true" targettag="tutorialrefillstationbrewery" />
       <Label name="checkforbeerspoured" />
@@ -1247,7 +1247,7 @@
       </CheckItemAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.pourbottles" />
       <TutorialHighlightAction state="false" targettag="tutorialrefillstationbrewery" />
-      <ConversationAction Forcesay="true" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c10" endconversation="true" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="breweryguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="GuyWithAlcohol" dialogtype="regular" text="EventText.tutorial_brewery.c10" endconversation="true" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.leavebeer" />
       <TutorialHighlightAction state="true" targettag="tutorialbrewerytable" />
       <Label name="checkforbeertable" />
@@ -1283,7 +1283,7 @@
       <NPCOperateItemAction NPCTag="recroomguy" TargetTag="recroomchair" ItemComponentName="Controller" Operate="true" />
       <Label name="looprecroomtutorial" />
       <TriggerAction target1tag="player" target2tag="recroomguy" radius="150" waitforinteraction="true" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c1">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c1">
         <Option text="EventText.tutorial_botany.o1">
           <GoTo name="acceptrecroomtutorial" EndConversation="false" />
         </Option>
@@ -1295,8 +1295,8 @@
       <StatusEffectAction targettag="recroomdoor">
         <StatusEffect target="This" noninteractable="true" spritecolor="150,150,150,255" isopen="false" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c2" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c3" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c2" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c3" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.sleepinbed" />
       <TutorialHighlightAction state="true" targettag="recroombed" />
       <StatusEffectAction targettag="recroombed">
@@ -1319,14 +1319,14 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.sleepinbed" />
       <TutorialHighlightAction state="false" targettag="recroombed" />
       <AfflictionAction targettag="player" affliction="stun" strength="0.5" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c4" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c4" />
       <StatusEffectAction targettag="player">
         <StatusEffect target="This">
           <GiveTalentInfo giverandom="true" talentidentifiers="he-moodyeuropan" />
         </StatusEffect>
       </StatusEffectAction>
       <AfflictionAction targettag="player" affliction="mood" strength="40" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c5" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c5" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.playguitar" />
       <TutorialHighlightAction state="true" targettag="recroomguitar" />
       <StatusEffectAction targettag="recroomguitarholder">
@@ -1342,7 +1342,7 @@
       </CheckConditionalAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.playguitar" />
       <TutorialHighlightAction state="false" targettag="recroomguitar" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c6" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c6" />
       <AfflictionAction targettag="player" affliction="craving_food" strength="-9999" />
       <AfflictionAction targettag="player" affliction="trait_likes_hotdogs" strength="1000" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.eathotdog" />
@@ -1361,7 +1361,7 @@
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.eathotdog" />
       <TutorialHighlightAction state="false" targettag="recroomtable" />
       <AfflictionAction targettag="player" affliction="trait_likes_hotdogs" strength="-9999" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c7" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c7" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.drinkforstress" />
       <TutorialHighlightAction state="true" targettag="recroomrum" />
       <Label name="checkfordrunk" />
@@ -1374,7 +1374,7 @@
       </CheckConditionalAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.drinkforstress" />
       <TutorialHighlightAction state="false" targettag="recroomrum" />
-      <ConversationAction Forcesay="true" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c8" endconversation="true" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="recroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="clown" dialogtype="regular" text="EventText.tutorial_recroom.c8" endconversation="true" />
       <StatusEffectAction targettag="recroomdoor">
         <StatusEffect target="This" noninteractable="false" spritecolor="255,255,255,255" shouldbeopen="true" setvalue="true" />
       </StatusEffectAction>
@@ -1403,7 +1403,7 @@
       <NPCOperateItemAction NPCTag="bathroomguy" TargetTag="bathroomtoilet" ItemComponentName="Controller" Operate="true" />
       <Label name="loopbathroomtutorial" />
       <TriggerAction target1tag="player" target2tag="bathroomguy" radius="150" waitforinteraction="true" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c1">
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c1">
         <Option text="EventText.tutorial_bathroom.o1">
           <GoTo name="acceptbathroomtutorial" EndConversation="false" />
         </Option>
@@ -1417,7 +1417,7 @@
       </StatusEffectAction>
       <NPCOperateItemAction NPCTag="bathroomguy" TargetTag="bathroomtoilet" ItemComponentName="Controller" Operate="false" />
       <NPCFollowAction npctag="bathroomguy" targettag="bathroomswitch" follow="true" AbandonOnReset="false" ForceWalk="true" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c2" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c2" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.pissontoilet" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.shitontoilet" />
       <TutorialHighlightAction state="true" targettag="bathroomtoilet" />
@@ -1455,9 +1455,9 @@
       </CheckConditionalAction>
       <TutorialHighlightAction state="false" targettag="bathroomtoilet" />
       <AfflictionAction targettag="player" affliction="stun" strength="0.2" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c3" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c3" />
       <AfflictionAction targettag="player" affliction="hygiene" strength="60" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c4" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c4" />
       <StatusEffectAction targettag="bathroomtoilet">
         <StatusEffect target="This" condition="0" setvalue="true">
           <Sound file="Content/Sounds/Damage/StructureCrunch2.ogg" range="600" volume="3.0" />
@@ -1467,8 +1467,8 @@
       <StatusEffectAction targettag="bathroomtoilet">
         <StatusEffect target="This" condition="100" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c5" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c6" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c5" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c6" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.washinwater" />
       <Label name="checkforcleaned" />
       <CheckConditionalAction targettag="player">
@@ -1484,8 +1484,8 @@
       <StatusEffectAction targettag="bathroompump">
         <StatusEffect target="This" IsOn="true" targetitemcomponent="Pump" setvalue="true" />
       </StatusEffectAction>
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c7" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c8" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c7" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" ContinueConversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c8" />
       <AfflictionAction targettag="player" affliction="hygiene" strength="31" />
       <EventObjectiveAction type="add" id="tutorial_HE.objective.washwithsoap" />
       <TutorialHighlightAction state="true" targettag="bathroomcabinet" />
@@ -1503,7 +1503,7 @@
       </CheckConditionalAction>
       <EventObjectiveAction type="completeandremove" id="tutorial_HE.objective.washwithsoap" />
       <TutorialHighlightAction state="false" targettag="bathroomcabinet" />
-      <ConversationAction Forcesay="true" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" endconversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c9" />
+      <ConversationAction ForceSay="true" ForceSayOnlyShowToOthers="False" SpeakerTag="bathroomguy" Waitforinteraction="false" IgnoreInterruptDistance="true" endconversation="True" eventsprite="mechanic" dialogtype="regular" text="EventText.tutorial_bathroom.c9" />
       <StatusEffectAction targettag="bathroomdoor">
         <StatusEffect target="This" noninteractable="false" spritecolor="255,255,255,255" shouldbeopen="true" setvalue="true" />
       </StatusEffectAction>
