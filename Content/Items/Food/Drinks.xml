@@ -5616,7 +5616,70 @@
       </ItemComponent>
     </Item>
 
-    
+
+    <!-- Fermented Cabbage -->
+    <Item hideinmenus="false" name="Kvass" identifier="he-Kvass" category="Misc" maxstacksize="1" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" description="" Tags="smallitem,drinkitem,alcoholitem,jar" useinhealthinterface="false" scale="0.5" impactsoundtag="impact_bottle_glass" isshootable="True" requireaimtouse="True" health="10">
+     <!--  <PreferredContainer secondary="wreckmedcab,abandonedmedcab" spawnprobability="0.02" />
+      <PreferredContainer secondary="abandonedcrewcab" minamount="0" maxamount="1" spawnprobability="0.02" /> -->
+      <PreferredContainer secondary="crewcab" amount="1" spawnprobability="0.0" notcampaign="True"/>
+      <PreferredContainer primary="table" secondary="kitchen,crewcab"/>
+      <Sprite texture="%ModDir:2954998725%/Content/Items/Food/Jars.png" sourcerect="235,0,42,67" depth="0.6" origin="0.5,0.5" />
+      <InventoryIcon texture="%ModDir:2954998725%/Content/Items/Food/Jars.png" sourcerect="235,0,42,67" origin="0.5,0.5" />
+      <ContainedSprite allowedcontainertags="table" texture="%ModDir:2954998725%/Content/Items/Food/Jars.png" sourcerect="235,0,42,67" depth="0.525" origin="0.5,0.84"  />
+      <BrokenSprite texture="%ModDir:2954998725%/Content/Items/Food/Jars.png" sourcerect="235,67,42,67" depth="0.6" maxcondition="99" />
+      <BrokenSprite texture="%ModDir:2954998725%/Content/Items/Food/DrinksAndIngredients.png" sourcerect="173,67,42,67" depth="0.599" maxcondition="0" />
+      <Fabricate suitablefabricators="distiller" requiredtime="160" amount="1">
+        <!-- <RequiredSkill identifier="cooking" level="35" /> -->
+        <RequiredItem identifier="he-breadslices" amount="3"  />
+        <RequiredItem identifier="he-sugar" UseCondition="True" MinCondition="0.1"/>
+        <RequiredItem identifier="slimebacteria" amount="1" MinCondition="0.0" UseCondition="True" />
+        <RequiredItem identifier="he-emptyjar" amount="1"/>
+      </Fabricate>
+      <!-- generic food price for sale -->
+      <Price baseprice="100" sold="false" mincondition="1" >
+        <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.2"/>
+        <Price storeidentifier="merchantcity" sold="false" multiplier="1.2"/>
+        <Price storeidentifier="merchantresearch" sold="false" multiplier="0.8"/>
+        <Price storeidentifier="merchantmilitary" sold="false" multiplier="0.8"/>
+        <Price storeidentifier="merchantmine" sold="false" multiplier="0.8"/>
+        <Price storeidentifier="merchantbutcher" sold="false" multiplier="0.5"/>
+      </Price>
+      <Deconstruct time="1" requireddeconstructor="deconstructor"/>
+      <Body width="42" height="67" density="12" />
+      <SuitableTreatment type="hungerDISABLEDFORNOW" suitability="20" />
+      <Holdable DisableWhenRangedWeaponEquipped="true" canbepicked="true" canBeCombined="false" removeOnCombined="false" slots="RightHand+LeftHand,Any" holdangle="20" holdpos="30,-30" handle1="-10,-20" handle2="0,20" aimable="false" swingwhenaiming="false" swingamount="3,9" swingspeed="0.2" msg="ItemMsgPickUpSelect">
+        
+        <!-- Pop open the Jar, make sure condition conditionals work -->
+        <StatusEffect type="OnUse" target="This" Condition="-0.1" disabledeltatime="true" oneshot="true" offset="0,20" >
+          <Conditional Condition="gte 10" />
+          <Sound file="%ModDir:2954998725%/Content/Sounds/Items/Drinks/OpenBottle.ogg" loop="false" range="200" volume="5.0" frequencymultiplier="0.5"/>
+          <ParticleEmitter particle="jarlid" particleamount="1" scalemin="0.5" scalemax="0.5" distancemin="0" distancemax="0" anglemin="90" anglemax="90" velocitymin="20" velocitymax="50" copyentityangle="true" colormultiplier="255,255,255,255" />
+        </StatusEffect>
+        <!-- change aimpos -->
+        <StatusEffect type="OnUse" target="This" delay="0.5" aimpos="28,30" aimangle="90" swingwhenaiming="true" setvalue="true" oneshot="true" />
+                        
+        <!-- Regular drinking RMB after unbottle --> 
+        <StatusEffect type="OnSecondaryUse" target="This,Character" Condition="-1.0" comparison="And">
+          <Conditional InWater="false" />
+          <Conditional condition="lt 10" />
+          <Affliction identifier="applydrunk" amount="2" />
+          <ReduceAffliction identifier="nausea" amount="1" />
+          <ReduceAffliction identifier="embarrassment" strength="0.25" />
+          <ReduceAffliction type="thirst" amount="4" />
+          <Affliction identifier="fillbladder" amount="2.0" />
+          <Affliction identifier="drank_beer" amount="1" />
+          <Sound file="%ModDir:2954998725%/Content/Sounds/Items/Drinks/Drinking.ogg" loop="true" range="200" volume="5.0" />
+          <ParticleEmitter particle="waterdrop" scalemin="1" scalemax="1" anglemin="80" anglemax="100" velocitymin="10.0" velocitymax="20.0" particlespersecond="5" colormultiplier="220,200,110,255" copyentityangle="true"/>
+        </StatusEffect>
+        
+        <StatusEffect type="OnBroken" target="This" delay="0.3" disabledeltatime="true" oneshot="true">
+          <Remove />
+          <SpawnItem identifier="he-emptyjar" spawnposition="SameInventory" spawnifcantbecontained="true" SpawnIfInventoryFull="true" Equip="true" />
+        </StatusEffect>
+        
+      </Holdable>
+      <AiTarget sightrange="1000" static="true" />
+    </Item>
     
     
     
