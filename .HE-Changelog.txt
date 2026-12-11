@@ -72,11 +72,9 @@ LIST OF FOODS IDEAS:
 - Minnow meat, get it from the fish that swim around outposts instead of offal, needs frying
 - Fish and Chips: bandages, fried minnow meat and fries
 - Fish fry salad: fried minnow meat, pomgrenade and leaves
-- Grilled scurrywag tail
 - Dr Happy's vitamins (blended scurrywag tails?)
 - Misfortune cookies, come with a prediction that can trigger an event in the future (possibly lots of fun bullshit)
 - Create a rolling smoke item (like the acid grenade clouds) for when something burns in the grill or oven? Room full of smoke
-- Kvass fermented from bread, yeast and sugar (needs more fermenter slots)
 - Recipe for Mutated Popnut (mutated popnut in a jar, just waterproof, explodes when thrown?)
 
 LongTermPlans:
