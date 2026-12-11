@@ -1750,7 +1750,7 @@ Will put you to sleep</entitydescription.he-beerreaperstribute><!--Patch 13-->
 <entityname.he-scurrywagtailraw>Raw Scurrywag Tail</entityname.he-scurrywagtailraw>
 <entitydescription.he-scurrywagtailraw>Not even a starving sailor would eat a scurrywag. Its meat is rancid and full of parasites, only the tail can be chewed on to keep the hunger at bay. You can still try grilling it...</entitydescription.he-scurrywagtailraw>
 <entityname.he-scurrywagtailgrilled>Grilled Scurrywag Tail</entityname.he-scurrywagtailgrilled>
-<entitydescription.he-scurrywagtailgrilled>Grilling the tail hasn't improved the taste a bit, but there's at least some crunch to it. At the very least, most of the parasites should be dead...</entitydescription.he-scurrywagtailgrilled>
+<entitydescription.he-scurrywagtailgrilled>Grilling the tail hasn't improved the taste a bit, but there's at least some crunch to it. Most of the parasites should be dead anyway...</entitydescription.he-scurrywagtailgrilled>
 
 <entityname.he-minnowmeatraw>Raw Minnow Meat</entityname.he-minnowmeatraw>
 <entitydescription.he-minnowmeatraw>Meat from a fish too small for cooking, it's best to throw it into a fryer.</entitydescription.he-minnowmeatraw>
@@ -1764,7 +1764,7 @@ Will put you to sleep</entitydescription.he-beerreaperstribute><!--Patch 13-->
 <entitydescription.he-kvass>A light alcoholic beverage, made for those who like drinking their daily bread.</entitydescription.he-kvass>
 
 <entityname.he-drhappyvitamins>Dr. Happy's Vitamins</entityname.he-drhappyvitamins>
-<entitydescription.he-drhappyvitamins>If you are suffering from depression, bipolar disorder, mood swings, cyclothymia, dysthymia, schizophrenia, or are feeling a little under the weather, these pills will improve your mood for a bit. As long as you don't read the ingredients, that is.</entitydescription.he-drhappyvitamins>
+<entitydescription.he-drhappyvitamins>If you are suffering from depression, bipolar disorder, mood swings, cyclothymia, schizophrenia, or are feeling a little under the weather, these pills will improve your mood temporarily. As long as you don't pay attention to the ingredients, that is.</entitydescription.he-drhappyvitamins>
 
 
 
