@@ -89,15 +89,15 @@ ProductSpawnChance
     <Growable 
       grownplantname="entityname.creepingorange"
       growthspeed="0.0067" pickingtime="3" 
-      maximumvines="24" healthpervine="21"
+      maximumvines="12" healthpervine="40"
       TooDryThreshold="0.1" OverwaterThreshold="0.9"
       DrynessDamage="0.15" OverwaterDamage="0.062"
       UnderfertilizedThreshold="0.1" OverfertilizedThreshold="0.9"
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="3" NotEnoughLightDamage="0.01"
       SeedSpawnChance="0" ProductSpawnChance="0.022" 
-      flowertint="255,54,0,255" flowerquantity="10" baseflowerscale="0.35" LeafProbability="1" vinescale="0.255" vinetint="244,172,132,255"
-      GrowthWeights="1,0,0,0" >
+      flowertint="255,54,0,255" flowerquantity="10" baseflowerscale="0.35" LeafProbability="1" baseleafscale="0.5" vinescale="0.25" vinetint="244,172,132,255"
+      GrowthWeights="1,0.1,0.1,0.1" >
       <ProducedItem identifier="creepingorange" probabilityatmincondition="0.7" probabilityatmaxcondition="0.98" FertilizerConsumedPerFruiting="2"  />
       <ProducedItem identifier="badcreepingorange" probabilityatmincondition="0.3" probabilityatmaxcondition="0.02" FertilizerConsumedPerFruiting="1" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -158,7 +158,7 @@ ProductSpawnChance
       UnderfertilizedThreshold="0.2" OverfertilizedThreshold="0.8"
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="15" NotEnoughLightDamage="0.05"
-      SeedSpawnChance="0" ProductSpawnChance="0.0056" flowerquantity="16" baseflowerscale="0.25" leaftint="144,243,76,144" LeafProbability="1" vinescale="0.255" vinetint="226,95,85,255" flowertint="242,183,427,255" GrowthWeights="1,0,0,0">
+      SeedSpawnChance="0" ProductSpawnChance="0.0056" flowerquantity="16" baseflowerscale="0.25" leaftint="144,243,76,144" LeafProbability="1" baseleafscale="0.5" vinescale="0.25" vinetint="226,95,85,255" flowertint="242,183,427,255" GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="tobaccobud" probabilityatmincondition="0.8" probabilityatmaxcondition="0.95" FertilizerConsumedPerFruiting="3"  />
       <ProducedItem identifier="badtobaccobud" probabilityatmincondition="0.2" probabilityatmaxcondition="0.05" FertilizerConsumedPerFruiting="2"  />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -221,8 +221,8 @@ ProductSpawnChance
       salinityeffect="0.1"
       floodtolerance="0.2" 
       SeedSpawnChance="0" ProductSpawnChance="0.0056" 
-      flowerquantity="8" baseflowerscale="0.40" LeafProbability="1" leaftint="150,254,254,255" vinescale="0.25" vinetint="135,187,61,255" flowertint="240,180,17,255" 
-      GrowthWeights="1,0,0,0">
+      flowerquantity="8" baseflowerscale="0.40" LeafProbability="1" leaftint="150,254,254,255" baseleafscale="0.5" vinescale="0.25" vinetint="135,187,61,255" flowertint="240,180,17,255" 
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="saltbulb" probabilityatmincondition="0.8" probabilityatmaxcondition="0.95" FertilizerConsumedPerFruiting="1" />
       <ProducedItem identifier="badsaltbulb" probabilityatmincondition="0.2" probabilityatmaxcondition="0.05" FertilizerConsumedPerFruiting="1" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -284,8 +284,8 @@ ProductSpawnChance
       UnderfertilizedDamage="0.2" OverfertilizedDamage="0.1"
       salinityeffect="0"
       SeedSpawnChance="0" ProductSpawnChance="0.022"
-      flowerquantity="10" baseflowerscale="0.35" LeafProbability="1" vinescale="0.255" leaftint="140,146,56,255" vinetint="140,146,56,255" flowertint="238,36,98,255" 
-      GrowthWeights="1,0,0,0">
+      flowerquantity="10" baseflowerscale="0.35" LeafProbability="1" baseleafscale="0.5" vinescale="0.25" leaftint="140,146,56,255" vinetint="140,146,56,255" flowertint="238,36,98,255" 
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="raptorbane" probabilityatmincondition="0.4" probabilityatmaxcondition="0.8" FertilizerConsumedPerFruiting="2"  />
       <ProducedItem identifier="badraptorbane" probabilityatmincondition="0.6" probabilityatmaxcondition="0.2" FertilizerConsumedPerFruiting="1"  />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -348,8 +348,8 @@ ProductSpawnChance
       UnderfertilizedDamage="0.2" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="5" NotEnoughLightDamage="0.05"
       salinityeffect="0" SeedSpawnChance="0" ProductSpawnChance="0.022"
-      flowertint="255,54,0,255" flowerquantity="2" baseflowerscale="0.35" LeafProbability="0.55" baseleafscale="0.7" vinescale="0.25" vinetint="0,240,168,255"
-      GrowthWeights="1,0,0,0">
+      flowertint="255,54,0,255" flowerquantity="2" baseflowerscale="0.35" LeafProbability="0.55" baseleafscale="0.5" vinescale="0.25" vinetint="0,240,168,255"
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="bubbleberries" probabilityatmincondition="0.5" probabilityatmaxcondition="0.65" FertilizerConsumedPerFruiting="2"  />
       <ProducedItem identifier="bubbleberryleaf" probabilityatmincondition="0.3" probabilityatmaxcondition="0.3" FertilizerConsumedPerFruiting="1"  /> /> 
       <ProducedItem identifier="badbubbleberries" probabilityatmincondition="0.2" probabilityatmaxcondition="0.05" FertilizerConsumedPerFruiting="2"  />
@@ -408,7 +408,7 @@ ProductSpawnChance
       UnderfertilizedThreshold="0.3" OverfertilizedThreshold="0.9"
       UnderfertilizedDamage="0.2" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="10" NotEnoughLightDamage="0.05"
-      salinityeffect="0" SeedSpawnChance="0" ProductSpawnChance="0.022" flowerquantity="10" baseflowerscale="0.65" baseleafscale="0.75" LeafProbability="0.55" vinescale="0.25" leaftint="140,146,56,255" vinetint="222,86,145,255" flowertint="255,54,0,255" GrowthWeights="1,0,0,0">
+      salinityeffect="0" SeedSpawnChance="0" ProductSpawnChance="0.022" flowerquantity="10" baseflowerscale="0.65" baseleafscale="0.5" LeafProbability="0.55"  vinescale="0.25" leaftint="140,146,56,255" vinetint="222,86,145,255" flowertint="255,54,0,255" GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="popnut" probabilityatmincondition="0.5" probabilityatmaxcondition="0.65" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="popnutleaf" probabilityatmincondition="0.3" probabilityatmaxcondition="0.3" FertilizerConsumedPerFruiting="1" />
       <ProducedItem identifier="badpopnut" probabilityatmincondition="0.2" probabilityatmaxcondition="0.05" FertilizerConsumedPerFruiting="2" />
@@ -465,7 +465,7 @@ ProductSpawnChance
       UnderfertilizedThreshold="0.2" OverfertilizedThreshold="0.8"
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="15" NotEnoughLightDamage="0.05"
-      RequiredVinePercentageForProducts="0.5" SeedSpawnChance="0" ProductSpawnChance="0.0056" flowerquantity="4" baseflowerscale="0.30" LeafProbability="1" vinescale="0.255" vinetint="185,122,79,255" flowertint="139,56,87,255" GrowthWeights="1,0,0,0">
+      RequiredVinePercentageForProducts="0.5" SeedSpawnChance="0" ProductSpawnChance="0.0056" flowerquantity="4" baseflowerscale="0.30" LeafProbability="1" baseleafscale="0.5" vinescale="0.25" vinetint="185,122,79,255" flowertint="139,56,87,255" GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="banana" probabilityatmincondition="0.85" probabilityatmaxcondition="0.95" FertilizerConsumedPerFruiting="2"  />
       <ProducedItem identifier="bananafuelrod" probabilityatmincondition="0.15" probabilityatmaxcondition="0.05" FertilizerConsumedPerFruiting="2"  />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -532,8 +532,8 @@ ProductSpawnChance
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="12" NotEnoughLightDamage="0.03"    
       SeedSpawnChance="0" ProductSpawnChance="0.022" 
-      flowerquantity="2" leafprobability="0.50" flowertint="255,54,200,255" leaftint="255,150,100,255" vinetint="244,172,132,255" baseflowerscale="0.35" vinescale="0.25"
-      GrowthWeights="1,0,0,0" >
+      flowerquantity="2" leafprobability="0.50" flowertint="255,54,200,255" leaftint="255,150,100,255" vinetint="244,172,132,255" baseflowerscale="0.35" baseleafscale="0.5" vinescale="0.25"
+      GrowthWeights="1,0.1,0.1,0.1" >
       <ProducedItem identifier="pomacco" probabilityatmincondition="0.5" probabilityatmaxcondition="0.7" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="creepingorange" probabilityatmincondition="0.15" probabilityatmaxcondition="0.14" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="tobaccobud" probabilityatmincondition="0.15" probabilityatmaxcondition="0.14" FertilizerConsumedPerFruiting="2" />
@@ -597,8 +597,8 @@ ProductSpawnChance
       NotEnoughLightThreshold="3" NotEnoughLightDamage="0.01"
       salinityeffect="0.1"      
       SeedSpawnChance="0" ProductSpawnChance="0.022" 
-      flowerquantity="2" leafprobability="0.50" flowertint="255,180,0,255" leaftint="255,150,100,255" vinetint="210,240,132,255" baseflowerscale="0.35" vinescale="0.25"
-      GrowthWeights="1,0,0,0" >
+      flowerquantity="2" leafprobability="0.50" flowertint="255,180,0,255" leaftint="255,150,100,255" vinetint="210,240,132,255" baseflowerscale="0.35" baseleafscale="0.5" vinescale="0.25"
+      GrowthWeights="1,0.1,0.1,0.1" >
       <ProducedItem identifier="saltgrenade" probabilityatmincondition="0.50" probabilityatmaxcondition="0.50" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="creepingorange" probabilityatmincondition="0.25" probabilityatmaxcondition="0.25" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="saltbulb" probabilityatmincondition="0.25" probabilityatmaxcondition="0.25" FertilizerConsumedPerFruiting="2" />
@@ -662,8 +662,8 @@ ProductSpawnChance
       NotEnoughLightThreshold="3" NotEnoughLightDamage="0.01"      
       salinityeffect="0"      
       SeedSpawnChance="0" ProductSpawnChance="0.022"
-      flowerquantity="2" leafprobability="0.50" flowertint="255,45,50,255" leaftint="140,146,56,255" vinetint="200,160,100,255" baseflowerscale="0.50" vinescale="0.25" 
-      GrowthWeights="1,0,0,0">
+      flowerquantity="2" leafprobability="0.50" flowertint="255,45,50,255" leaftint="140,146,56,255" vinetint="200,160,100,255" baseflowerscale="0.50" baseleafscale="0.5" vinescale="0.25" 
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="raptorpom" probabilityatmincondition="0.60" probabilityatmaxcondition="0.70" FertilizerConsumedPerFruiting="2"/>
       <ProducedItem identifier="raptorbane" probabilityatmincondition="0.20" probabilityatmaxcondition="0.15" FertilizerConsumedPerFruiting="2"/>
       <ProducedItem identifier="creepingorange" probabilityatmincondition="0.20" probabilityatmaxcondition="0.15" FertilizerConsumedPerFruiting="2"/>
@@ -726,8 +726,8 @@ ProductSpawnChance
       NotEnoughLightThreshold="10" NotEnoughLightDamage="0.05"
       salinityeffect="0"
       SeedSpawnChance="0" ProductSpawnChance="0.022"
-      flowerquantity="2" leafprobability="0.50" flowertint="148,85,120,255" leaftint="182,120,70,255" vinetint="235,130,112,255" baseflowerscale="0.40" vinescale="0.25"
-      GrowthWeights="1,0,0,0">
+      flowerquantity="2" leafprobability="0.50" flowertint="148,85,120,255" leaftint="182,120,70,255" vinetint="235,130,112,255" baseflowerscale="0.40" baseleafscale="0.5" vinescale="0.25"
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="raptorbacco" probabilityatmincondition="0.60" probabilityatmaxcondition="0.70" FertilizerConsumedPerFruiting="2"/>
       <ProducedItem identifier="raptorbane" probabilityatmincondition="0.20" probabilityatmaxcondition="0.15" FertilizerConsumedPerFruiting="2"/>
       <ProducedItem identifier="tobaccobud" probabilityatmincondition="0.20" probabilityatmaxcondition="0.15" FertilizerConsumedPerFruiting="2"/>
@@ -790,8 +790,8 @@ ProductSpawnChance
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="15" NotEnoughLightDamage="0.05"
       RequiredVinePercentageForProducts="0.5" SeedSpawnChance="0" ProductSpawnChance="0.0056" 
-      flowerquantity="2" leafprobability="0.50" flowertint="148,85,180,255" leaftint="240,180,180,255" vinetint="65,152,45,255" baseflowerscale="0.40" vinescale="0.25"
-      GrowthWeights="1,0,0,0">
+      flowerquantity="2" leafprobability="0.50" flowertint="148,85,180,255" leaftint="240,180,180,255" vinetint="65,152,45,255" baseflowerscale="0.40" baseleafscale="0.5" vinescale="0.25"
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="banana" probabilityatmincondition="0.7" probabilityatmaxcondition="0.7" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="bananacigar" probabilityatmincondition="0.3" probabilityatmaxcondition="0.3" FertilizerConsumedPerFruiting="2" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -855,8 +855,8 @@ ProductSpawnChance
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"
       NotEnoughLightThreshold="15" NotEnoughLightDamage="0.05"
       RequiredVinePercentageForProducts="0.5" SeedSpawnChance="0" ProductSpawnChance="0.0056" 
-      flowerquantity="2" leafprobability="0.50" flowertint="170,100,120,255" leaftint="240,180,180,255" vinetint="90,152,50,255" baseflowerscale="0.40" vinescale="0.25"
-      GrowthWeights="1,0,0,0">
+      flowerquantity="2" leafprobability="0.50" flowertint="170,100,120,255" leaftint="240,180,180,255" vinetint="90,152,50,255" baseflowerscale="0.40" baseleafscale="0.5" vinescale="0.25"
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="banana" probabilityatmincondition="0.3" probabilityatmaxcondition="0.7" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="bananagun" probabilityatmincondition="0.7" probabilityatmaxcondition="0.3" FertilizerConsumedPerFruiting="2" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -921,8 +921,8 @@ ProductSpawnChance
       UnderfertilizedThreshold="0.5" OverfertilizedThreshold="0.9"
       UnderfertilizedDamage="0.2" OverfertilizedDamage="0.1"
       salinityeffect="0" SeedSpawnChance="0" ProductSpawnChance="0.022" 
-      flowerquantity="2" baseflowerscale="0.35" LeafProbability="0.55" baseleafscale="0.7" vinescale="0.25" vinetint="111,160,155,255"
-      GrowthWeights="1,0,0,0">
+      flowerquantity="2" baseflowerscale="0.35" LeafProbability="0.55" baseleafscale="0.5" vinescale="0.25" vinetint="111,160,155,255"
+      GrowthWeights="1,0.1,0.1,0.1">
       <ProducedItem identifier="bubbleberryleaf" probabilityatmincondition="0.5" probabilityatmaxcondition="0.5" FertilizerConsumedPerFruiting="2" />
       <ProducedItem identifier="popnutleaf" probabilityatmincondition="0.5" probabilityatmaxcondition="0.5" FertilizerConsumedPerFruiting="2" />
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
@@ -963,7 +963,7 @@ ProductSpawnChance
     <sprite texture="%ModDir:2954998725%/Content/Items/Gardening/GrowablePlants_crossed1.png" depth="0.2" sourcerect="866,706,28,29" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir:2954998725%/Content/Items/Fabricators/Fabricators.png" depth="0.2" sourcerect="1975,295,72,66" origin="0.5,0.20" maxcondition="99" fadein="true" />
     <Deconstruct time="2" requireddeconstructor="deconstructor"/> 
-    <Growable name="TESTSEED" GrowthSpeed="7777" pickingtime="1" maximumvines="4" Maxwater="100" WaterUsedPerSecond="10" FireVulnerability="10" ExtraWaterUsedPerSecondWhileFlooded="1.2" seedrate="0" ProductSpawnChance="1" flowerquantity="2" leafprobability="0.50" flowertint="170,100,120,255" leaftint="240,180,180,255" vinetint="90,152,50,255" baseflowerscale="0.40" vinescale="0.25" GrowthWeights="1,0,0,0" >      
+    <Growable name="TESTSEED" GrowthSpeed="7777" pickingtime="1" maximumvines="4" Maxwater="100" WaterUsedPerSecond="10" FireVulnerability="10" ExtraWaterUsedPerSecondWhileFlooded="1.2" seedrate="0" ProductSpawnChance="1" flowerquantity="2" leafprobability="0.50" flowertint="170,100,120,255" leaftint="240,180,180,255" vinetint="90,152,50,255" baseflowerscale="0.40" baseleafscale="0.5" vinescale="0.25" GrowthWeights="1,0.1,0.1,0.1" >      
       <ProducedItem identifier="banana" probability="1"/>
       <VineSprites vineatlas="Content/Items/Gardening/branches.png" decayatlas="Content/Items/Gardening/branches_overlay.png">
         <LeafSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="0,256,256,256" />
