@@ -3,19 +3,14 @@
 //////////////////////
 //////////////////////
 
-[hr]02/12/2026
+[hr]XX/12/2026
 
-DLC semi-compatibility hotfix
-USE AT YOUR OWN RISKS
-
-This update does NOT make hungry europans 100% compatible with the DLC
-Only a handful of specific features are properly implemented
-In the future we aim to replace vanilla food entirely with our own
+DLC hotfix
 
 [List]
-[*] Added resource related tags to food so it counts as outpost resources and other interactions (biofuel, monsterfood...)
-[*] Override the "Nourished" affliction from DLC to interact with hunger and stuffed
-[*] Fixed Pierogis accidentally not existing  
+[*] 
+[*] Fixed gardening tutorial 
+[*] Fixed lack of tutorial speech bubbles
 [/List]
 
 
