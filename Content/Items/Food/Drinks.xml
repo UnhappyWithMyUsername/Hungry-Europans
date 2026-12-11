@@ -5618,7 +5618,7 @@
 
 
     <!-- Fermented Cabbage -->
-    <Item hideinmenus="false" name="Kvass" identifier="he-Kvass" category="Misc" maxstacksize="1" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" description="" Tags="smallitem,drinkitem,alcoholitem,jar" useinhealthinterface="false" scale="0.5" impactsoundtag="impact_bottle_glass" isshootable="True" requireaimtouse="True" health="10">
+    <Item hideinmenus="false" name="Kvass" identifier="he-Kvass" category="Misc" subcategory="Drinks" maxstacksize="1" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" description="" Tags="smallitem,drinkitem,alcoholitem,jar" useinhealthinterface="false" scale="0.5" impactsoundtag="impact_bottle_glass" isshootable="True" requireaimtouse="True" health="10">
      <!--  <PreferredContainer secondary="wreckmedcab,abandonedmedcab" spawnprobability="0.02" />
       <PreferredContainer secondary="abandonedcrewcab" minamount="0" maxamount="1" spawnprobability="0.02" /> -->
       <PreferredContainer secondary="crewcab" amount="1" spawnprobability="0.0" notcampaign="True"/>
