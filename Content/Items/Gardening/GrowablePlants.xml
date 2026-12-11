@@ -4,13 +4,14 @@
 
 <!-- 
  TODO: DLC
- -adjust amount of vines and health per vine if we want to keep plants smaller
+ -adjust maximumvines, healthpervine and growth if we want to keep plants smaller
  -adjust product probability using probabilityatmincondition="0.4" probabilityatmaxcondition="0.8" FertilizerConsumedPerFruiting="2" 
  -adjust growth rate: we used to have 2x the growth rate but plants would require 2x the water; should we still do that
  -adjust water, fertilizer, salinity, light, size... for custom plants
  -only adjust salinity once the planter are fixed, it's currently impossible to get rid of salt https://github.com/FakeFishGames/Barotrauma/issues/18434
  -custom text for grownplantname="" to describe the tree
  -custom vine sprites for new plants/hybrids?
+ 
  
  -->
 
@@ -89,7 +90,7 @@ ProductSpawnChance
     <Growable 
       grownplantname="entityname.creepingorange"
       growthspeed="0.0067" pickingtime="3" 
-      maximumvines="12" healthpervine="40"
+      maximumvines="24" healthpervine="21"
       TooDryThreshold="0.1" OverwaterThreshold="0.9"
       DrynessDamage="0.15" OverwaterDamage="0.062"
       UnderfertilizedThreshold="0.1" OverfertilizedThreshold="0.9"
