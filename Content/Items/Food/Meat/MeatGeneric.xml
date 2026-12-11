@@ -437,7 +437,7 @@
         <RequiredItem identifier="he-salt" UseCondition="True" MinCondition="0.025"/>
       </Fabricate>
       <Deconstruct time="1" requireddeconstructor="deconstructor" />
-      <Body width="31" height="5" density="9" />
+      <Body width="90" height="30" density="11" />
       <Price baseprice="5" minavailable="4" maxavailable="16" mincondition="0.9" maxcondition="1.0" usecondition="false" sold="false">
         <Price storeidentifier="merchantoutpost"/>
         <Price storeidentifier="merchantcity"/>
@@ -497,7 +497,7 @@
       <Sprite texture="%ModDir:2954998725%/Content/Items/Food/FoodAndMeat.png" sourcerect="923,338,95,33" depth="0.6" origin="0.5,0.5" />
       <InventoryIcon texture="%ModDir:2954998725%/Content/Items/Food/FoodAndMeat.png" sourcerect="923,338,95,33" origin="0.5,0.5" />
       <Deconstruct time="1" requireddeconstructor="deconstructor" />
-      <Body width="31" height="5" density="9" />
+      <Body width="90" height="30" density="11" />
       <Price baseprice="10" mincondition="0.9" maxcondition="1.0" usecondition="false" sold="false">
         <Price storeidentifier="merchantoutpost"/>
         <Price storeidentifier="merchantcity"/>
