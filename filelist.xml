@@ -4,7 +4,7 @@
   <Dependency identifier="dlc" names="" ids="" SteamAppIds="3714450" isoptional="True" order="Above" />
   <FileGroup>
     <Conditional dependencies="dlc" operator="Or" />
-    <Afflictions file="%ModDir%/Content/Afflictions/DLCAfflictions.xml" />
+    <Afflictions file="%ModDir%/Content/DLC/DLCAfflictions.xml" />
   </FileGroup>
   <Afflictions file="%ModDir%/Content/Afflictions/FoodBuffs.xml" />
   <Afflictions file="%ModDir%/Content/Afflictions/MiscAfflictions.xml" />
