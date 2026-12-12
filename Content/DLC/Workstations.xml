@@ -92,6 +92,8 @@
           <ItemResourceItem item="he-crawlermeatchunk"/>
           <ItemResourceItem item="he-mudraptormeatchunk"/>
           <ItemResourceItem item="he-spinelingmeatchunk"/>
+          <ItemResourceItem item="he-minnowmeatraw"/>
+          <ItemResourceItem item="he-rawoffal"/>
         </ProducedResource>          
         <!-- Extra meat per biome, random based on skill -->
         <ProducedResource identifier="rawfish" AmountAtMinSkill="0" AmountAtMaxSkill="1" biomes="coldcaverns">
@@ -194,7 +196,8 @@
       <ResourceGenerator MaximumRecipesPerTick="1">
         <!-- TODO: add every single fucking meal and recipe holy shit -->
         <!-- TODO: how do I use partial ingredients??? multiply the amounts (example: 0.25 flour => 4x output for 1 flour)? -->
-        <!-- TODO: this shit doesn't accept tags only identifiers -->
+        <!-- TODO: THIS DOES NOT ACCEPT TAGS, WHY? -->
+        <!-- TODO: CAN ONLY CONVERT FROM ONE RESOURCE TO ANOTHER, COMBINED INGREDIENTS (RAWFISH+RAWPLANT) ARE NOT POSSIBLE -->
         <!-- TODO: I don't think I can do "generic" ingredient food (burger, jerky...). I have to duplicate the recipe for each meat identifier. The lack of tag support fucking sucks -->
         <!-- TODO: still lots of missing recipes because of the above -->
         

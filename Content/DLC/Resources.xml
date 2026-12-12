@@ -32,6 +32,11 @@ pirateoutpost
 
 
  -->
+ 
+ <!-- TODO: keep this up to date with Dynamic Europa -->
+ <!-- TODO: potentially create new tags for food for more granularity (raw food, edible food...) and avoid generating raw or advanced foods  -->
+ 
+ 
 
   <FacilityResource identifier="oxygenplant" hidden="true" simulatedvalue="1">
     <Item tag="oxygenplant" ratio="1" />
