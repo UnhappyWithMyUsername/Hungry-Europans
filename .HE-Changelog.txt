@@ -17,7 +17,7 @@ DLC hotfix
 ---------------------------------------------------------------------------
 
 
-[hr]28/11/2026[/hr]
+[hr]XX/12/2026[/hr]
 
 Gardening system update and preparation for DLC
 This is quick and a functional update to fix issues and doesn't have the finer adjustments implemented yet, some issues may remain
@@ -28,31 +28,23 @@ This is quick and a functional update to fix issues and doesn't have the finer a
 [*] Minnow meat, replaces loot from small fish swimming around the outpost
 [*]	Minnow Salad
 [*]	Fish and Chips
-[*] Kvass
+[*] Kvass (fermented bread alcohol)
 [*]	Dr Happy's Vitamins (temporary stress relief)
-[*]
 [*]
 [/List]
 
 [b]Changes:[/b] 
 [List]
-[*] Adjusted plants to match the new gardening system introduced in the latest update. Plants might be subject to change in the future
-[*] Override all new vanilla food to delete itself, since we have our own food system. Better integration will be worked on when DLC releases
-[*] Renamed Hydroponic Planter, since the DLC adds an "hydroponic" planter of its own. Unsure if or how hydroponics will remain after DLC
-[*] Minor Hydroponic planter optimization, hopefully no bugs
-[*] Made kitchen repairs easier: faster repairs and slower deterioration, to reduce the amount of time repairing the kitchen ON TOP of repairing the rest of the sub
-[*] Slightly increase mood threshold before cravings appear
-[*] Minor Freshness optimization
+[*] 
+[*] 
+[*] 
 [/List]
 
 [b]Fixes:[/b] 
 [List]
-[*] Fixed throwing empty cans crashing the game (the cans already spawned near trash cans in outposts)
-[*] Fix moloch sushi stacking
-[*] Jotato description now clearly says it cannot be grown
-[*] Fixed Fertilizer not working
-[*] Fixed Watering can watering too much
-[*] Fixed outdated planters
+[*] Fixed gardening tutorial being stuck
+[*] 
+[*] 
 [/List]
 
 
