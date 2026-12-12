@@ -1721,30 +1721,36 @@
       limbspecific="false"
       indicatorlimb="Head"
       activationthreshold="0"
-      showiconthreshold="1000"
+      showiconthreshold="0"
       showicontoothersthreshold="1000"
       showinhealthscannerthreshold="1000"
       maxstrength="100">
-      <!-- gain mood back (+30) -->
-      <Effect minstrength="0" maxstrength="10" strengthchange="-1">
+      <!-- gain stress back (+30) -->
+      <Effect minstrength="0" maxstrength="10" strengthchange="-1"
+      minscreenblur="0.1" maxscreenblur="0.1"
+      MinAfflictionOverlayAlphaMultiplier="0.0" MaxAfflictionOverlayAlphaMultiplier="0.1">
         <StatusEffect target="Character" comparison="And">
           <Conditional mood="gt 0" />
           <Affliction identifier="mood" amount="3" />
-          <Affliction identifier="Hallucinating" amount="2" />
+          <Affliction identifier="Hallucinating" amount="4" />
         </StatusEffect>      
       </Effect>
-      <Effect minstrength="10" maxstrength="50" strengthchange="-0.2">
-        <!-- does nothing -->
+      <!-- does nothing -->
+      <Effect minstrength="10" maxstrength="50" strengthchange="-0.1"
+      MinAfflictionOverlayAlphaMultiplier="0.1" MaxAfflictionOverlayAlphaMultiplier="0.1">
       </Effect>
-      <!-- lose mood (-35) -->
-      <Effect minstrength="50" maxstrength="100" strengthchange="1">
+      <!-- lose stress (-35) -->
+      <Effect minstrength="50" maxstrength="100" strengthchange="-1"
+      MinAfflictionOverlayAlphaMultiplier="0.1" MaxAfflictionOverlayAlphaMultiplier="0.1">
         <StatusEffect target="Character" comparison="And">
           <Affliction identifier="he-vitaminrich" amount="8" />        
           <ReduceAffliction identifier="mood" amount="0.7" />
+          <TriggerAnimation Type="Walk" filename="JollyWalk" priority="7" ExpectedSpecies="Human" />
         </StatusEffect>
       </Effect>
       <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="256,640,128,128" color="150,26,26,255" origin="0,0" />
-    </Affliction>  
+      <AfflictionOverlay texture="%ModDir:2954998725%/Content/UI/ReapersTributeOverlay.png" />
+    </Affliction>
         
     <!-- compatibility affliction - we do not need this since Immersive Repairs actually checks for sleeping -->
     <Affliction 
