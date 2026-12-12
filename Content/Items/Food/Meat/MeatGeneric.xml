@@ -468,7 +468,7 @@
         <StatusEffect type="OnUse" target="This" Condition="-8.0"/>
         <!-- When using (eating) the item -->
         <StatusEffect type="OnUse" target="Character">
-          <ReduceAffliction type="hunger" amount="0.25" />
+          <ReduceAffliction type="hunger" amount="0.8" />
           <Affliction identifier="deliriuminepoisoning" probability="0.001" amount="8" />
           <Affliction identifier="nausea" amount="6" probability="0.5" />
           <Affliction identifier="worminfection" amount="1" probability="0.00052" />
@@ -502,7 +502,7 @@
           <Conditional IsHuman="true" targetcontainer="true" />
           <Affliction identifier="ate_friedfood" amount="1" />
           <Affliction identifier="he-stuffed" amount="1.0" />
-          <ReduceAffliction type="hunger" amount="1.0" />
+          <ReduceAffliction type="hunger" amount="0.9" />
           <Sound file="%ModDir:2954998725%/Content/Sounds/Items/Food/EatingSoft.ogg" loop="True" range="200" volume="5.0" />
         </StatusEffect>
         
@@ -514,7 +514,7 @@
           <Conditional InWater="false" />
           <Affliction identifier="ate_friedfood" amount="1" />
           <Affliction identifier="he-stuffed" amount="1.0" />
-          <ReduceAffliction type="hunger" amount="1.0" />
+          <ReduceAffliction type="hunger" amount="0.9" />
           <Sound file="%ModDir:2954998725%/Content/Sounds/Items/Food/EatingSoft.ogg" loop="True" range="200" volume="5.0" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This">
