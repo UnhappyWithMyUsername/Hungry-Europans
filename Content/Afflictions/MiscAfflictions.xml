@@ -1688,6 +1688,7 @@
       activationthreshold="0"
       showiconthreshold="1000"
       showicontoothersthreshold="1000"
+      showinhealthscannerthreshold="1000"
       maxstrength="100"
       affectmachines="true">
       <Effect minstrength="0" maxstrength="30" strengthchange="-1">
@@ -1710,6 +1711,40 @@
       </PeriodicEffect>
       <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="256,640,128,128" color="150,26,26,255" origin="0,0" />
     </Affliction> 
+        
+        
+    <!-- took dr happy vitamins, reduces mood at first until blowback -->
+    <Affliction 
+      identifier="drhappyaffliction"
+      targets="human"
+      resetbetweenrounds="false"
+      limbspecific="false"
+      indicatorlimb="Head"
+      activationthreshold="0"
+      showiconthreshold="1000"
+      showicontoothersthreshold="1000"
+      showinhealthscannerthreshold="1000"
+      maxstrength="100">
+      <!-- gain mood back (+30) -->
+      <Effect minstrength="0" maxstrength="10" strengthchange="-1">
+        <StatusEffect target="Character" comparison="And">
+          <Conditional mood="gt 0" />
+          <Affliction identifier="mood" amount="3" />
+          <Affliction identifier="Hallucinating" amount="2" />
+        </StatusEffect>      
+      </Effect>
+      <Effect minstrength="10" maxstrength="50" strengthchange="-0.2">
+        <!-- does nothing -->
+      </Effect>
+      <!-- lose mood (-35) -->
+      <Effect minstrength="50" maxstrength="100" strengthchange="1">
+        <StatusEffect target="Character" comparison="And">
+          <Affliction identifier="he-vitaminrich" amount="8" />        
+          <ReduceAffliction identifier="mood" amount="0.7" />
+        </StatusEffect>
+      </Effect>
+      <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="256,640,128,128" color="150,26,26,255" origin="0,0" />
+    </Affliction>  
         
     <!-- compatibility affliction - we do not need this since Immersive Repairs actually checks for sleeping -->
     <Affliction 

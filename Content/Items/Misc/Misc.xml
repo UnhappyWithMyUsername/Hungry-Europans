@@ -1540,6 +1540,57 @@
   </Item>
         
         
+
+    <!-- Dr Happy's Vitamins, temporarily reduces mood until it goes back up again -->
+    <Item hideinmenus="false" name="" identifier="he-drhappyvitamins" category="Medical" maxstacksize="1" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" description="" Tags="smallitem,medical" useinhealthinterface="false" scale="0.5" impactsoundtag="impact_soft" isshootable="True" requireaimtouse="True" health="10">
+      <PreferredContainer secondary="crewcab" amount="1" spawnprobability="0.0" notcampaign="True"/>
+      <PreferredContainer primary="table" secondary="medcab,crewcab"/>
+      <Sprite texture="%ModDir:2954998725%/Content/Items/Misc/Misc.png" sourcerect="259,203,26,36" depth="0.6" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir:2954998725%/Content/Items/Misc/Misc.png" sourcerect="294,203,26,36" depth="0.6" maxcondition="0" />
+      <ContainedSprite allowedcontainertags="table" texture="%ModDir:2954998725%/Content/Items/Misc/Misc.png" sourcerect="259,203,26,36" depth="0.525" origin="0.5,0.6"  />
+      <Body width="26" height="36" density="9.5" />
+      <Fabricate suitablefabricators="blender" requiredtime="30" amount="1" requiresrecipe="true" >
+        <!-- <RequiredSkill identifier="medical" level="35" /> -->
+        <RequiredItem identifier="plastic" amount="1"  />
+        <RequiredItem identifier="he-scurrywagtailraw" amount="5"/>
+        <RequiredItem identifier="raptorbane" amount="1" />
+      </Fabricate>
+      <!-- generic food price for sale -->
+      <Price baseprice="115" sold="false" mincondition="1" >
+        <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.2"/>
+        <Price storeidentifier="merchantcity" sold="false" multiplier="1.2"/>
+        <Price storeidentifier="merchantresearch" sold="false" multiplier="0.8"/>
+        <Price storeidentifier="merchantmilitary" sold="false" multiplier="0.8"/>
+        <Price storeidentifier="merchantmine" sold="false" multiplier="0.8"/>
+        <Price storeidentifier="merchantbutcher" sold="false" multiplier="0.5"/>
+      </Price>
+      <Deconstruct time="1" requireddeconstructor="deconstructor"/>
+      <SuitableTreatment type="mood" suitability="20" />
+      <Holdable DisableWhenRangedWeaponEquipped="true" canbepicked="true" canBeCombined="false" removeOnCombined="false" slots="RightHand,LeftHand,Any" holdangle="15" holdpos="25,-25" handle1="-5,-10" aimable="false" msg="ItemMsgPickUpSelect">
+        
+        <!-- Pop open the Jar, make sure condition conditionals work -->
+        <StatusEffect type="OnUse" target="This" Condition="-0.1" disabledeltatime="true" oneshot="true" offset="0,20" >
+          <Conditional Condition="gte 10" />
+          <Sound file="%ModDir:2954998725%/Content/Sounds/Items/Drinks/OpenBottle.ogg" loop="false" range="200" volume="5.0" frequencymultiplier="0.5"/>
+          <!-- <ParticleEmitter particle="jarlid" particleamount="1" scalemin="0.5" scalemax="0.5" distancemin="0" distancemax="0" anglemin="90" anglemax="90" velocitymin="20" velocitymax="50" copyentityangle="true" colormultiplier="255,255,255,255" /> -->
+        </StatusEffect>
+        <!-- change aimpos -->
+        <StatusEffect type="OnUse" target="This" delay="0.5" aimpos="20,22" aimangle="90" setvalue="true" oneshot="true" />
+                        
+        <!-- Regular chugging RMB after unbottle --> 
+        <StatusEffect type="OnSecondaryUse" target="This,Character" delay="0.5" Condition="-10.0" disabledeltatime="true" comparison="And" oneshot="true">
+          <Conditional InWater="false" />
+          <Conditional condition="lt 10" />
+          <Conditional condition="gt 0" />
+          <Affliction identifier="drhappyaffliction" amount="999" />
+          <Sound file="%ModDir:2954998725%/Content/Sounds/Items/Drinks/Swallow1.ogg" volume="8.0" range="500" loop="false" />
+        </StatusEffect>        
+      </Holdable>
+      <AiTarget sightrange="1000" static="true" />
+    </Item>
+    
+        
+        
     <!-- HINT ITEMS -->
     <!-- HINT ITEMS -->
     <!-- HINT ITEMS -->
