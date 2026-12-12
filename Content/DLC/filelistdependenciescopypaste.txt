@@ -1,0 +1,10 @@
+The filelist loves updating itself and erasing things so here's what I'll need to copy-paste to enable DLC stuff:
+
+  <Dependency identifier="home_and_harbor" names="" ids="" SteamAppIds="3714450" isoptional="True" order="Above" />
+  <FileGroup>
+    <Conditional dependencies="home_and_harbor" operator="Or" />
+    <Item file="%ModDir%/DLC/Workstations.xml" />
+    <Item file="%ModDir%/DLC/DLCFoodItems.xml" />
+    <OutpostResources file="%ModDir%/DLC/Resources.xml" />
+    <Afflictions file="%ModDir%/DLC/DLCAfflictions.xml" />
+  </FileGroup>
