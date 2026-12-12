@@ -257,7 +257,7 @@
           <Conditional group="neq husk" />
           <Conditional group="neq ancientalien" />
           <Conditional group="neq thalamus" />
-          <!-- <Conditional group="neq lootablefish" /> -->
+          <Conditional group="neq lootablefish" />
           <Conditional speciesname="neq hammerheadspawn" />
           <Conditional speciesname="neq scurrywag" />
           <Conditional mass="lte 10" />
@@ -316,13 +316,13 @@
           <SpawnItem identifier="he-scurrywagtailraw" spawnposition="SameInventory" SpawnIfInventoryFull="true" />
         </StatusEffect>
         <!-- TODO: item from lootablefish - generic fish fry like sardines  -->
-        <!-- <StatusEffect type="OnSuccess" target="UseTarget" comparison="And" multiplyafflictionsbymaxvitality="false">
+        <StatusEffect type="OnSuccess" target="UseTarget" comparison="And" multiplyafflictionsbymaxvitality="false">
           <Conditional group="eq lootablefish" />
           <Conditional isdead="true"/>
           <ParticleEmitter particle="gib" anglemin="0" anglemax="360" particleamount="3" velocitymin="100" velocitymax="150" scalemin="0.5" scalemax="1.0" copyentityangle="true" colormultiplier="100,100,100,255" lifetimemultiplier="5" highqualitycollisiondetection="true"/>
           <RemoveCharacter />
-          <SpawnItem identifier="he-hammerheadspawnmeatchunk" spawnposition="SameInventory" SpawnIfInventoryFull="true" />
-        </StatusEffect> -->
+          <SpawnItem identifier="he-minnowmeatraw" spawnposition="SameInventory" SpawnIfInventoryFull="true" />
+        </StatusEffect>
         <!--human
         finger-licking human meat -->
         <StatusEffect type="OnSuccess" target="UseTarget" comparison="And" multiplyafflictionsbymaxvitality="false">

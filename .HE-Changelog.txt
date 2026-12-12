@@ -24,7 +24,14 @@ This is quick and a functional update to fix issues and doesn't have the finer a
 
 [b]Additions:[/b]
 [List]
-[*] Added prosthetic Patty-Flipper-3000
+[*] Scurrywag tail, harvested from scurrywags (it's disgusting)
+[*] Minnow meat, replaces loot from small fish swimming around the outpost
+[*]	Minnow Salad
+[*]	Fish and Chips
+[*] Kvass
+[*]	Dr Happy's Vitamins (temporary stress relief)
+[*]
+[*]
 [/List]
 
 [b]Changes:[/b] 
