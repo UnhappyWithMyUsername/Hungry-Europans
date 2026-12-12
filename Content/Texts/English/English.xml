@@ -1758,13 +1758,16 @@ Will put you to sleep</entitydescription.he-beerreaperstribute><!--Patch 13-->
 <entitydescription.he-minnowmeatfried>Fried chunks from a small fish. Not particularly nutritious.</entitydescription.he-minnowmeatfried>
 
 <entityname.he-fishandchips>Fish and Chips</entityname.he-fishandchips>
-<entitydescription.he-fishandchips>Half fish, half chips, all grease. Ever since the Coalition cracked down on printed press, snack vendors have started wrapping the meal in bandages instead of newspapers. </entitydescription.he-fishandchips>
+<entitydescription.he-fishandchips>Half fish, half chips, all grease. Ever since the Coalition cracked down on printed press, snack vendors have started wrapping the meal in bandages instead of newspapers.</entitydescription.he-fishandchips>
+
+<entityname.he-minnowsalad>Minnow Salad</entityname.he-minnowsalad>
+<entitydescription.he-minnowsalad>A refreshing minnow and pomegrenade salad. It would make the perfect summer dish, if only the entire moon wasn't encased in ice all year round.</entitydescription.he-minnowsalad>
 
 <entityname.he-kvass>Kvass</entityname.he-kvass>
 <entitydescription.he-kvass>A light alcoholic beverage, made for those who like drinking their daily bread.</entitydescription.he-kvass>
 
 <entityname.he-drhappyvitamins>Dr. Happy's Vitamins</entityname.he-drhappyvitamins>
-<entitydescription.he-drhappyvitamins>If you are suffering from depression, bipolar disorder, mood swings, cyclothymia, schizophrenia, or are feeling a little under the weather, these pills will improve your mood temporarily. As long as you don't pay attention to the ingredients, that is.</entitydescription.he-drhappyvitamins>
+<entitydescription.he-drhappyvitamins>If you are suffering from depression, bipolar disorder, mood swings, cyclothymia, schizophrenia, or are feeling a little under the weather, these pills will improve your mood temporarily. Caution: Reading the label may bring back the symptoms.</entitydescription.he-drhappyvitamins>
 
 
 
