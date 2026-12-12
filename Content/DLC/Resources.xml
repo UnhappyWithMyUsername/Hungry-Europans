@@ -157,7 +157,7 @@ pirateoutpost
   
   in <Itemresource />, itemratio actually means 1/VALUE. Itemratio="0.2" means the item is worth 5
   in <GeneratedItem />, ratio is NOT A RATIO, it is actually COMMONNESS of the item generated
-  in <Resource />, I have no fucking clue  
+  in <Resource />, ratio is a weight for which type of item gets removed when resource number goes down. I'm not exactly sure myself...
   in <Item />, ratio is a multiplier. <Item tag="bunklarge" ratio="2"/> means an item tagged with bunklarge is worth 2 of the resource
     
   READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// 
