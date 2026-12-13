@@ -363,15 +363,12 @@ pirateoutpost
     <Override locationtype="mine" defaultamount="0,0" />
     
     <!-- TODO: replace all this nonsense with our food -->
-    <GeneratedItem item="hammerheadspawnmeat_cooked" ratio="0.8"/>
-    <GeneratedItem item="mudraptorexhausttubes_cooked" ratio="0.4"/>
-    <GeneratedItem item="crawlertorso_cooked" ratio="0.4"/>
-    <GeneratedItem item="mantisroe_cooked" ratio="0.1"/>
-    <GeneratedItem item="potroast" ratio="0.4"/>
-    <GeneratedItem item="bananapudding" ratio="0.4"/>
+    <!-- Note: these are not RATIOS, there are COMMONNESS! -->
+    <GeneratedItem item="gourmetfooditem" ratio="1.0"/>
     <!-- Other luxury and mixed food items do count as luxury food, but don't get generated naturally-->
     <Allow item="luxuryfooditem"/>
     <Allow item="mixedfooditem" />
+    <Allow item="gourmetfooditem" />
   </ItemResource>
 
   <!-- TODO: add alcohol itemresource? -->
