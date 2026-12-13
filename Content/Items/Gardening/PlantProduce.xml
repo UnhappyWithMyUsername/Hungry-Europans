@@ -960,7 +960,7 @@
 
   <!-- RAPTOR BAIT (pom x raptorbane)
   acts as cheap distracting item, tags monsters with "tastytarget" which makes them attack eachother, deals extra damage to raptors -->
-  <Item name="raptorpom" identifier="raptorpom" category="Misc" health="10" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,plantitem,rawplantitem,biofuelprocessable,distilleringredient,provocative" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft" impacttolerance="8" allowasextracargo="true" damagedbymonsters="true" >
+  <Item name="raptorpom" identifier="raptorpom" category="Misc" health="10" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,plantitem,biofuelprocessable,distilleringredient,provocative" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft" impacttolerance="8" allowasextracargo="true" damagedbymonsters="true" >
     <Sprite texture="%ModDir:2954998725%/Content/Items/Gardening/GrowablePlants_crossed1.png" depth="0.52" sourcerect="896,512,64,64" origin="0.5,0.5" />
     <Body radius="28" density="10" />
     <PreferredContainer primary="plantcontainer"/>
@@ -1004,7 +1004,7 @@
   
   <!--BANANACIGAR (banana x tobacco)
   a smokeable banana that reduces psychosis and hallucination -->
-  <Item name="bananacigar" identifier="bananacigar" Category="Misc" Tags="smallitem,reactorfuel,divingsuitfuel,plant,plantitem,rawplantitem,biofuelprocessable,tobaccoingredient" health="35" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" impacttolerance="8"  spritecolor="255,255,255,255" isshootable="true" requireaimtouse="true">
+  <Item name="bananacigar" identifier="bananacigar" Category="Misc" Tags="smallitem,reactorfuel,divingsuitfuel,plant,plantitem,biofuelprocessable,tobaccoingredient" health="35" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" impacttolerance="8"  spritecolor="255,255,255,255" isshootable="true" requireaimtouse="true">
     <sprite texture="%ModDir:2954998725%/Content/Items/Gardening/GrowablePlants_crossed1.png" sourcerect="960,448,64,64" depth="0.52" origin="0.5,0.5" />
     <Body radius="28" density="15" />
     <PreferredContainer primary="plantcontainer"/>
@@ -1048,7 +1048,7 @@
   
   <!--BANANAGUN (banana x saltvine)
   it's a banana, it's a gun, it's a bananagun-->
-  <Item name="bananagun" identifier="bananagun" Category="Misc" Tags="smallitem,plant,plantitem,rawplantitem,biofuelprocessable,weapon,gun,pistolitem,provocativetohumanai,mountableweapon" health="35" maxstacksize="8" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" scale="0.5" impacttolerance="8"  spritecolor="255,255,255,255" isshootable="true" requireaimtouse="true">
+  <Item name="bananagun" identifier="bananagun" Category="Misc" Tags="smallitem,plant,plantitem,biofuelprocessable,weapon,gun,pistolitem,provocativetohumanai,mountableweapon" health="35" maxstacksize="8" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" scale="0.5" impacttolerance="8"  spritecolor="255,255,255,255" isshootable="true" requireaimtouse="true">
     <sprite texture="%ModDir:2954998725%/Content/Items/Gardening/GrowablePlants_crossed1.png" sourcerect="960,384,64,64" depth="0.52" origin="0.5,0.5" />
     <Body radius="28" density="15" />
     <PreferredContainer primary="plantcontainer"/>
