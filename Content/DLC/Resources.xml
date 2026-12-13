@@ -201,9 +201,9 @@ pirateoutpost
   
   Some very needed clarification because these values are OBTUSE AND CONFUSING:
   
-  in <Itemresource />, itemratio actually means 1/VALUE. Itemratio="0.2" means the item is worth 5
+  in <Itemresource />, itemratio actually means 1/VALUE. Itemratio="0.2" means the item is worth 5 in the combinedresource
   in <GeneratedItem />, ratio is NOT A RATIO, it is actually COMMONNESS of the item generated
-  in <Resource />, ratio is a weight for which type of item gets removed when resource number goes down. I'm not exactly sure myself...
+  in <Resource />, ratio is a weight for which type of item gets removed when resource number goes down (using events). Not a ratio!
   in <Item />, ratio is a multiplier. <Item tag="bunklarge" ratio="2"/> means an item tagged with bunklarge is worth 2 of the resource
     
   READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// READ THIS /// 
@@ -219,6 +219,7 @@ pirateoutpost
     <Override locationtype="buddingoutpost" hidden="true" />
     <Override locationtype="abandoned" hidden="true" />
     <Override locationtype="playeroutpost" maxamount="200" />
+    <!-- Note: these are not RATIOS, there are a WEIGHT! When "Food" is added or substracted using an event (or Generation), this picks at random based on  -->
     <Resource identifier="rawplant" ratio="0.25"/>
     <Resource identifier="rawfish" ratio="0.25"/>
     <Resource identifier="basicfood" ratio="0.4"/>
@@ -268,7 +269,6 @@ pirateoutpost
       </Generation>
     </MissionTrigger>
   </CombinedResource>
-
  
   <ItemResource identifier="rawplant" defaultamount="8,12" maxamount="100" itemratio="1" Hidden="true" LogAsResource="food">
     <Override locationtype="TutorialOutpost" defaultamount="3,4" />
@@ -282,11 +282,7 @@ pirateoutpost
       <Add resource="planter"/>
     </Generation>
     <GeneratedItem item="rawplantitem" ratio="1"/>
-    <GeneratedItem item="proteinbar" ratio="0.2"/><!-- Not really a plant (nor the ones below), but this means they have a lower 'food' resource value increase -->
-    <GeneratedItem item="energydrink" ratio="0.1"/>
-    <GeneratedItem item="beerbottle1" ratio="0.1"/>
-    <GeneratedItem item="beerbottle2" ratio="0.1"/>
-    <Allow item="rum"/>
+    <Allow item="rawplantitem"/>
   </ItemResource>
   
   <ItemResource identifier="rawfish" defaultamount="8,12" maxamount="100" itemratio="1" Hidden="true" LogAsResource="food">
@@ -299,9 +295,11 @@ pirateoutpost
       <Add constant="2" />
     </Generation>    
     <GeneratedItem item="rawfishitem" ratio="1"/>
+    <Allow item="rawfishitem"/>
   </ItemResource>
   
-  <!-- Cooked fish and plants, raw meat from creatures, snacks -->
+  <!-- Cooked fish and plants, mostly fast food -->
+  <!-- TODO: add a "smallfood" resource so 1 nugget doesn't have the same value as a whole burger? I'm not sure how to scale food properly without making it a hassle -->
   <ItemResource identifier="basicfood" defaultamount="12,16" maxamount="100" itemratio="0.5" Hidden="true" LogAsResource="food">
     <Override locationtype="TutorialOutpost" defaultamount="9,10" />
     <Override locationtype="uusi-turcu" defaultamount="30,42" />
@@ -319,6 +317,7 @@ pirateoutpost
     <Override locationtype="survey" defaultamount="0,0" />
     <Override locationtype="mine" defaultamount="8,12" />
     
+    <!-- This generation is purely transformative, it takes rawplant/rawfish and turns it into other food types -->
     <Generation LogTextTag="economylog.basicfoodfromplants" DisabledOnLocationTypes="playeroutpost"
                 TakeFromOtherResource="rawplant" TakeFromOtherResourceRatio="0.5">
       <Conditional resource="currentpopulation" condition="gte 1"/>
@@ -334,13 +333,18 @@ pirateoutpost
       <Conditional resource="rawfish" condition="gte productionquantity"/>
       <Add resource="productionquantity"/>
       <Add resource="productionquantity"/>
-    </Generation>    
+    </Generation>
     <GeneratedItem item="basicfooditem"/>
     <GeneratedItem item="cookedplantitem"/>
     <GeneratedItem item="cookedfishitem"/>
+    <Allow item="basicfooditem"/>
+    <Allow item="cookedplantitem"/>
+    <Allow item="cookedfishitem"/>
   </ItemResource>
   
-  <!-- Cooked meat from creatures, mixed food items, drinks -->
+  
+  <!-- Advanced food, does not generate naturally, we used our "gourmetfooditem" tag to generate our food instead of vanilla's preset identifiers -->
+  <!-- TODO: add a Generation so luxuryfood can be created? -->
   <ItemResource identifier="luxuryfood" defaultamount="5,8" maxamount="100" itemratio="0.2" Hidden="true" LogAsResource="food">
     <Override locationtype="TutorialOutpost" defaultamount="1,2" />
     <Override locationtype="uusi-turcu" defaultamount="10,16" />
@@ -369,6 +373,8 @@ pirateoutpost
     <Allow item="luxuryfooditem"/>
     <Allow item="mixedfooditem" />
   </ItemResource>
+
+  <!-- TODO: add alcohol itemresource? -->
 
 </Resources>
 </Override>
