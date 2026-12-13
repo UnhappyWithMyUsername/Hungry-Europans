@@ -1,5 +1,51 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
+<!-- 
+Taken straight from the code:
+
+RESOURCEGENERATOR
+ Defines parameters for items that are generated/removed as the resource amount changes,
+ such as specific food items that appear in an outpost when the food resource goes up.
+
+"Identifier">Which resource to produce
+"Amount">Flat base amount of the resource produced when the workstation is active.
+ Used as the base unless skill-based amounts are defined, resource-based scaling (if any) multiplies this base, see <see "ScaleByResource"/>
+"AmountAtMinSkill">Base amount produced at skill level 0.
+ If set together with AmountAtMaxSkill, overrides Amount as the base with an interpolated value
+"AmountAtMaxSkill">Base amount produced at skill level 100. NOTE: Linear scaling continues beyond this if skill is higher than 100 (with items etc.)! 
+ If set together with AmountAtMinSkill, overrides Amount as the base with an interpolated value
+"ItemResourceAddedItems">Items and their ratio that are added to the resource when produced if the resource is an ItemResource
+"AllowedBiomes">Which biomes can this item be produced in. If empty, there are no biome restrictions
+"ScaleByResource">Identifier of another resource to scale the base amount by.
+ Note that the other resource's amount is used directly as a scaling multiplier, not normalized, so this might be best to use in combination with <see "ResourceScalingMultiplier"/> and <see "AmountCap"/>
+"ResourceScalingMultiplier">Optional multiplier for scaling the <see "ScaleByResource"/> value. Defaults to 1
+"AmountCap">Optional upper limit for the amount produced in one tick, applied after any scaling. Not to be confused with <see "MaxItemCount"/>
+"UpcomingAmountsSchedule">Optional schedule set at runtime by the owning component: every world step tick, <see "Amount"/> moves on to the next one. Once it runs out, the last amount stays
+"MaxItemCount">Optional max item count: the maximum number of <ref name="ItemResourceAddedItems"/> items in the outpost. The resource is only produced while there are fewer of them than this
+
+
+
+ITEMRESOURCE
+ Defines parameters for items that are generated/removed as the resource amount changes,
+ such as specific food items that appear in an outpost when the food resource goes up.
+
+"Identifier">Can either be an identifier or a tag of the item. If there's an item with this identifier, items with the same tag are ignored (e.g. "divingsuit" will spawn the basic diving suit even if there are some modded suits with that tag).
+"ExcludedItem">Identifier or tag of items that should be excluded, even if they have the tag/id specified by Identifier.
+"Ratio">Affects how much of this item generates relative to the others. Arbitrary value, defaults to 1.
+"Threshold">The amount of the resource must be equal to or larger than this value for this item to generate.
+"MaxCount">A maximum number of the item in the outpost. I.e. if there's already this many or more of the item, new ones won't spawn when the resource increases.
+ Does not apply to player outposts, as it would easily lead to unintuitive behavior when the players items inexplicably disappear.
+"Factions">The outpost must belong to one of these factions for the item to spawn. Use "None" if the outpost must not belong to any faction.
+"ExcludedFactions">The item doesn't spawn if the outpost belongs to one of these factions. Use "None" to exclude outposts that don't belong to any faction.
+ Useful for defining fallback items that also apply to custom factions, e.g. excluding the factions that have their own specific items defined.
+"Biome">If not empty, the item will only spawn in this biome
+"SpawnPriority">Determines the order in which the items are spawned, items with a higher value spawning first. Useful to prioritize spawning certain items when SpawnIfNoSpaceInContainer is set to false.
+"SpawnIfNoSpaceInContainer">If set to false, the number of these items that can spawn is limited by the number of available containers (e.g. an outpost won't spawn diving suits if there's no space in cabinets)
+"ConditionMin">Minimum condition the item spawns with, as a fraction of the max condition (0-1). Defaults to 1.
+ The condition is randomized between ConditionMin and ConditionMax (e.g. to make genetic materials spawn at a low quality). Not supported on resources that deplete items.
+"ConditionMax">Maximum condition the item spawns with, as a fraction of the max condition (0-1). Defaults to 1.
+ -->
+
 <Override>
 <Resources>
 
