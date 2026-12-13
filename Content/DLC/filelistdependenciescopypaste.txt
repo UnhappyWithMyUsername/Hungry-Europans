@@ -3,8 +3,8 @@ The filelist loves updating itself and erasing things so here's what I'll need t
   <Dependency identifier="home_and_harbor" names="" ids="" SteamAppIds="3714450" isoptional="True" order="Above" />
   <FileGroup>
     <Conditional dependencies="home_and_harbor" operator="Or" />
-    <Item file="%ModDir%/DLC/Workstations.xml" />
-    <Item file="%ModDir%/DLC/DLCFoodItems.xml" />
-    <OutpostResources file="%ModDir%/DLC/Resources.xml" />
-    <Afflictions file="%ModDir%/DLC/DLCAfflictions.xml" />
+    <Item file="%ModDir%/Content/DLC/Workstations.xml" />
+    <Item file="%ModDir%/Content/DLC/DLCFoodItems.xml" />
+    <OutpostResources file="%ModDir%/Content/DLC/Resources.xml" />
+    <Afflictions file="%ModDir%/Content/DLC/DLCAfflictions.xml" />
   </FileGroup>
