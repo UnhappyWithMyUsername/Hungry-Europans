@@ -30,7 +30,7 @@
         <Affliction identifier="he-stuffed" strength="1" />
       </StatusEffect>
     </Effect>
-    <icon texture="%ModDir:DLC%/Content/UI/DLCIconAtlas.png" sourcerect="384,0,128,128" color="10,193,114,255" origin="0,0"/>
+    <icon texture="%ModDir:home_and_harbor%/Content/UI/DLCIconAtlas.png" sourcerect="384,0,128,128" color="10,193,114,255" origin="0,0"/>
   </Nourished>
   
 </Afflictions>
