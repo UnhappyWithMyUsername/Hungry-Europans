@@ -17,10 +17,11 @@ DLC hotfix
 ---------------------------------------------------------------------------
 
 
-[hr]XX/12/2026[/hr]
+[hr]14/12/2026[/hr]
 
-Gardening system update and preparation for DLC
-This is quick and a functional update to fix issues and doesn't have the finer adjustments implemented yet, some issues may remain
+New items and gardening fix
+I was planning to do more DLC integration but things didn't work the way I wanted, so it will come later
+
 
 [b]Additions:[/b]
 [List]
@@ -30,21 +31,18 @@ This is quick and a functional update to fix issues and doesn't have the finer a
 [*]	Fish and Chips
 [*] Kvass (fermented bread alcohol)
 [*]	Dr Happy's Vitamins (temporary stress relief)
-[*]
 [/List]
 
 [b]Changes:[/b] 
 [List]
-[*] 
-[*] 
-[*] 
+[*] Hungry Europans automatically places itself above Dynamic Europa
+[*] Added tags to items for some DLC compatibility so they count as food
 [/List]
 
 [b]Fixes:[/b] 
 [List]
 [*] Fixed gardening tutorial being stuck
-[*] 
-[*] 
+[*] Fixed plants not growing properly 
 [/List]
 
 
