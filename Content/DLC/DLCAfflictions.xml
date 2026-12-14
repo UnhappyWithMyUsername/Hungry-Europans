@@ -4,6 +4,7 @@
 <Afflictions>
 
   <!-- Override to make affliction invisible, reduce hunger and give stuffed -->
+  <!-- TODO: PUTTING NOURISHED IN MISCAFFLICTIONS.XML TEMPORARILY UNTIL I ENABLE THIS FILE -->
   <Nourished
     name="Nourished"
     identifier="nourished"

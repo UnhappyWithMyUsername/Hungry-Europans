@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Override>
   <Afflictions>
+  
+
+  <!-- TODO: PUTTING NOURISHED HERE TEMPORARILY UNTIL I RE-ENABLE DLC FILES -->
+  <Nourished
+    name="Nourished"
+    identifier="nourished"
+    type="nourishment"
+    isbuff="true"
+    limbspecific="false"
+    indicatorlimb="Torso"
+    maxstrength="100"
+    affectmachines="false"
+    showiconthreshold="1000"
+    showicontoothersthreshold="1000"
+    showinhealthscannerthreshold="1000">
+    <Description
+      textidentifier="afflictiondescription.nourished.self"
+      target="Self"
+      minstrength="0"
+      maxstrength="100" />
+    <Effect minstrength="0" maxstrength="100" strengthchange="-1">
+      <StatusEffect target="Character" >
+        <ReduceAffliction identifier="hunger" strength="1" />
+      </StatusEffect>
+      <StatusEffect target="Character" >
+        <Conditional hunger="lte 0" />
+        <Affliction identifier="he-stuffed" strength="1" />
+      </StatusEffect>
+    </Effect>
+    <icon texture="%ModDir:2954998725%/Content/UI/HE-IconsAtlas.png" sourcerect="256,128,128,128" origin="0,0" />
+  </Nourished>
+  
     <!-- Hungry Europans - Cleanup Duty Compatibility | Does nothing and removes itself without the add-on -->
     <Affliction name="Spill"
       identifier="spill"
