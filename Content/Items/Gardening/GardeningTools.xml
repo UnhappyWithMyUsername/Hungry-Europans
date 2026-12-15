@@ -236,9 +236,6 @@
         <ParticleEmitter particle="gib" velocitymin="25.0" velocitymax="50.0" scalemin="0.2" scalemax="1.0" particlespersecond="15" lifetimemultiplier="0.15" />
       </RepairTool>
       <StatusEffect type="OnUse" target="This" Condition="-10.0" />
-      <StatusEffect type="OnBroken" target="This">
-        <Remove />
-      </StatusEffect>
     </Holdable>
   </Item>
   
