@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <contentpackage name="Hungry Europans" modversion="2.0.52" corepackage="False" steamworkshopid="2954998725" gameversion="1.15.34.1" AccentColor="{R:255 G:255 B:255 A:255}">
   <Dependency identifier="dynamiceuropa" names="" ids="2532991202" SteamAppIds="" isoptional="True" order="Above" />
-<!--   <Dependency identifier="home_and_harbor" names="" ids="" SteamAppIds="3714450" isoptional="True" order="Above" />
+  <Dependency identifier="home_and_harbor" names="" ids="" SteamAppIds="3714450" isoptional="True" order="Above" />
   <FileGroup>
     <Conditional dependencies="home_and_harbor" operator="Or" />
-    <Item file="%ModDir%/Content/DLC/Workstations.xml" />
+<!--     <Item file="%ModDir%/Content/DLC/Workstations.xml" />
     <Item file="%ModDir%/Content/DLC/DLCFoodItems.xml" />
     <OutpostResources file="%ModDir%/Content/DLC/Resources.xml" />
-    <Afflictions file="%ModDir%/Content/DLC/DLCAfflictions.xml" />
-  </FileGroup> -->
+    <Afflictions file="%ModDir%/Content/DLC/DLCAfflictions.xml" /> -->
+  </FileGroup>
   <Afflictions file="%ModDir%/Content/Afflictions/FoodBuffs.xml" />
   <Afflictions file="%ModDir%/Content/Afflictions/MiscAfflictions.xml" />
   <Afflictions file="%ModDir%/Content/Afflictions/NeedsAfflictions.xml" />
