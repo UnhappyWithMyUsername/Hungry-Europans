@@ -1502,7 +1502,7 @@
   <!-- EGGS for omelette -->
   
   <!-- Small eggs -->
-  <Item name="" identifier="peanutegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="peanutegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,faunaresearchitem,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab"/>
     <PreferredContainer secondary="abandonedstoragecab,piratestoragecab,wreckstoragecab" amount="1" spawnprobability="0.05" />
     <Sprite texture="Content/Characters/Pets/pets.png" depth="0.7" sourcerect="265,5,43,55" origin="0.5,0.5" />
@@ -1546,7 +1546,7 @@
     <LightComponent range="15" lightcolor="180,150,30,150" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="0.2" pulseamount="0.30" />
   </Item>
   
-  <Item name="" identifier="psilotoadegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="psilotoadegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,faunaresearchitem,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab"/>
     <PreferredContainer secondary="abandonedstoragecab,piratestoragecab,wreckstoragecab" amount="1" spawnprobability="0.05" />
     <Sprite texture="Content/Characters/Pets/pets.png" depth="0.7" sourcerect="265,133,43,55" origin="0.5,0.5" />
@@ -1590,7 +1590,7 @@
     <LightComponent range="15" lightcolor="180,150,30,150" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="0.2" pulseamount="0.30" />
   </Item>
   
-  <Item name="" identifier="orangeboyegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="orangeboyegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,faunaresearchitem,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab"/>
     <PreferredContainer secondary="abandonedstoragecab,piratestoragecab,wreckstoragecab" amount="1" spawnprobability="0.05" />
     <Sprite texture="Content/Characters/Pets/pets.png" depth="0.7" sourcerect="266,259,44,56" origin="0.5,0.5" />
@@ -1634,7 +1634,7 @@
     <LightComponent range="15" lightcolor="180,150,30,150" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="0.2" pulseamount="0.30" />
   </Item>
   
-  <Item name="" identifier="balloonegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="balloonegg" nameidentifier="petegg" Tags="smallitem,monsterfood,egg,faunaresearchitem,smallegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="crewcab"/>
     <PreferredContainer secondary="abandonedstoragecab,piratestoragecab,wreckstoragecab" amount="1" spawnprobability="0.05" />
     <Sprite texture="Content/Characters/Pets/pets.png" depth="0.7" sourcerect="11,389,43,55" origin="0.5,0.5" />
@@ -1678,7 +1678,7 @@
     <LightComponent range="15" lightcolor="180,150,30,150" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="0.2" pulseamount="0.30" />
   </Item>
 
-  <Item name="" identifier="smallcrawleregg" nameidentifier="crawleregg" Tags="smallitem,ignorebyai,monsterfood,egg,smallegg" sonarsize="2" health="10" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="1" impactsoundtag="impact_soft" impacttolerance="0.05" hideinmenus="true" IsAITurretTarget="true" AITurretPriority="0.75" AISlowTurretPriority="0" AITurretTargetingMaxDistance="2000">
+  <Item name="" identifier="smallcrawleregg" nameidentifier="crawleregg" Tags="smallitem,ignorebyai,monsterfood,egg,faunaresearchitem,smallegg" sonarsize="2" health="10" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="1" impactsoundtag="impact_soft" impacttolerance="0.05" hideinmenus="true" IsAITurretTarget="true" AITurretPriority="0.75" AISlowTurretPriority="0" AITurretTargetingMaxDistance="2000">
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="323,203,45,53" origin="0.5,0.5" />
     <Body radius="20" mindensity="9" maxdensity="11" />
     <Price baseprice="80" sold="false" />
@@ -1713,7 +1713,7 @@
     <aitarget sightrange="1000" static="true" />
   </Item>
   
-  <Item name="" identifier="smallmudraptoregg" nameidentifier="mudraptoregg" Tags="smallitem,ignorebyai,mudraptoregg,egg,smallegg" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="smallmudraptoregg" nameidentifier="mudraptoregg" Tags="smallitem,ignorebyai,mudraptoregg,egg,faunaresearchitem,smallegg" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.5" impactsoundtag="impact_soft">
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <!-- don't allow as a daily special or requested item, because there's 3 identical-looking variants of the egg and it can be confusing if your variant isn't accepted as the requested item -->
     <Price baseprice="300" sold="false" canbespecial="false">
@@ -1765,7 +1765,7 @@
     </LightComponent>
   </Item>
   
-  <Item name="" identifier="mediummudraptoregg" nameidentifier="mudraptoregg" Tags="mediumitem,ignorebyai,mudraptoregg,egg,smallegg" hideinmenus="true" health="40" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
+  <Item name="" identifier="mediummudraptoregg" nameidentifier="mudraptoregg" Tags="mediumitem,ignorebyai,mudraptoregg,egg,faunaresearchitem,smallegg" hideinmenus="true" health="40" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
     <Upgrade gameversion="0.20.15.0" scale="0.4" />
     <Price baseprice="800" sold="false"/>
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="235,156,67,82" origin="0.5,0.5" />
@@ -1811,7 +1811,7 @@
   </Item>
     
   <!-- Large eggs -->
-  <Item name="" identifier="largemudraptoregg" nameidentifier="mudraptoregg" Tags="largeitem,ignorebyai,mudraptoregg,egg,largeegg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
+  <Item name="" identifier="largemudraptoregg" nameidentifier="mudraptoregg" Tags="largeitem,ignorebyai,mudraptoregg,egg,faunaresearchitem,largeegg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
     <Upgrade gameversion="0.20.15.0" scale="0.4" />
     <Price baseprice="1000" sold="false"/>
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="80,105,124,147" origin="0.5,0.5" />
@@ -1858,7 +1858,7 @@
     </LightComponent>
   </Item>  
   
-  <Item name="" identifier="crawleregg" Tags="largeitem,ignorebyai,monsterfood,egg,largeegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" spritecolor="199,253,172,255" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="crawleregg" Tags="largeitem,ignorebyai,monsterfood,egg,faunaresearchitem,largeegg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" spritecolor="199,253,172,255" scale="0.5" impactsoundtag="impact_soft">
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="8,280,118,145" origin="0.5,0.5" />
     <Price baseprice="200" sold="false"/>
     <Deconstruct time="10">
@@ -1905,7 +1905,7 @@
     </LightComponent>
   </Item>
 
-  <Item name="" identifier="tigerthresheregg" Tags="largeitem,ignorebyai,monsterfood,egg,largeegg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" spritecolor="185,230,240,255" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="" identifier="tigerthresheregg" Tags="largeitem,ignorebyai,monsterfood,egg,faunaresearchitem,largeegg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" spritecolor="185,230,240,255" scale="0.5" impactsoundtag="impact_soft">
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="165,280,114,145" origin="0.5,0.5" />
     <Price baseprice="370" sold="false"/>
     <Deconstruct time="10">
