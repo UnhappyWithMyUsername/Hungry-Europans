@@ -353,7 +353,6 @@ pirateoutpost
     <Generation LogTextTag="economylog.smallfoodfromwealth" DisabledOnLocationTypes="playeroutpost"
                 TakeFromOtherResource="basicfood" TakeFromOtherResourceRatio="1">
       <Conditional resource="currentpopulation" condition="gte 5"/>
-      <Conditional resource="chef" condition="gte 5"/>
       <Conditional resource="basicfood" condition="lt 10"/>
       <Conditional resource="wealth" condition="gte 30.0"/>
       <Conditional resource="vendingmachines" condition="gt 1"/>
@@ -361,6 +360,7 @@ pirateoutpost
       <Add resource="vendingmachines"/>
       <Subtract resource="smallfood"/>
     </Generation>
+    
     <GeneratedItem item="smallfooditem"/>
     <Allow item="smallfooditem"/>
   </ItemResource>
@@ -387,10 +387,11 @@ pirateoutpost
     
     <!-- This generation is purely transformative, it takes rawplant/rawfish and turns it into other food types -->
     <!-- tries transforming basicfood over 20 into luxuryfood, requires at least 1 chef and 3 worth of kitchenequipment -->
+    <!-- DOES NOT WORK AND I DON'T CARE -->
     <Generation LogTextTag="economylog.luxuryfoodfromwbasicfood" DisabledOnLocationTypes="playeroutpost"
                 TakeFromOtherResource="basicfood" TakeFromOtherResourceRatio="2">
       <Conditional resource="currentpopulation" condition="gte 5"/>
-      <Conditional resource="chef_station" condition="gte 1"/>
+      <!-- <Conditional resource="chef_station" condition="gte 1"/> -->
       <Conditional resource="kitchenequipment" condition="gte 3"/>
       <Conditional resource="basicfood" condition="gt 20"/>
       <Conditional resource="wealth" condition="gte 30"/>
