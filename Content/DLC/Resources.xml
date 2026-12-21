@@ -222,6 +222,7 @@ pirateoutpost
     <!-- Note: these are not RATIOS, there are a WEIGHT! When "Food" is added or substracted using an event (or Generation), this picks at random based on  -->
     <Resource identifier="rawplant" ratio="0.25"/>
     <Resource identifier="rawfish" ratio="0.25"/>
+    <Resource identifier="smallfood" ratio="0.2"/>
     <Resource identifier="basicfood" ratio="0.4"/>
     <Resource identifier="luxuryfood" ratio="0.1"/>
 
@@ -317,7 +318,8 @@ pirateoutpost
     <Override locationtype="survey" defaultamount="0,0" />
     <Override locationtype="mine" defaultamount="8,12" />
     
-    <!-- This generation is purely transformative, it takes rawplant/rawfish and turns it into other food types -->
+    <!-- I CALCULATED productionquantity TO BE 1.5 ON AN OUTPOST WITH 6 DWELLERS AND 35 WEALTH, SO WE'LL USE THIS AS A BASIS -->
+    <!-- This generation is purely transformative, it takes rawplant/rawfish and turns it into other food types in NPC outposts -->
     <Generation LogTextTag="economylog.basicfoodfromplants" DisabledOnLocationTypes="playeroutpost"
                 TakeFromOtherResource="rawplant" TakeFromOtherResourceRatio="0.5">
       <Conditional resource="currentpopulation" condition="gte 1"/>
@@ -342,9 +344,30 @@ pirateoutpost
     <Allow item="cookedfishitem"/>
   </ItemResource>
   
+  <!-- small food that only counts as 1: snacks, nugget... -->
+  <ItemResource identifier="smallfood" defaultamount="2,6" maxamount="30" itemratio="1" Hidden="true" LogAsResource="food">
+    <Override locationtype="survey" defaultamount="0,0" />
+    
+    <!-- This generation is purely transformative, it takes wealth and turns it into other food types -->
+    <!-- Generates some snacks using wealth and vending machines (but not if the outpost is starving) -->
+    <Generation LogTextTag="economylog.smallfoodfromwealth" DisabledOnLocationTypes="playeroutpost"
+                TakeFromOtherResource="basicfood" TakeFromOtherResourceRatio="1">
+      <Conditional resource="currentpopulation" condition="gte 5"/>
+      <Conditional resource="chef" condition="gte 5"/>
+      <Conditional resource="basicfood" condition="lt 10"/>
+      <Conditional resource="wealth" condition="gte 30.0"/>
+      <Conditional resource="vendingmachines" condition="gt 1"/>
+      <Conditional HasResourceStatusIndicator="neq starvation" />
+      <Add resource="vendingmachines"/>
+      <Subtract resource="smallfood"/>
+    </Generation>
+    <GeneratedItem item="smallfooditem"/>
+    <Allow item="smallfooditem"/>
+  </ItemResource>
+
   
   <!-- Advanced food, does not generate naturally, we used our "gourmetfooditem" tag to generate our food instead of vanilla's preset identifiers -->
-  <!-- TODO: add a Generation so luxuryfood can be created? -->
+  <!-- TODO: add a Generation so luxuryfood can be created? will require a kitted kitchen -->
   <ItemResource identifier="luxuryfood" defaultamount="5,8" maxamount="100" itemratio="0.2" Hidden="true" LogAsResource="food">
     <Override locationtype="TutorialOutpost" defaultamount="1,2" />
     <Override locationtype="uusi-turcu" defaultamount="10,16" />
@@ -362,7 +385,19 @@ pirateoutpost
     <Override locationtype="survey" defaultamount="0,0" />
     <Override locationtype="mine" defaultamount="0,0" />
     
-    <!-- TODO: replace all this nonsense with our food -->
+    <!-- This generation is purely transformative, it takes rawplant/rawfish and turns it into other food types -->
+    <!-- tries transforming basicfood over 20 into luxuryfood, requires at least 1 chef and 3 worth of kitchenequipment -->
+    <Generation LogTextTag="economylog.luxuryfoodfromwbasicfood" DisabledOnLocationTypes="playeroutpost"
+                TakeFromOtherResource="basicfood" TakeFromOtherResourceRatio="2">
+      <Conditional resource="currentpopulation" condition="gte 5"/>
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="kitchenequipment" condition="gte 3"/>
+      <Conditional resource="basicfood" condition="gt 20"/>
+      <Conditional resource="wealth" condition="gte 30"/>
+      <Add resource="basicfood"/>
+      <Subtract constant="20"/>
+    </Generation>
+    
     <!-- Note: these are not RATIOS, there are COMMONNESS! -->
     <GeneratedItem item="gourmetfooditem" ratio="1.0"/>
     <!-- Other luxury and mixed food items do count as luxury food, but don't get generated naturally-->
@@ -370,6 +405,37 @@ pirateoutpost
     <Allow item="mixedfooditem" />
     <Allow item="gourmetfooditem" />
   </ItemResource>
+  
+  <!-- a way to count the amount of kitchen equipment that we will use to generate luxuryfood -->
+  <FacilityResource identifier="kitchenequipment" simulatedvalue="0">
+    <Item tag="cafeteria" ratio="3" />
+    <Item tag="oven_installed" ratio="2" />
+    <Item tag="stove_installed" ratio="2" />
+    <Item tag="sink_installed" ratio="2" />
+    <Item tag="cuttingboard_installed" ratio="2" />
+    <Item tag="blender_installed" ratio="1" />
+    <Item tag="fryer_installed" ratio="1" />
+    <Item tag="electricalgrill_installed" ratio="1" />
+  </FacilityResource>  
+  
+  <!-- count the amount of vendingmachines -->
+  <FacilityResource identifier="vendingmachines" simulatedvalue="0">
+    <Item tag="vendingmachine" ratio="1" />
+  </FacilityResource>
+    
+  <!-- chef resource so you need 1 chef NPC to cook luxuryfood -->
+  <NPCResource identifier="chef_station" 
+               simulatedvalue="0"
+               AcceptedJobs="he-chef"
+               AmountAddedByJob="1.0"
+               RelevantSkill="cooking" MinSkillAmount="40" AmountAddedBySkillMin="1.0" AmountAddedBySkillMax="2.0"
+               hidden="true">
+    <Override locationtype="hydroponics" simulatedvalue="1" />
+    <Override locationtype="colony" simulatedvalue="1" />
+    <Override locationtype="city" simulatedvalue="1" />
+    <Override locationtype="uusi-turcu" simulatedvalue="1" />
+    <Override locationtype="newiapetus" simulatedvalue="1" />
+  </NPCResource>
 
   <!-- TODO: add alcohol itemresource? -->
 
