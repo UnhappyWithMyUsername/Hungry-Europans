@@ -3,7 +3,7 @@
   <Afflictions>
   
 
-  <!-- TODO: PUTTING NOURISHED HERE TEMPORARILY UNTIL I RE-ENABLE DLC FILES -->
+  <!-- OVERRIDE this is the affliction used in the DLC, made it invisible and applies hunger/stuffed instead for compatibility with vanilla food -->
   <Nourished
     name="Nourished"
     identifier="nourished"
