@@ -223,12 +223,6 @@
           <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
         </ConvertItem>
                 
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
-          <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
-          <ConsumedItem item="he-seaweedstrip" Amount="1" />
-          <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
-        </ConvertItem>
-        
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
           <ConsumedItem item="he-seaweedstrip" Amount="1" />
@@ -246,7 +240,7 @@
           <ConsumedItem item="he-molochcheese" Amount="1" />
           <ProducedItem item="he-mantisthermidor" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
           <ConsumedItem item="he-mantismeatchunk" Amount="1" />
           <ProducedItem item="he-mantistempurafried" Amount="1" />
         </ConvertItem>
@@ -255,7 +249,7 @@
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="he-nori" Amount="8" />
           <ProducedItem item="he-molochsushi" Amount="1" />
-        </ConvertItem>        
+        </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
@@ -278,7 +272,7 @@
           <ProducedItem item="he-mudraptorandshrooms" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ProducedItem item="he-spinelingslices" Amount="1" />
         </ConvertItem>
@@ -305,7 +299,7 @@
           <ProducedItem item="he-cookedwatchersteak" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
           <ConsumedItem item="he-rawoffal" Amount="3" />
           <ConsumedItem item="he-jotato" Amount="2" />
           <ProducedItem item="he-pierogifried" Amount="3" />
@@ -314,7 +308,7 @@
           <ConsumedItem item="he-rawoffal" Amount="2" />
           <ProducedItem item="he-sausage" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
           <ConsumedItem item="he-rawoffal" Amount="3" />
           <ProducedItem item="he-spam" Amount="1" />
         </ConvertItem>
