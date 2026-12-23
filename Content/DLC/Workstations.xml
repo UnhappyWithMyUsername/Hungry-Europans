@@ -3,6 +3,9 @@
   <!-- TODO: replace all identifiers with our own food, unless barodevs actually use tags instead of ids -->
 
 
+
+
+
 <Override>
 <Items>
   
@@ -62,7 +65,7 @@
     </ItemContainer>
   </Item>
 
-  <!-- butchering skill instead of weapons, requires cleaver -->
+  <!-- Now uses butchering skill instead of weapons, requires cleaver, also changed what type of meat can be harvested per biome and adjusted probabilities -->
   <Item identifier="fisherworkstation" descriptionidentifier="fisherworkstation" spritecolor="255,255,255,255" category="Misc" Tags="workstation,harpoongunholder,fishcontainer" scale="0.5" isshootable="true" GrabWhenSelected="true">
     <sprite texture="Content/Items/Workstations/workstations.png" sourcerect="416,336,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <WorkstationComponent
@@ -186,7 +189,7 @@
   </Item>
 
 
-  <!-- Disabled the chef workstation until we're actually allowed to mod properly https://github.com/FakeFishGames/Barotrauma/discussions/18610 -->
+  <!-- We're not allowed to mod this properly, so I did a workaround where the ConvertItem recipes pull from a fake invisible resource named "HEfoodcompatibilityresource" that is made of currently every item (smallitem tag); this way it doesn't throw errors. See  https://github.com/FakeFishGames/Barotrauma/discussions/18610 -->
   <Item name="" identifier="chefsworkstation" descriptionidentifier="chefsworkstation" category="Misc" Tags="workstation" scale="0.5" isshootable="true" spritecolor="255,255,255,255" GrabWhenSelected="true" allowedlinks="locker">
     <sprite texture="Content/Items/Workstations/workstations.png" sourcerect="0,672,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <Fabricator canbeselected="true" powerconsumption="0.0" msg="ItemMsgInteractSelect" createbuttontext="chefsworkstation.cook" ShowSortByDropdown="false" ShowAvailableOnlyTickBox="true" ShowCategoryButtons="false">
@@ -211,7 +214,7 @@
         <!-- TODO: how do I use partial ingredients??? multiply the amounts (example: 0.25 flour => 4x output for 1 flour)? -->
         <!-- TODO: THIS DOES NOT ACCEPT TAGS, WHY? -->
         <!-- TODO: CAN ONLY CONVERT FROM ONE RESOURCE TO ANOTHER, COMBINED INGREDIENTS (RAWFISH+RAWPLANT) ARE NOT POSSIBLE -->
-        <!-- TODO: I don't think I can do "generic" ingredient food (burger, jerky...). I have to duplicate the recipe for each meat identifier. The lack of tag support fucking sucks -->
+        <!-- TODO: I don't think I can do "generic" ingredient food (burger, jerky...) since this only uses identifiers and not tags. I have to duplicate the recipe for each meat identifier -->
         <!-- TODO: still lots of missing recipes because of the above -->
         
         
