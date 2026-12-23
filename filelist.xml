@@ -98,4 +98,5 @@
   <Submarine file="%ModDir%/Content/Submarines/Hungry Winterhalter.sub" />
   <Submarine file="%ModDir%/#Testkitchen.sub" />
   <Outpost file="%ModDir%/Content/Tutorials/TutorialKitchen.sub" />
+  <UIStyle file="%ModDir%/Content/UI/style.xml" />
 </contentpackage>
