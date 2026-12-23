@@ -444,6 +444,89 @@ pirateoutpost
     <Override locationtype="newiapetus" simulatedvalue="1" />
   </NPCResource>
 
+  
+  <!-- This is a fake resource that only exists to allow workstations to work. We put every single food item tag in here so the workstation recipes are actually valid. Itemratio is 0 otherwise this resource is displayed when hovering an item -->
+  <ItemResource identifier="HEfoodcompatibilityresource" defaultamount="0,0" itemratio="0" Hidden="true" DisplayedAmount="0">    
+    <Allow item="rawfishitem"/>
+    <Allow item="rawplantitem"/>
+    <Allow item="cookedfishitem"/>
+    <Allow item="cookedplantitem"/>
+    <Allow item="ingredient"/>
+    <Allow item="fooditem"/>
+    <Allow item="smallfooditem"/>
+    <Allow item="basicfooditem"/>
+    <Allow item="luxuryfooditem"/>
+    <Allow item="mixedfooditem"/>
+    <Allow item="gourmetfooditem"/>
+    
+    <Allow item="smallitem"/>
+  </ItemResource>
+      
+    <!-- VERY IMPORTANT ///////// THIS IS HOW FOOD IS GENERATED IN PLAYER OUTPOST //////// VERY IMPORTANT  -->    
+    <!-- we do NOT use the chef workstation because chef workstation is almost impossible to mod, so we use this to automatically generate basicfood and luxuryfood in player outposts under certain conditions -->      
+  <!-- <CombinedResource identifier="playeroutpostbasicfoodgeneration" maxamount="0" ShowInResourcesUI="false" ShowItemsInResourcesUI="false" hidden="true">
+    <Override locationtype="playeroutpost" maxamount="200" />
+    <Resource identifier="smallfood" ratio="0.5"/>
+    <Resource identifier="basicfood" ratio="0.5"/>
+    <Generation LogTextTag="economylog.ingredientscookedtofood" TakeFromOtherResource="rawfish" TakeFromOtherResourceRatio="2">
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="kitchenequipment" condition="gte 5"/>
+      <Conditional resource="rawfish" condition="gt 2"/>
+      <Add constant="2"/>
+    </Generation>
+    <Generation LogTextTag="economylog.ingredientscookedtofood" TakeFromOtherResource="rawplant" TakeFromOtherResourceRatio="2">
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="kitchenequipment" condition="gte 5"/>
+      <Conditional resource="rawplant" condition="gt 2"/>
+      <Add constant="2"/>
+    </Generation>
+  </CombinedResource>   -->
+  
+    <!-- VERY IMPORTANT ///////// THIS IS HOW FOOD IS GENERATED IN PLAYER OUTPOST //////// VERY IMPORTANT  -->    
+    <!-- we do NOT use the chef workstation because chef workstation is almost impossible to mod, so we use this to automatically generate basicfood and luxuryfood in player outposts under certain conditions -->      
+  <!-- <CombinedResource identifier="playeroutpostluxuryfoodgeneration" maxamount="0" ShowInResourcesUI="false" ShowItemsInResourcesUI="false" hidden="true">
+    <Override locationtype="playeroutpost" maxamount="200" />    
+    <Resource identifier="gourmetfood" ratio="1"/>
+    <Generation LogTextTag="economylog.ingredientscookedtofood" TakeFromOtherResource="rawfish" TakeFromOtherResourceRatio="2" probability="0.5">
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="kitchenequipment" condition="gte 5"/>
+      <Conditional resource="rawfish" condition="gt 2"/>
+      <Add constant="1"/>
+    </Generation>
+    <Generation LogTextTag="economylog.ingredientscookedtofood" TakeFromOtherResource="rawplant" TakeFromOtherResourceRatio="2" probability="0.5">
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="kitchenequipment" condition="gte 5"/>
+      <Conditional resource="rawplant" condition="gt 2"/>
+      <Add constant="1"/>
+    </Generation>
+  </CombinedResource> -->
+
+  <!-- chef ingredients resource (useless) that only exists to create a "chef ingredients" item which we then turn into real food as long as there's a chef and a workstation -->
+  <!-- <ItemResource identifier="chefingredientsresource" defaultamount="0,0" maxamount="100" itemratio="1" Hidden="true" LogAsResource="food">
+    <Generation LogTextTag="economylog.chefingredientsfromplants" DisabledOnLocationTypes="playeroutpost"
+                TakeFromOtherResource="rawplant" TakeFromOtherResourceRatio="2">
+      <Conditional resource="currentpopulation" condition="gte 1"/>
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="chefsworkstations_count" condition="gte 1"/>
+      <Conditional resource="rawplant" condition="gte productionquantity"/>
+      <Add resource="productionquantity"/>
+      <Add resource="productionquantity"/>
+    </Generation>
+    <Generation LogTextTag="economylog.chefingredientsfromfish" DisabledOnLocationTypes="playeroutpost"
+                TakeFromOtherResource="rawplant" TakeFromOtherResourceRatio="2">
+      <Conditional resource="currentpopulation" condition="gte 1"/>
+      <Conditional resource="chef_station" condition="gte 1"/>
+      <Conditional resource="chefsworkstations_count" condition="gte 1"/>
+      <Conditional resource="rawfish" condition="gte productionquantity"/>
+      <Add resource="productionquantity"/>
+      <Add resource="productionquantity"/>
+    </Generation>
+    
+    <GeneratedItem item="chefingredients"/>
+    <Allow item="chefingredients"/>    
+  </ItemResource> -->
+
+
   <!-- TODO: add alcohol itemresource? -->
 
 </Resources>
