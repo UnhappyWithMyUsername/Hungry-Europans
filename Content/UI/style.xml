@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <style>
 
-  <SkillIcon.Butchering color="106,170,103,255">
-    <Sprite name="SkillIcon.Cooking" texture="%ModDir%/Content/UI/HE-IconsAtlas.png" tile="false" sourcerect="0,384,128,128" origin="0.5,0.5"/>
+  <SkillIcon.Butchering color="150,130,80,255">
+    <Sprite name="SkillIcon.Cooking" texture="%ModDir%/Content/UI/HE-IconsAtlas.png" tile="false" sourcerect="0,0,122,122" origin="0.5,0.5"/>
   </SkillIcon.Butchering>
-  <SkillIcon.Cooking color="131,136,240,255">
-    <Sprite name="SkillIcon.Cooking" texture="%ModDir%/Content/UI/HE-IconsAtlas.png" tile="false" sourcerect="128,384,128,128" origin="0.5,0.5"/>
+  <SkillIcon.Cooking color="200,160,50,255">
+    <Sprite name="SkillIcon.Cooking" texture="%ModDir%/Content/UI/HE-IconsAtlas.png" tile="false" sourcerect="0,0,122,122" origin="0.5,0.5"/>
   </SkillIcon.Cooking>
 
 </style>
