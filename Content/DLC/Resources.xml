@@ -95,7 +95,7 @@ pirateoutpost
   <VariableResource identifier="growlightconsumption" hidden="true">
     <Setter>
       <Set resource="growlight"/>
-      <Multiply constant="1000"/>
+      <Multiply constant="500"/>
     </Setter>
   </VariableResource>
 
@@ -250,6 +250,7 @@ pirateoutpost
       <Conditional resource="food" condition="gte 80"/>
       <Subtract constant="10"/>
     </Generation>
+    
     <!-- Food aid: send food to adjacent outposts if there's excess food, and the destination outpost is lacking food. -->
     <MissionTrigger missiontag="[faction]transportfood" RequireSameFactionDestinationOutpost="true" probability="1" AllowedFactions="Coalition,Separatists"  MaxDistanceFromDestinationOutpost="3" DisallowIfMissionsOfTypeInPath="Encounter">
       <!-- The outpost needs to have some population and a decent amount of stockpiled food, defined by surplusfoodthreshold.-->
@@ -355,9 +356,9 @@ pirateoutpost
       <Conditional resource="currentpopulation" condition="gte 5"/>
       <Conditional resource="basicfood" condition="lt 10"/>
       <Conditional resource="wealth" condition="gte 30.0"/>
-      <Conditional resource="vendingmachines" condition="gt 1"/>
+      <Conditional resource="vendingmachines_count" condition="gt 1"/>
       <Conditional HasResourceStatusIndicator="neq starvation" />
-      <Add resource="vendingmachines"/>
+      <Add resource="vendingmachines_count"/>
       <Subtract resource="smallfood"/>
     </Generation>
     
@@ -420,8 +421,13 @@ pirateoutpost
   </FacilityResource>  
   
   <!-- count the amount of vendingmachines -->
-  <FacilityResource identifier="vendingmachines" simulatedvalue="0">
+  <FacilityResource identifier="vendingmachines_count" simulatedvalue="0">
     <Item tag="vendingmachine" ratio="1" />
+  </FacilityResource>
+  
+  <!-- count the amount of chefsworkstation -->
+  <FacilityResource identifier="chefsworkstations_count" simulatedvalue="0">
+    <Item identifier="chefsworkstation" ratio="1" />
   </FacilityResource>
     
   <!-- chef resource so you need 1 chef NPC to cook luxuryfood -->
