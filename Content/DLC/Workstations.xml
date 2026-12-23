@@ -5,6 +5,8 @@
 
 <Override>
 <Items>
+  
+  <!-- I nerfed the starting SpawnWithId items, also modified the compactedmeatchunk recipe -->
   <Item identifier="ranchersworkstation" descriptionidentifier="ranchersworkstation" spritecolor="255,255,255,255" category="Misc" Tags="workstation,monsterfoodcontainer" scale="0.5" isshootable="true" GrabWhenSelected="true">
     <Sprite texture="%ModDir:home_and_harbor%/Content/Items/RanchingItems.png" sourcerect="315,3,419,337" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <WorkstationComponent JobTitle="dwellerjob.rancher" 
@@ -29,6 +31,7 @@
     </ItemContainer>
   </Item>
 
+  <!-- haven't changed anything here -->
   <Item identifier="farmerworkstation" descriptionidentifier="farmerworkstation" spritecolor="255,255,255,255" category="Misc" Tags="workstation,farmingsupplies" scale="0.5" isshootable="true" GrabWhenSelected="true">
     <Sprite texture="Content/Items/Workstations/workstations.png" sourcerect="0,0,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <WorkstationComponent OrdersToAssign="gardening"
@@ -59,6 +62,7 @@
     </ItemContainer>
   </Item>
 
+  <!-- butchering skill instead of weapons, requires cleaver -->
   <Item identifier="fisherworkstation" descriptionidentifier="fisherworkstation" spritecolor="255,255,255,255" category="Misc" Tags="workstation,harpoongunholder,fishcontainer" scale="0.5" isshootable="true" GrabWhenSelected="true">
     <sprite texture="Content/Items/Workstations/workstations.png" sourcerect="416,336,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <WorkstationComponent
@@ -66,7 +70,7 @@
       MenuOrder="3"
       IndicatorColor="0,170,148,255"
       AllowOperateOutside="true"
-      ItemsRequiredForResourceGeneration="harpoongun;deepdiving"
+      ItemsRequiredForResourceGeneration="harpoongun;deepdiving;cleaver"
       ItemsToEquip="harpoongun"
       CantFindItemsToEquipIdentifier="dialogcannotfinditemtoequip.fishing"
       ItemsToCarry="oxygensource gte 100"
@@ -78,7 +82,7 @@
       OrdersRequireIdle="true"
       JobTitle="dwellerjob.fisher"
       MaxAssignedNPCs="1"
-      SkillIdentifier="weapons"
+      SkillIdentifier="butchering"
       SkillIncreasePerWorldStep="100.0">
       <!-- Each workstation reduces the production of the next by 50%. 
       Food consumption is Population/3, so one fish feeds three people. Two maximum skill dwellers can produce 6 fish/workshift, meaning sustaining 18 population
@@ -87,12 +91,18 @@
         
       <!-- I lowered the total amount so you have to deliver food on your station we'll see how it goes -->
       <ResourceGenerator diminishingreturnid="fisherworkstation" diminishingreturn="0.5">        
-        <!-- All biomes -->
+        <!-- All biomes, mostly produces minnow meat and offal with a chance of meat chunk -->
         <ProducedResource identifier="rawfish" AmountAtMinSkill="1" AmountAtMaxSkill="2" biomes="coldcaverns,europanridge,theaphoticplateau,thegreatsea,hydrothermalwastes">
           <ItemResourceItem item="he-crawlermeatchunk"/>
           <ItemResourceItem item="he-mudraptormeatchunk"/>
           <ItemResourceItem item="he-spinelingmeatchunk"/>
           <ItemResourceItem item="he-minnowmeatraw"/>
+          <ItemResourceItem item="he-minnowmeatraw"/>
+          <ItemResourceItem item="he-minnowmeatraw"/>
+          <ItemResourceItem item="he-minnowmeatraw"/>
+          <ItemResourceItem item="he-minnowmeatraw"/>
+          <ItemResourceItem item="he-rawoffal"/>
+          <ItemResourceItem item="he-rawoffal"/>
           <ItemResourceItem item="he-rawoffal"/>
         </ProducedResource>          
         <!-- Extra meat per biome, random based on skill -->
@@ -142,9 +152,8 @@
           <ItemResourceItem item="he-threshermeatchunk"/>
           <ItemResourceItem item="he-milk"/>
         </ProducedResource> -->
-        
-        
-        <!-- TODO: add fried fish meal so we can use these things? -->
+                
+        <!-- keep this here as an example -->
                 <!-- <ResourceGenerator diminishingreturnid="fisherworkstation" diminishingreturn="0.5">
         <ProducedResource identifier="rawfish" AmountAtMinSkill="2" AmountAtMaxSkill="4" biomes="coldcaverns">
           <ItemResourceItem item="ferrulusflesh" />
@@ -176,6 +185,8 @@
     </ItemContainer>
   </Item>
 
+
+  <!-- Disabled the chef workstation until we're actually allowed to mod properly https://github.com/FakeFishGames/Barotrauma/discussions/18610 -->
   <Item name="" identifier="chefsworkstation" descriptionidentifier="chefsworkstation" category="Misc" Tags="workstation" scale="0.5" isshootable="true" spritecolor="255,255,255,255" GrabWhenSelected="true" allowedlinks="locker">
     <sprite texture="Content/Items/Workstations/workstations.png" sourcerect="0,672,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
     <Fabricator canbeselected="true" powerconsumption="0.0" msg="ItemMsgInteractSelect" createbuttontext="chefsworkstation.cook" ShowSortByDropdown="false" ShowAvailableOnlyTickBox="true" ShowCategoryButtons="false">
@@ -191,9 +202,11 @@
       IndicatorColor="255,178,102,255" 
       LogTextTag="economylog.workstation.cooking" 
       ResourceUIIdentifier="food"
-      SkillIdentifier="farming"
+      SkillIdentifier="cooking"
       SkillIncreasePerWorldStep="100.0">
       <ResourceGenerator MaximumRecipesPerTick="1">
+      
+      <!-- This part handles the item generation while you're away -->
         <!-- TODO: add every single fucking meal and recipe holy shit -->
         <!-- TODO: how do I use partial ingredients??? multiply the amounts (example: 0.25 flour => 4x output for 1 flour)? -->
         <!-- TODO: THIS DOES NOT ACCEPT TAGS, WHY? -->
@@ -201,173 +214,117 @@
         <!-- TODO: I don't think I can do "generic" ingredient food (burger, jerky...). I have to duplicate the recipe for each meat identifier. The lack of tag support fucking sucks -->
         <!-- TODO: still lots of missing recipes because of the above -->
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
+          <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
+          <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
+        </ConvertItem>
+                
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
           <ConsumedItem item="he-seaweedstrip" Amount="1" />
           <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+          <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
+          <ConsumedItem item="he-seaweedstrip" Amount="1" />
+          <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
+        </ConvertItem>
+        
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-hammerheadmeatchunk" Amount="1" />
           <ConsumedItem item="he-seaweedstrip" Amount="1" />
           <ProducedItem item="he-cookedhammerheadroast" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mantismeatchunk" Amount="1" />
           <ConsumedItem item="he-molochcheese" Amount="1" />
           <ProducedItem item="he-mantisthermidor" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mantismeatchunk" Amount="1" />
           <ProducedItem item="he-mantistempurafried" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="he-nori" Amount="8" />
           <ProducedItem item="he-molochsushi" Amount="1" />
         </ConvertItem>        
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
           <ProducedItem item="he-cookedmolochsteak" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="bubbleberryleaf" Amount="2" />
           <ProducedItem item="he-cookedmudraptorroast" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mudraptormeatchunk" Amount="1" />
           <ConsumedItem item="popnutleaf" Amount="2" />
           <ProducedItem item="he-cookedmudraptorroast" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mudraptormeatchunk" Amount="1" />
           <ConsumedItem item="yeastshroom" Amount="1" />
           <ProducedItem item="he-mudraptorandshrooms" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ProducedItem item="he-spinelingslices" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ConsumedItem item="spinelingspikeloot" Amount="1" />
           <ProducedItem item="he-cookedspinelingkebab" Amount="1" />
         </ConvertItem>
           
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
           <ProducedItem item="he-cookdthresherfilet" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="hallucinogenicbufotoxin" Amount="1" />
           <ProducedItem item="he-thresherbufopuree" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-watchermeatchunk" Amount="1" />
           <ConsumedItem item="popnutleaf" Amount="2" />
           <ProducedItem item="he-cookedwatchersteak" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawfish" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-rawoffal" Amount="3" />
           <ConsumedItem item="he-jotato" Amount="2" />
           <ProducedItem item="he-pierogifried" Amount="3" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="he-offal" Amount="1" />
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
+          <ConsumedItem item="he-rawoffal" Amount="2" />
           <ProducedItem item="he-sausage" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="he-offal" Amount="3" />
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
+          <ConsumedItem item="he-rawoffal" Amount="3" />
           <ProducedItem item="he-spam" Amount="1" />
         </ConvertItem>
         
-        <ConvertItem resource="rawplant" OutputResource="basicfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-flour" Amount="1" />
           <ProducedItem item="he-bread" Amount="4" />
         </ConvertItem>
-        <ConvertItem resource="rawplant" OutputResource="basicfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-jotato" Amount="2" />
           <ProducedItem item="he-fries" Amount="1" />
         </ConvertItem>
         
-        
-        <!-- Raw creature item -> cooked creature item -->
-        <!-- <ConvertItem resource="basicfood" OutputResource="luxuryfood">
-          <ConsumedItem item="mantisroe" Amount="1" />
-          <ProducedItem item="mantisroe_cooked" Amount="5" />
-        </ConvertItem>
-        <ConvertItem resource="basicfood" OutputResource="luxuryfood">
-          <ConsumedItem item="molochmilk" Amount="1" />
-          <ProducedItem item="molochmilk_cooked" Amount="5" />
-        </ConvertItem>
-        <ConvertItem resource="luxuryfood" OutputResource="luxuryfood">
-          <ConsumedItem item="endwormparasites" Amount="1" />
-          <ProducedItem item="endwormparasites_cooked" Amount="5" />
-        </ConvertItem>
-        <ConvertItem resource="basicfood" OutputResource="luxuryfood">
-          <ConsumedItem item="tigerthresherbreastfillet" Amount="1" />
-          <ProducedItem item="tigerthresherbreastfillet_cooked" Amount="5" />
-        </ConvertItem>
-        <ConvertItem resource="basicfood" OutputResource="luxuryfood">
-          <ConsumedItem item="hammerheadspawnmeat" Amount="1" />
-          <ProducedItem item="hammerheadspawnmeat_cooked" Amount="5" />
-        </ConvertItem>
-        <ConvertItem resource="basicfood" OutputResource="luxuryfood">
-          <ConsumedItem item="mudraptorexhausttubes" Amount="1" />
-          <ProducedItem item="mudraptorexhausttubes_cooked" Amount="5" />
-        </ConvertItem>
-        <ConvertItem resource="basicfood" OutputResource="luxuryfood">
-          <ConsumedItem item="crawlertorso" Amount="1" />
-          <ProducedItem item="crawlertorso_cooked" Amount="5" />
-        </ConvertItem> -->
-        <!-- Raw fish item -> cooked fish item -->
-        <!-- <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="ferrulusflesh" Amount="1" />
-          <ProducedItem item="ferrulusflesh_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="illusoroidmantle" Amount="1" />
-          <ProducedItem item="illusoroidmantle_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="tatterfishfillet" Amount="1" />
-          <ProducedItem item="tatterfishfillet_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="charybtentacle" Amount="1" />
-          <ProducedItem item="charybtentacle_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawfish" OutputResource="basicfood">
-          <ConsumedItem item="ashacleviscera" Amount="1" />
-          <ProducedItem item="ashacleviscera_cooked" Amount="2" />
-        </ConvertItem> -->
-        <!-- Raw plant item -> cooked plant item -->
-        <!-- <ConvertItem resource="rawplant" OutputResource="basicfood">
-          <ConsumedItem item="halophytegrain" Amount="1" />
-          <ProducedItem item="halophytegrain_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawplant" OutputResource="basicfood">
-          <ConsumedItem item="greengrasp" Amount="1" />
-          <ProducedItem item="greengrasp_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawplant" OutputResource="basicfood">
-          <ConsumedItem item="molochbolete" Amount="1" />
-          <ProducedItem item="molochbolete_cooked" Amount="2" />
-        </ConvertItem>
-        <ConvertItem resource="rawplant" OutputResource="basicfood">
-          <ConsumedItem item="creepingorange" Amount="1" />
-          <ProducedItem item="creepingorange_cooked" Amount="2" />
-        </ConvertItem> -->
       </ResourceGenerator>
     </WorkstationComponent> 
   </Item>
