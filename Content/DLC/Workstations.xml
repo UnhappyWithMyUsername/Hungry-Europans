@@ -220,7 +220,7 @@
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
-          <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
+          <ProducedItem item="he-preparedcrawlerfilet" Amount="1" />
         </ConvertItem>
                 
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
@@ -268,7 +268,7 @@
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mudraptormeatchunk" Amount="1" />
-          <ConsumedItem item="yeastshroom" Amount="1" />
+          <ConsumedItem item="molochbolete" Amount="1" />
           <ProducedItem item="he-mudraptorandshrooms" Amount="1" />
         </ConvertItem>
         
@@ -276,22 +276,22 @@
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ProducedItem item="he-spinelingslices" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <!-- <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ConsumedItem item="spinelingspikeloot" Amount="1" />
           <ProducedItem item="he-cookedspinelingkebab" Amount="1" />
-        </ConvertItem>
+        </ConvertItem> -->
           
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
           <ProducedItem item="he-cookdthresherfilet" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <!-- <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="hallucinogenicbufotoxin" Amount="1" />
           <ProducedItem item="he-thresherbufopuree" Amount="1" />
-        </ConvertItem>
+        </ConvertItem> -->
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-watchermeatchunk" Amount="1" />
@@ -308,7 +308,7 @@
           <ConsumedItem item="he-rawoffal" Amount="2" />
           <ProducedItem item="he-sausage" Amount="1" />
         </ConvertItem>
-        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-rawoffal" Amount="3" />
           <ProducedItem item="he-spam" Amount="1" />
         </ConvertItem>

@@ -1774,6 +1774,7 @@ Will put you to sleep</entitydescription.he-beerreaperstribute><!--Patch 13-->
 
 
 <resource.smallfood>Snacks</resource.smallfood>
+<resource.HEfoodcompatibilityresource>This should not be displayed...</resource.HEfoodcompatibilityresource>
 <economylog.smallfoodfromwealth>[resourcetype] increased by [change], bought by ‖color:gui.white‖‖icon:group‖ Population‖end‖ at vending machines.</economylog.smallfoodfromwealth>
 <economylog.luxuryfoodfromwbasicfood>[resourcetype] increased by [change], cooked by a professional Chef.</economylog.luxuryfoodfromwbasicfood>
 <economylog.ingredientscookedtofood>[change][resourcetype] was cooked using the station's kitchen equipment.</economylog.ingredientscookedtofood>

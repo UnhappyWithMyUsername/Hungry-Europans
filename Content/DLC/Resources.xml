@@ -338,8 +338,8 @@ pirateoutpost
       <Add resource="productionquantity"/>
     </Generation>
     <GeneratedItem item="basicfooditem"/>
-    <GeneratedItem item="cookedplantitem"/>
-    <GeneratedItem item="cookedfishitem"/>
+    <!-- <GeneratedItem item="cookedplantitem"/>
+    <GeneratedItem item="cookedfishitem"/> -->
     <Allow item="basicfooditem"/>
     <Allow item="cookedplantitem"/>
     <Allow item="cookedfishitem"/>
@@ -446,7 +446,7 @@ pirateoutpost
 
   
   <!-- This is a fake resource that only exists to allow workstations to work. We put every single food item tag in here so the workstation recipes are actually valid. Itemratio is 0 otherwise this resource is displayed when hovering an item -->
-  <ItemResource identifier="HEfoodcompatibilityresource" defaultamount="0,0" itemratio="0" Hidden="true" DisplayedAmount="0">    
+  <ItemResource identifier="HEfoodcompatibilityresource" maxamount="999" hidden="true" LogAsResource="HiddenHEfoodcompatibilityresource">
     <Allow item="rawfishitem"/>
     <Allow item="rawplantitem"/>
     <Allow item="cookedfishitem"/>
@@ -458,9 +458,14 @@ pirateoutpost
     <Allow item="luxuryfooditem"/>
     <Allow item="mixedfooditem"/>
     <Allow item="gourmetfooditem"/>
-    
-    <Allow item="smallitem"/>
-  </ItemResource>
+  </ItemResource>  
+
+  <!-- I have to log the resource above as the resource below to actually hide it because Itemresource cannot be truly hidden; what a stupid workaround -->
+  <CombinedResource identifier="HiddenHEfoodcompatibilityresource" hidden="true" ShowInResourcesUI="false" ShowItemsInResourcesUI="false" >
+    <Resource identifier="HEfoodcompatibilityresource" ratio="1" />
+  </CombinedResource>  
+
+  
       
     <!-- VERY IMPORTANT ///////// THIS IS HOW FOOD IS GENERATED IN PLAYER OUTPOST //////// VERY IMPORTANT  -->    
     <!-- we do NOT use the chef workstation because chef workstation is almost impossible to mod, so we use this to automatically generate basicfood and luxuryfood in player outposts under certain conditions -->      
