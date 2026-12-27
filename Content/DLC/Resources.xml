@@ -446,7 +446,7 @@ pirateoutpost
 
   
   <!-- This is a fake resource that only exists to allow workstations to work. We put every single food item tag in here so the workstation recipes are actually valid. Itemratio is 0 otherwise this resource is displayed when hovering an item -->
-  The resource was supposed to be hidden, but I'll just call it ingredient 
+  <!-- The resource was supposed to be hidden, but I'll just call it ingredient  -->
   <ItemResource identifier="HEfoodcompatibilityresource" maxamount="999" hidden="true" >
     <Allow item="rawfishitem"/>
     <Allow item="rawplantitem"/>
@@ -456,6 +456,8 @@ pirateoutpost
     <Allow item="fooditem"/>
     <Allow item="smallfooditem"/>
     <Allow item="basicfooditem"/>
+    <!--  some specific item IDs -->
+    <Allow item="spinelingspikeloot"/>    
   </ItemResource>  
   
       
