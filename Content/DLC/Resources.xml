@@ -446,7 +446,8 @@ pirateoutpost
 
   
   <!-- This is a fake resource that only exists to allow workstations to work. We put every single food item tag in here so the workstation recipes are actually valid. Itemratio is 0 otherwise this resource is displayed when hovering an item -->
-  <ItemResource identifier="HEfoodcompatibilityresource" maxamount="999" hidden="true" LogAsResource="HiddenHEfoodcompatibilityresource">
+  The resource was supposed to be hidden, but I'll just call it ingredient 
+  <ItemResource identifier="HEfoodcompatibilityresource" maxamount="999" hidden="true" >
     <Allow item="rawfishitem"/>
     <Allow item="rawplantitem"/>
     <Allow item="cookedfishitem"/>
@@ -455,16 +456,7 @@ pirateoutpost
     <Allow item="fooditem"/>
     <Allow item="smallfooditem"/>
     <Allow item="basicfooditem"/>
-    <Allow item="luxuryfooditem"/>
-    <Allow item="mixedfooditem"/>
-    <Allow item="gourmetfooditem"/>
   </ItemResource>  
-
-  <!-- I have to log the resource above as the resource below to actually hide it because Itemresource cannot be truly hidden; what a stupid workaround -->
-  <CombinedResource identifier="HiddenHEfoodcompatibilityresource" hidden="true" ShowInResourcesUI="false" ShowItemsInResourcesUI="false" >
-    <Resource identifier="HEfoodcompatibilityresource" ratio="1" />
-  </CombinedResource>  
-
   
       
     <!-- VERY IMPORTANT ///////// THIS IS HOW FOOD IS GENERATED IN PLAYER OUTPOST //////// VERY IMPORTANT  -->    
