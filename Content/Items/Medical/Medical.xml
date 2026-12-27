@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Override>
   <Items>
-    <Item name="Parasitic Worms" identifier="parasiticworms" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,parasiticworms,worms" description="" cargocontaineridentifier="mediccrate" scale="0.5" useinhealthinterface="true" RequireAimToUse="True">
+    <Item name="Parasitic Worms" identifier="parasiticworms" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,parasiticworms,worms" description="" cargocontaineridentifier="mediccrate" scale="0.5" useinhealthinterface="true" RequireAimToUse="True" hideinmenus="true">
       <PreferredContainer primary="toxcontainer" secondary="medcontainer"/>
       <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="576,704,64,64" origin="0.5,0.5" />
       <Sprite texture="Content/Items/Medical/Medicines.png" sourcerect="263,142,36,68" depth="0.6" origin="0.5,0.5" />
@@ -13,7 +13,7 @@
       </Holdable>
     </Item>
     
-    <Item name="Tapeworm" identifier="tapeworm" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,tapeworm,worms" description="" cargocontaineridentifier="mediccrate" scale="0.5" useinhealthinterface="true" RequireAimToUse="True">
+    <Item name="Tapeworm" identifier="tapeworm" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem,tapeworm,worms" description="" cargocontaineridentifier="mediccrate" scale="0.5" useinhealthinterface="true" RequireAimToUse="True" hideinmenus="true">
       <PreferredContainer primary="toxcontainer" secondary="medcontainer"/>
       <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="576,704,64,64" origin="0.5,0.5" />
       <Sprite texture="Content/Items/Medical/Medicines.png" sourcerect="263,142,36,68" depth="0.6" origin="0.5,0.5" />
