@@ -287,8 +287,8 @@ pirateoutpost
     <Allow item="rawplantitem"/>
   </ItemResource>
   
-  <ItemResource identifier="rawfish" defaultamount="8,12" maxamount="100" itemratio="1" Hidden="true" LogAsResource="food">
-    <Override locationtype="TutorialOutpost" defaultamount="3,4" />
+  <ItemResource identifier="rawfish" defaultamount="0,0" maxamount="100" itemratio="1" Hidden="true" LogAsResource="food">
+    <Override locationtype="TutorialOutpost" defaultamount="0,0" />
     <!-- Ensure every outpost at least generates some food (through fishing at a flat rate) -->
     <Generation LogTextTag="economylog.foodproducedbyfishing" 
     DisabledOnLocationTypes="playeroutpost,outpost,camp,clinic,study,hydroponics,mining,survey,construction" >
@@ -319,6 +319,10 @@ pirateoutpost
     <Override locationtype="survey" defaultamount="0,0" />
     <Override locationtype="mine" defaultamount="8,12" />
     
+    <Resource identifier="basicfooditem" ratio="1"/>
+    <Resource identifier="cookedplantitem" ratio="0"/>
+    <Resource identifier="cookedfishitem" ratio="0"/>
+    
     <!-- I CALCULATED productionquantity TO BE 1.5 ON AN OUTPOST WITH 6 DWELLERS AND 35 WEALTH, SO WE'LL USE THIS AS A BASIS -->
     <!-- This generation is purely transformative, it takes rawplant/rawfish and turns it into other food types in NPC outposts -->
     <Generation LogTextTag="economylog.basicfoodfromplants" DisabledOnLocationTypes="playeroutpost"
@@ -346,7 +350,7 @@ pirateoutpost
   </ItemResource>
   
   <!-- small food that only counts as 1: snacks, nugget... -->
-  <ItemResource identifier="smallfood" defaultamount="2,6" maxamount="30" itemratio="1" Hidden="true" LogAsResource="food">
+  <ItemResource identifier="smallfood" defaultamount="8,12" maxamount="30" itemratio="1" Hidden="true" LogAsResource="food">
     <Override locationtype="survey" defaultamount="0,0" />
     
     <!-- This generation is purely transformative, it takes wealth and turns it into other food types -->
