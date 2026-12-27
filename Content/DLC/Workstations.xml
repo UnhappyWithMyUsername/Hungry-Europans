@@ -276,11 +276,11 @@
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ProducedItem item="he-spinelingslices" Amount="1" />
         </ConvertItem>
-        <!-- <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ConsumedItem item="spinelingspikeloot" Amount="1" />
           <ProducedItem item="he-cookedspinelingkebab" Amount="1" />
-        </ConvertItem> -->
+        </ConvertItem>
           
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
