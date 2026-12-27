@@ -190,14 +190,18 @@
 
 
   <!-- We're not allowed to mod this properly, so I did a workaround where the ConvertItem recipes pull from a fake invisible resource named "HEfoodcompatibilityresource" that is made of currently every item (smallitem tag); this way it doesn't throw errors. See  https://github.com/FakeFishGames/Barotrauma/discussions/18610 -->
-  <Item name="" identifier="chefsworkstation" descriptionidentifier="chefsworkstation" category="Misc" Tags="workstation" scale="0.5" isshootable="true" spritecolor="255,255,255,255" GrabWhenSelected="true" allowedlinks="locker">
+  <Item name="" identifier="chefsworkstation" descriptionidentifier="chefsworkstation" category="Misc" Tags="workstation,kitchenfabricator,activecooling,refrigerator" scale="0.5" isshootable="true" spritecolor="255,255,255,255" GrabWhenSelected="true" allowedlinks="locker">
     <sprite texture="Content/Items/Workstations/workstations.png" sourcerect="0,672,416,336" depth="0.75" premultiplyalpha="false" origin="0.5,0.5" />
-    <Fabricator canbeselected="true" powerconsumption="0.0" msg="ItemMsgInteractSelect" createbuttontext="chefsworkstation.cook" ShowSortByDropdown="false" ShowAvailableOnlyTickBox="true" ShowCategoryButtons="false">
+    <!-- <Fabricator canbeselected="true" powerconsumption="0.0" msg="ItemMsgInteractSelect" createbuttontext="chefsworkstation.cook" ShowSortByDropdown="false" ShowAvailableOnlyTickBox="true" ShowCategoryButtons="false">
       <GuiFrame relativesize="0.4,0.5" style="ItemUI" anchor="Center" />
       <sound file="%ModDir:home_and_harbor%/Content/Items/MACHINERY_chefStationLoop.ogg" type="OnActive" range="800.0" loop="true"/>
-    </Fabricator>
-    <ItemContainer capacity="5" canbeselected="true" hideitems="true" slotsperrow="5" uilabel="" allowuioverlap="true"/>
-    <ItemContainer capacity="1" canbeselected="true" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true"/>
+    </Fabricator> -->
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
+      <Containable items="fooditem,ingredient" />
+    </ItemContainer>
+    <!-- <ItemContainer capacity="5" canbeselected="true" hideitems="true" slotsperrow="5" uilabel="" allowuioverlap="true"/> -->
+    <!-- <ItemContainer capacity="1" canbeselected="true" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true"/> -->
     <WorkstationComponent        
       OverridingJobIdentifier="outpostdweller"
       JobTitle="dwellerjob.chef" 
