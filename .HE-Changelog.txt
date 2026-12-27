@@ -3,46 +3,33 @@
 //////////////////////
 //////////////////////
 
-[hr]XX/12/2026
-
-DLC hotfix
-
-[List]
-[*] 
-[*] Fixed gardening tutorial 
-[*] Fixed lack of tutorial speech bubbles
-[/List]
-
-
 ---------------------------------------------------------------------------
 
 
-[hr]14/12/2026[/hr]
+[hr]XX/12/2026[/hr]
 
-New items and gardening fix
-I was planning to do more DLC integration but things didn't work the way I wanted, so it will come later
+Some more DLC compatibility (experimental)
 
 
 [b]Additions:[/b]
 [List]
-[*] Scurrywag tail, harvested from scurrywags (it's disgusting)
-[*] Minnow meat, replaces loot from small fish swimming around the outpost
-[*]	Minnow Salad
-[*]	Fish and Chips
-[*] Kvass (fermented bread alcohol)
-[*]	Dr Happy's Vitamins (temporary stress relief)
+[*] 
 [/List]
 
 [b]Changes:[/b] 
 [List]
-[*] Hungry Europans automatically places itself above Dynamic Europa
-[*] Added tags to items for some DLC compatibility so they count as food
+[*] Disabled all vanilla meat/food items except plants. They self-delete instantly, so when you visit an existing saved outpost, food might go down dramatically
+[*] Changed the fisher workstation to generate custom Hungry Europans meats instead of vanilla
+[*] Changed the gatherer workstation to also generate custom Hungry Europans plants
+[*] Changed the chef workstation, is no longer a fabricator but can act as a refrigerator to prevent spoilage of raw meats fished by NPCs
+[*] Changed the chef workstation to generate food based on hungry europans recipes. Still needs refining
+[*] Tagged many items for DLC compatibility and added food values to each HE food
+[*] Adjusted default food resource values and generation for DLC outposts (it's complicated)
 [/List]
 
 [b]Fixes:[/b] 
 [List]
-[*] Fixed gardening tutorial being stuck
-[*] Fixed plants not growing properly 
+[*] Fixed fertilizer getting removed at 0%
 [/List]
 
 
