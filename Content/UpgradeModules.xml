@@ -48,7 +48,7 @@
   -->
 
   <!-- Categories -->
-  <UpgradeCategory name="Utility" identifier="utilitypoint" items="utilitypoint"/>
+  <UpgradeCategory name="Utility" identifier="utilitypoint" items="utilitypoint" ShowInCustomizeTab="true"/>
 
 <!--   <UpgradeModule nameidentifier="increasemaxcondition" descriptionidentifier="increasemaxcondition" identifier="testing" maxlevel="3" categories="utilitypoint" increaseontooltip="20" >
     <Price baseprice="1500" increaselow="+0%" increasehigh="+200%"/>
