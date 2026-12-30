@@ -30,6 +30,7 @@ Some more DLC compatibility (experimental)
 [b]Fixes:[/b] 
 [List]
 [*] Fixed fertilizer getting removed at 0%
+[*] Fixed ULD no longer appearing in sub upgrade menu (now under customize tab)
 [/List]
 
 
