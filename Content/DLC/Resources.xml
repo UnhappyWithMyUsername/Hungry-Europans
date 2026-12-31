@@ -462,6 +462,7 @@ pirateoutpost
     <Allow item="basicfooditem"/>
     <!--  some specific item IDs -->
     <Allow item="spinelingspikeloot"/>    
+    <Allow item="hallucinogenicbufotoxin"/> 
   </ItemResource>  
   
       

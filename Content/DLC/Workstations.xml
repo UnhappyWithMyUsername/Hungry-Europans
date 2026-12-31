@@ -291,11 +291,11 @@
           <ConsumedItem item="he-fries" Amount="1" />
           <ProducedItem item="he-cookdthresherfilet" Amount="1" />
         </ConvertItem>
-        <!-- <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
+        <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="hallucinogenicbufotoxin" Amount="1" />
           <ProducedItem item="he-thresherbufopuree" Amount="1" />
-        </ConvertItem> -->
+        </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-watchermeatchunk" Amount="1" />
