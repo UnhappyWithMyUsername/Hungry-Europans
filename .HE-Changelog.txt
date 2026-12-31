@@ -6,14 +6,14 @@
 ---------------------------------------------------------------------------
 
 
-[hr]XX/12/2026[/hr]
+[hr]31/12/2026[/hr]
 
 Some more DLC compatibility (experimental)
 
 
 [b]Additions:[/b]
 [List]
-[*] 
+[*] Nothing :(
 [/List]
 
 [b]Changes:[/b] 
