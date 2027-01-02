@@ -95,7 +95,7 @@
       <!-- I lowered the total amount so you have to deliver food on your station we'll see how it goes -->
       <ResourceGenerator diminishingreturnid="fisherworkstation" diminishingreturn="0.5">        
         <!-- All biomes, mostly produces minnow meat and offal with a chance of meat chunk -->
-        <ProducedResource identifier="rawfish" AmountAtMinSkill="1" AmountAtMaxSkill="2" biomes="coldcaverns,europanridge,theaphoticplateau,thegreatsea,hydrothermalwastes">
+        <ProducedResource identifier="rawfish" AmountAtMinSkill="1" AmountAtMaxSkill="3" biomes="coldcaverns,europanridge,theaphoticplateau,thegreatsea,hydrothermalwastes">
           <ItemResourceItem item="he-crawlermeatchunk"/>
           <ItemResourceItem item="he-mudraptormeatchunk"/>
           <ItemResourceItem item="he-spinelingmeatchunk"/>
