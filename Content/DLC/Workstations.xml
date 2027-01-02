@@ -224,7 +224,7 @@
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
-          <ProducedItem item="he-preparedcrawlerfilet" Amount="1" />
+          <ProducedItem item="he-preparedcrawlerfilets" Amount="1" />
         </ConvertItem>
                 
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
@@ -246,7 +246,7 @@
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
           <ConsumedItem item="he-mantismeatchunk" Amount="1" />
-          <ProducedItem item="he-mantistempurafried" Amount="1" />
+          <ProducedItem item="he-mantistempurafried" Amount="4" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
@@ -289,7 +289,7 @@
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
-          <ProducedItem item="he-cookdthresherfilet" Amount="1" />
+          <ProducedItem item="he-cookedthresherfilet" Amount="1" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
@@ -309,12 +309,12 @@
           <ProducedItem item="he-pierogifried" Amount="3" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
-          <ConsumedItem item="he-rawoffal" Amount="2" />
-          <ProducedItem item="he-sausage" Amount="1" />
+          <ConsumedItem item="he-rawoffal" Amount="6" />
+          <ProducedItem item="he-sausage" Amount="3" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
-          <ConsumedItem item="he-rawoffal" Amount="3" />
-          <ProducedItem item="he-spam" Amount="1" />
+          <ConsumedItem item="he-rawoffal" Amount="9" />
+          <ProducedItem item="he-spam" Amount="3" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
@@ -322,8 +322,8 @@
           <ProducedItem item="he-bread" Amount="4" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
-          <ConsumedItem item="he-jotato" Amount="2" />
-          <ProducedItem item="he-fries" Amount="1" />
+          <ConsumedItem item="he-jotato" Amount="6" />
+          <ProducedItem item="he-fries" Amount="3" />
         </ConvertItem>
         
       </ResourceGenerator>
