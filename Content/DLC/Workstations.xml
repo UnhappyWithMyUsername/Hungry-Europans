@@ -224,25 +224,25 @@
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
-          <ProducedItem item="he-preparedcrawlerfilets" Amount="1" />
+          <ProducedItem item="he-preparedcrawlerfilets" Amount="5" />
         </ConvertItem>
                 
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-crawlermeatchunk" Amount="1" />
           <ConsumedItem item="he-seaweedstrip" Amount="1" />
-          <ProducedItem item="he-cookedcrawlerfilet" Amount="1" />
+          <ProducedItem item="he-cookedcrawlerfilet" Amount="5" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-hammerheadmeatchunk" Amount="1" />
           <ConsumedItem item="he-seaweedstrip" Amount="1" />
-          <ProducedItem item="he-cookedhammerheadroast" Amount="1" />
+          <ProducedItem item="he-cookedhammerheadroast" Amount="5" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mantismeatchunk" Amount="1" />
           <ConsumedItem item="he-molochcheese" Amount="1" />
-          <ProducedItem item="he-mantisthermidor" Amount="1" />
+          <ProducedItem item="he-mantisthermidor" Amount="5" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
           <ConsumedItem item="he-mantismeatchunk" Amount="1" />
@@ -252,55 +252,55 @@
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="he-nori" Amount="8" />
-          <ProducedItem item="he-molochsushi" Amount="1" />
+          <ProducedItem item="he-molochsushi" Amount="5" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
-          <ProducedItem item="he-cookedmolochsteak" Amount="1" />
+          <ProducedItem item="he-cookedmolochsteak" Amount="5" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-molochmeatchunk" Amount="1" />
           <ConsumedItem item="bubbleberryleaf" Amount="2" />
-          <ProducedItem item="he-cookedmudraptorroast" Amount="1" />
+          <ProducedItem item="he-cookedmudraptorroast" Amount="5" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mudraptormeatchunk" Amount="1" />
           <ConsumedItem item="popnutleaf" Amount="2" />
-          <ProducedItem item="he-cookedmudraptorroast" Amount="1" />
+          <ProducedItem item="he-cookedmudraptorroast" Amount="5" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-mudraptormeatchunk" Amount="1" />
           <ConsumedItem item="molochbolete" Amount="1" />
-          <ProducedItem item="he-mudraptorandshrooms" Amount="1" />
+          <ProducedItem item="he-mudraptorandshrooms" Amount="5" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="basicfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
-          <ProducedItem item="he-spinelingslices" Amount="1" />
+          <ProducedItem item="he-spinelingslices" Amount="5" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-spinelingmeatchunk" Amount="1" />
           <ConsumedItem item="spinelingspikeloot" Amount="1" />
-          <ProducedItem item="he-cookedspinelingkebab" Amount="1" />
+          <ProducedItem item="he-cookedspinelingkebab" Amount="5" />
         </ConvertItem>
           
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="he-fries" Amount="1" />
-          <ProducedItem item="he-cookedthresherfilet" Amount="1" />
+          <ProducedItem item="he-cookedthresherfilet" Amount="5" />
         </ConvertItem>
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-threshermeatchunk" Amount="1" />
           <ConsumedItem item="hallucinogenicbufotoxin" Amount="1" />
-          <ProducedItem item="he-thresherbufopuree" Amount="1" />
+          <ProducedItem item="he-thresherbufopuree" Amount="5" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="luxuryfood">
           <ConsumedItem item="he-watchermeatchunk" Amount="1" />
           <ConsumedItem item="popnutleaf" Amount="2" />
-          <ProducedItem item="he-cookedwatchersteak" Amount="1" />
+          <ProducedItem item="he-cookedwatchersteak" Amount="5" />
         </ConvertItem>
         
         <ConvertItem resource="HEfoodcompatibilityresource" OutputResource="smallfood">
